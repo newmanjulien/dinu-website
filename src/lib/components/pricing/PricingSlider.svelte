@@ -77,12 +77,10 @@
     class={[
       `relative
         [--lm-knob:radial-gradient(circle,var(--color-brand)_0_calc(1.125px_+_1.125px_*_var(--lm-power,0)),#fff_calc(1.5px_+_1.125px_*_var(--lm-power,0)))]
+        [--lm-knob-shadow:0_1px_2px_rgba(0,0,0,0.18),0_0_0_0.5px_rgba(0,0,0,0.06),0_0_calc(6px_+_10px_*_var(--lm-power,0))_color-mix(in_srgb,var(--color-brand)_calc(12%_+_30%_*_var(--lm-power,0)),transparent)]
       `,
       mode === 'mobile' && 'max-[810px]:flow-root'
     ]}
-    style:--lm-knob-shadow={`0 1px 2px rgba(0, 0, 0, 0.18),
-      0 0 0 0.5px rgba(0, 0, 0, 0.06),
-      0 0 ${6 + 10 * power}px color-mix(in srgb, var(--color-brand) ${12 + 30 * power}%, transparent)`}
   >
     <div class="
       absolute inset-0 rounded-full

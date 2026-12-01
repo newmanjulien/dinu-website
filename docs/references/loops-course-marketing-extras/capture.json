@@ -1,0 +1,458 @@
+{
+  "reference_url": "https://loops.so/marketing-email",
+  "captured_at_utc": "2026-11-30T23:16:02.427168+00:00",
+  "page_optimized_at_utc": "2026-11-30T22:29:56.985Z",
+  "publication_comment": "Published Nov 30, 2026, 10:29 PM UTC",
+  "capture_method": "HTTP download and static HTML/CSS/published module inspection; no browser or reference runtime execution",
+  "planning_sha256": "4261f27a62382bdd50d3564252d1d72ba39413fe79b1fff5e9f02954e75c73ce",
+  "fresh_sha256": "0b79447eb2c86563bdf7352fd7ab2c448ed9af475bc8f44b24d44a57175e4c96",
+  "selected_markup_identical_to_planning": true,
+  "all_inline_styles_identical_to_planning": true,
+  "html_equal_after_footer_email_token_normalization": true,
+  "application_tests_typechecks_builds_or_browser_verification_run": false,
+  "resources": [
+    {
+      "file": "source/marketing-email.html",
+      "source_url": "https://loops.so/marketing-email",
+      "bytes": 609613,
+      "sha256": "0b79447eb2c86563bdf7352fd7ab2c448ed9af475bc8f44b24d44a57175e4c96",
+      "kind": "download"
+    },
+    {
+      "file": "selected-sections.html",
+      "source_url": null,
+      "bytes": 48500,
+      "sha256": "d2178d30ce435fd7eea7a5fc3d3f43929397eb56b96e66f9638f7b9a5a9a4e26",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "source/inline-styles.css",
+      "source_url": null,
+      "bytes": 288094,
+      "sha256": "14102b3bb4da4146bbdb4d4cd61077c0c95807ab6935294d75fe0abd83356f1f",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "selected-rules.json",
+      "source_url": null,
+      "bytes": 147423,
+      "sha256": "d0e73b57de669d3fad7610546dc8f329198209bd00d5e67535aae0c6be57cb8c",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "selected-rules.css",
+      "source_url": null,
+      "bytes": 126339,
+      "sha256": "fcbdd64ad063ae84dad72e478d7eacbe653a571cde7704338830db124c7a0f0e",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "font-declarations.json",
+      "source_url": null,
+      "bytes": 105568,
+      "sha256": "bc4df0df59e1025659a1eee02a0d63033b01ee96aef1aa3e0c48cfa90df2fb09",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "sections.json",
+      "source_url": null,
+      "bytes": 17590,
+      "sha256": "ec87e7fca08b6c20d609801f9c58d828eade95ac471ae7615069d13ec6a57e45",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "source/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+      "bytes": 61840,
+      "sha256": "4c2e59466cddc3f4dfdb3bc03ec216b0a32a48a47d25c24f2df34a9c55762e52",
+      "kind": "immutable published module",
+      "reused_from": "docs/references/loops-course-marketing/source/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs"
+    },
+    {
+      "file": "source/shared.B5LNnbL8.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/shared.B5LNnbL8.mjs",
+      "bytes": 61960,
+      "sha256": "fc3ff8a20a1de1e05f4d897e2f722438952eee5eec36d2d527321752b53d7445",
+      "kind": "immutable published module",
+      "reused_from": "docs/references/loops-course-marketing/source/shared.B5LNnbL8.mjs"
+    },
+    {
+      "file": "source/x83g6fSV3.CATDKOzC.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/x83g6fSV3.CATDKOzC.mjs",
+      "bytes": 1765,
+      "sha256": "0745cf3939e193a8f21dc481120aaff6f493e5552734f5d5ab61c68ed7062a46",
+      "kind": "immutable published module",
+      "reused_from": "docs/references/loops-course-marketing/source/x83g6fSV3.CATDKOzC.mjs"
+    },
+    {
+      "file": "source/z0sD2I3xx.CjLCTK-O.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/z0sD2I3xx.CjLCTK-O.mjs",
+      "bytes": 8709,
+      "sha256": "16a1bca69a97434d459881807578a1f25f05af17a47294d97e11ad15522125ff",
+      "kind": "immutable published module",
+      "reused_from": "docs/references/loops-course-marketing/source/z0sD2I3xx.CjLCTK-O.mjs"
+    },
+    {
+      "file": "source/script_main.C5anZ5N1.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/script_main.C5anZ5N1.mjs",
+      "bytes": 31898,
+      "sha256": "379b35752a95a7576ceffcf804a28a7ec763466e4710114a6bc3e13ca3d6917b",
+      "kind": "immutable published module",
+      "reused_from": "docs/references/loops-course-marketing/source/script_main.C5anZ5N1.mjs"
+    },
+    {
+      "file": "source/CC1v860Cp.CS2Yq0Vm.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/CC1v860Cp.CS2Yq0Vm.mjs",
+      "bytes": 17587,
+      "sha256": "8b40e0c07fa439502836cc69b71750927a72ab2de8daa4fc08490a793b9776fe",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "source/lb2ahLiGI.BGRFSIKe.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/lb2ahLiGI.BGRFSIKe.mjs",
+      "bytes": 12679,
+      "sha256": "51540714549987bfdb1515087fd93c3d0619de02ef94f9cb15f0e6a1e5d78caf",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "source/toplevel-deps.CYy5p39B.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/toplevel-deps.CYy5p39B.mjs",
+      "bytes": 1192200,
+      "sha256": "0566b357b7dd25df3cf824e4795da774bd491236c80903d669c6dc6e7c7e5c25",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "source/i5no3xVqO.tvUgtMGk.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/i5no3xVqO.tvUgtMGk.mjs",
+      "bytes": 8715,
+      "sha256": "55c1fca7a667f3c67dad4db9e7d23d277c91dec5c42b9c34d8861d91baf0fadc",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "source/cUAQtgyKT.LUflNkWf.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/cUAQtgyKT.LUflNkWf.mjs",
+      "bytes": 1720,
+      "sha256": "4b13571e8e5af695603b88422d7ff42c650056fb0dadac8942af4081a6aaa5a5",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "source/framer.D8wUg4Ai.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/framer.D8wUg4Ai.mjs",
+      "bytes": 387397,
+      "sha256": "3b3b09e085fa56aad94f7e8fd0a7f70e766ebe47874c1c4d5ae892d3a15febbd",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "source/motion.DQIWehTk.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/motion.DQIWehTk.mjs",
+      "bytes": 155055,
+      "sha256": "71419487ec7abe0c8e55a7c274ff51e473dab3d4077a6381bb100c515eba6c8c",
+      "kind": "immutable published module"
+    },
+    {
+      "file": "fonts/newsreader-500.woff2",
+      "source_url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wSo_ACexEPjCggA.woff2",
+      "bytes": 44204,
+      "sha256": "ee706e36edf7266545803aa5acbd527f33f49dbb5e706d650271fef7da006eaa",
+      "kind": "reused source font",
+      "reused_from": "docs/references/loops-course-marketing/fonts/newsreader-500.woff2"
+    },
+    {
+      "file": "fonts/newsreader-600.woff2",
+      "source_url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wpojACexEPjCggA.woff2",
+      "bytes": 44780,
+      "sha256": "bcb401a81f01194439f7bd206b109a2b17c0a65d0f75538b392ff00843e89459",
+      "kind": "reused source font",
+      "reused_from": "docs/references/loops-course-marketing/fonts/newsreader-600.woff2"
+    },
+    {
+      "file": "fonts/inter-400.woff2",
+      "source_url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+      "bytes": 27380,
+      "sha256": "362b168da82d69bc67d2a358fa20c59151cb4ceac8a5506be6baef5e6827fa42",
+      "kind": "reused source font",
+      "reused_from": "docs/references/loops-course-marketing/fonts/inter-400.woff2"
+    },
+    {
+      "file": "fonts/inter-500.woff2",
+      "source_url": "https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+      "bytes": 27996,
+      "sha256": "216fcca1239e2ce6a2cc6009eac87e7a90ae36e3e0bf1992fdf712f83f58ef06",
+      "kind": "reused source font",
+      "reused_from": "docs/references/loops-course-marketing/fonts/inter-500.woff2"
+    },
+    {
+      "file": "fonts/inter-600.woff2",
+      "source_url": "https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+      "bytes": 28088,
+      "sha256": "236c9fe41df720209dd1a1f942b5c95e338831b29df381e8ce9f405b40a9209a",
+      "kind": "reused source font",
+      "reused_from": "docs/references/loops-course-marketing/fonts/inter-600.woff2"
+    },
+    {
+      "file": "fonts/inter-500-final.woff2",
+      "source_url": "https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2",
+      "bytes": 28032,
+      "sha256": "2f1040eb66570b6eb6b943d10ca5d91fb8c6dddecac26fe8823627437291229b",
+      "kind": "reused source font",
+      "reused_from": "docs/references/loops-course-marketing/fonts/inter-500-final.woff2"
+    },
+    {
+      "file": "resolved-fonts.json",
+      "source_url": null,
+      "bytes": 3932,
+      "sha256": "c9108c22e074c9b13df8bc27efdc20b6351046ea241377f34faf960d4ef3b880",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "fonts.css",
+      "source_url": null,
+      "bytes": 1804,
+      "sha256": "2fa0e655933dcf53eae2648ea8e5caa28bc8dcd09469fbbad7023b6d007ac152",
+      "kind": "reused font declarations",
+      "reused_from": "docs/references/loops-course-marketing/fonts.css"
+    },
+    {
+      "file": "heading-links.source.txt",
+      "source_url": null,
+      "bytes": 7033,
+      "sha256": "630cc0f988e077c16344871d32421a9f84486e63f822bed165eea730d04158d1",
+      "kind": "reused unchanged source excerpt",
+      "reused_from": "docs/references/loops-course-marketing/heading-links.source.txt"
+    },
+    {
+      "file": "action-button.source.mjs",
+      "source_url": null,
+      "bytes": 10660,
+      "sha256": "0af8fa7e396f8f6f5ee676c481e9b4fe9a3b8f87e34c4bee64688070a7c6c3d6",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "faq-and-icons.source.mjs",
+      "source_url": null,
+      "bytes": 13158,
+      "sha256": "ed23e013ab0d900b70b7b6582bea90bc222649b0f57f396923e7f14bd2d0a7a5",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "icons/faq-plus.svg",
+      "source_url": null,
+      "bytes": 292,
+      "sha256": "1d67aa11054c8372ae6ae75506422d09db3873d091df721054d056880d53b7a7",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "icons/faq-minus.svg",
+      "source_url": null,
+      "bytes": 240,
+      "sha256": "d3fe386fea2e963d51172deabb2289aa7e80d739152563c0161ddaf2158cd165",
+      "kind": "derived source extract"
+    },
+    {
+      "file": "icons/pricing-arrow.svg",
+      "source_url": null,
+      "bytes": 271,
+      "sha256": "0183d01f738f3fde6a8c14979b28507a178240132262545725e8c837a5ac12d3",
+      "kind": "derived source extract"
+    }
+  ],
+  "phase_1_completed_at_utc": "2026-11-30T23:19:47.599511+00:00",
+  "source_differences": "Only unrelated footer Cloudflare email token; all selected markup and inline styles unchanged.",
+  "artifacts": [
+    {
+      "file": "README.md",
+      "bytes": 19296,
+      "sha256": "4e2c6eef3adfcb61f74ee367d7f1564c2cc8a265b465fab816f664f7cdb32a9e"
+    },
+    {
+      "file": "action-button.source.mjs",
+      "bytes": 10660,
+      "sha256": "0af8fa7e396f8f6f5ee676c481e9b4fe9a3b8f87e34c4bee64688070a7c6c3d6"
+    },
+    {
+      "file": "faq-and-icons.source.mjs",
+      "bytes": 13158,
+      "sha256": "ed23e013ab0d900b70b7b6582bea90bc222649b0f57f396923e7f14bd2d0a7a5"
+    },
+    {
+      "file": "font-declarations.json",
+      "bytes": 105568,
+      "sha256": "bc4df0df59e1025659a1eee02a0d63033b01ee96aef1aa3e0c48cfa90df2fb09"
+    },
+    {
+      "file": "fonts/inter-400.woff2",
+      "bytes": 27380,
+      "sha256": "362b168da82d69bc67d2a358fa20c59151cb4ceac8a5506be6baef5e6827fa42"
+    },
+    {
+      "file": "fonts/inter-500-final.woff2",
+      "bytes": 28032,
+      "sha256": "2f1040eb66570b6eb6b943d10ca5d91fb8c6dddecac26fe8823627437291229b"
+    },
+    {
+      "file": "fonts/inter-500.woff2",
+      "bytes": 27996,
+      "sha256": "216fcca1239e2ce6a2cc6009eac87e7a90ae36e3e0bf1992fdf712f83f58ef06"
+    },
+    {
+      "file": "fonts/inter-600.woff2",
+      "bytes": 28088,
+      "sha256": "236c9fe41df720209dd1a1f942b5c95e338831b29df381e8ce9f405b40a9209a"
+    },
+    {
+      "file": "fonts/newsreader-500.woff2",
+      "bytes": 44204,
+      "sha256": "ee706e36edf7266545803aa5acbd527f33f49dbb5e706d650271fef7da006eaa"
+    },
+    {
+      "file": "fonts/newsreader-600.woff2",
+      "bytes": 44780,
+      "sha256": "bcb401a81f01194439f7bd206b109a2b17c0a65d0f75538b392ff00843e89459"
+    },
+    {
+      "file": "fonts.css",
+      "bytes": 1804,
+      "sha256": "2fa0e655933dcf53eae2648ea8e5caa28bc8dcd09469fbbad7023b6d007ac152"
+    },
+    {
+      "file": "heading-links.source.txt",
+      "bytes": 7033,
+      "sha256": "630cc0f988e077c16344871d32421a9f84486e63f822bed165eea730d04158d1"
+    },
+    {
+      "file": "icons/faq-minus.svg",
+      "bytes": 240,
+      "sha256": "d3fe386fea2e963d51172deabb2289aa7e80d739152563c0161ddaf2158cd165"
+    },
+    {
+      "file": "icons/faq-plus.svg",
+      "bytes": 292,
+      "sha256": "1d67aa11054c8372ae6ae75506422d09db3873d091df721054d056880d53b7a7"
+    },
+    {
+      "file": "icons/pricing-arrow.svg",
+      "bytes": 271,
+      "sha256": "0183d01f738f3fde6a8c14979b28507a178240132262545725e8c837a5ac12d3"
+    },
+    {
+      "file": "layout.json",
+      "bytes": 4264,
+      "sha256": "d99443bed213ca1e98dcbd67823c158fe11f497c30cb2aa11088c3b4aac8abd2"
+    },
+    {
+      "file": "motion.json",
+      "bytes": 7834,
+      "sha256": "26abd91e6f3401faf2d88296ee8d08ad0a047c5d6ac02bc485b6dd35f0786008"
+    },
+    {
+      "file": "palette.json",
+      "bytes": 2062,
+      "sha256": "f722d22c5db1bfd708afb3a6d7a845d8ce5e568f413f9bc3a2d2bcd602066e13"
+    },
+    {
+      "file": "resolved-fonts.json",
+      "bytes": 3932,
+      "sha256": "c9108c22e074c9b13df8bc27efdc20b6351046ea241377f34faf960d4ef3b880"
+    },
+    {
+      "file": "runtime-motion.source.txt",
+      "bytes": 5300,
+      "sha256": "92df0a8aabf28e9dfcc7dc88d8e4a6635c4a5c260582c77d3143b0c67569f491"
+    },
+    {
+      "file": "sections.json",
+      "bytes": 17590,
+      "sha256": "ec87e7fca08b6c20d609801f9c58d828eade95ac471ae7615069d13ec6a57e45"
+    },
+    {
+      "file": "selected-rules.css",
+      "bytes": 126339,
+      "sha256": "fcbdd64ad063ae84dad72e478d7eacbe653a571cde7704338830db124c7a0f0e"
+    },
+    {
+      "file": "selected-rules.json",
+      "bytes": 147423,
+      "sha256": "d0e73b57de669d3fad7610546dc8f329198209bd00d5e67535aae0c6be57cb8c"
+    },
+    {
+      "file": "selected-sections.html",
+      "bytes": 48500,
+      "sha256": "d2178d30ce435fd7eea7a5fc3d3f43929397eb56b96e66f9638f7b9a5a9a4e26"
+    },
+    {
+      "file": "source/CC1v860Cp.CS2Yq0Vm.mjs",
+      "bytes": 17587,
+      "sha256": "8b40e0c07fa439502836cc69b71750927a72ab2de8daa4fc08490a793b9776fe"
+    },
+    {
+      "file": "source/cUAQtgyKT.LUflNkWf.mjs",
+      "bytes": 1720,
+      "sha256": "4b13571e8e5af695603b88422d7ff42c650056fb0dadac8942af4081a6aaa5a5"
+    },
+    {
+      "file": "source/framer.D8wUg4Ai.mjs",
+      "bytes": 387397,
+      "sha256": "3b3b09e085fa56aad94f7e8fd0a7f70e766ebe47874c1c4d5ae892d3a15febbd"
+    },
+    {
+      "file": "source/i5no3xVqO.tvUgtMGk.mjs",
+      "bytes": 8715,
+      "sha256": "55c1fca7a667f3c67dad4db9e7d23d277c91dec5c42b9c34d8861d91baf0fadc"
+    },
+    {
+      "file": "source/inline-styles.css",
+      "bytes": 288094,
+      "sha256": "14102b3bb4da4146bbdb4d4cd61077c0c95807ab6935294d75fe0abd83356f1f"
+    },
+    {
+      "file": "source/lb2ahLiGI.BGRFSIKe.mjs",
+      "bytes": 12679,
+      "sha256": "51540714549987bfdb1515087fd93c3d0619de02ef94f9cb15f0e6a1e5d78caf"
+    },
+    {
+      "file": "source/marketing-email.html",
+      "bytes": 609613,
+      "sha256": "0b79447eb2c86563bdf7352fd7ab2c448ed9af475bc8f44b24d44a57175e4c96"
+    },
+    {
+      "file": "source/motion.DQIWehTk.mjs",
+      "bytes": 155055,
+      "sha256": "71419487ec7abe0c8e55a7c274ff51e473dab3d4077a6381bb100c515eba6c8c"
+    },
+    {
+      "file": "source/script_main.C5anZ5N1.mjs",
+      "bytes": 31898,
+      "sha256": "379b35752a95a7576ceffcf804a28a7ec763466e4710114a6bc3e13ca3d6917b"
+    },
+    {
+      "file": "source/shared.B5LNnbL8.mjs",
+      "bytes": 61960,
+      "sha256": "fc3ff8a20a1de1e05f4d897e2f722438952eee5eec36d2d527321752b53d7445"
+    },
+    {
+      "file": "source/toplevel-deps.CYy5p39B.mjs",
+      "bytes": 1192200,
+      "sha256": "0566b357b7dd25df3cf824e4795da774bd491236c80903d669c6dc6e7c7e5c25"
+    },
+    {
+      "file": "source/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+      "bytes": 61840,
+      "sha256": "4c2e59466cddc3f4dfdb3bc03ec216b0a32a48a47d25c24f2df34a9c55762e52"
+    },
+    {
+      "file": "source/x83g6fSV3.CATDKOzC.mjs",
+      "bytes": 1765,
+      "sha256": "0745cf3939e193a8f21dc481120aaff6f493e5552734f5d5ab61c68ed7062a46"
+    },
+    {
+      "file": "source/z0sD2I3xx.CjLCTK-O.mjs",
+      "bytes": 8709,
+      "sha256": "16a1bca69a97434d459881807578a1f25f05af17a47294d97e11ad15522125ff"
+    },
+    {
+      "file": "typography.json",
+      "bytes": 14249,
+      "sha256": "e1ebc865802e50ba7e393d7d7fc6546781c8142859a6546b8388232e083a4993"
+    }
+  ]
+}

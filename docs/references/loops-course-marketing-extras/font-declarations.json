@@ -1,0 +1,2018 @@
+[
+  {
+    "style_index": 0,
+    "rule_index": 0,
+    "selector": "@font-face",
+    "declarations": "font-family:\"Inter Placeholder\";src:local(\"Arial\"),local(\"Helvetica\"),local(\"Roboto\");size-adjust:106%;ascent-override:90.4%;descent-override:22.5%;line-gap-override:0%",
+    "context": []
+  },
+  {
+    "style_index": 0,
+    "rule_index": 1,
+    "selector": "@font-face",
+    "declarations": "font-family:\"Newsreader Placeholder\";src:local(\"Georgia\"),local(\"Times New Roman\"),local(\"Noto Serif\");size-adjust:97.8%",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 0,
+    "selector": "@font-face",
+    "declarations": "\n  font-family: 'Fragment Mono';\n  font-style: normal;\n  font-weight: 400;\n  src: url(https://fonts.gstatic.com/s/fragmentmono/v6/4iCr6K5wfMRRjxp0DA6-2CLnB45HhrUI.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 1,
+    "selector": "@font-face",
+    "declarations": "\n  font-family: 'Fragment Mono';\n  font-style: normal;\n  font-weight: 400;\n  src: url(https://fonts.gstatic.com/s/fragmentmono/v6/4iCr6K5wfMRRjxp0DA6-2CLnB41HhrUI.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 2,
+    "selector": "@font-face",
+    "declarations": "\n  font-family: 'Fragment Mono';\n  font-style: normal;\n  font-weight: 400;\n  src: url(https://fonts.gstatic.com/s/fragmentmono/v6/4iCr6K5wfMRRjxp0DA6-2CLnB4NHhg.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 3,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wSo_ACexEPjCggA.woff2\"); font-style: normal; font-weight: 500 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 4,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wn4jACexEPjCggA.woff2\"); font-style: normal; font-weight: 700 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 5,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMzPSOZFHDWwgECi.woff2\"); font-style: italic; font-weight: 700 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 6,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMwaT-ZFHDWwgECi.woff2\"); font-style: italic; font-weight: 500 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 7,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMwoT-ZFHDWwgECi.woff2\"); font-style: italic; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 8,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://fonts.gstatic.com/s/inter/v20/UcCo3FwrK3iLTfvgaQc78lA2.woff2\"); font-style: normal; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 9,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader Variable\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9AfjOCX1hbuyalUrK479z4jaBGNpY.woff2\"); font-style: normal; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 10,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader Variable\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9CfjOCX1hbuyalUrK439vyjIJDJpahZQ.woff2\"); font-style: italic; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 11,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wpojACexEPjCggA.woff2\"); font-style: normal; font-weight: 600 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 12,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMz2SOZFHDWwgECi.woff2\"); font-style: italic; font-weight: 600 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 13,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438weI_ACexEPjCggA.woff2\"); font-style: normal; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 14,
+    "selector": "@font-face",
+    "declarations": " font-family: \"IBM Plex Mono\"; src: url(\"https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n5i0g1l9kn-s.woff2\"); font-style: normal; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 15,
+    "selector": "@font-face",
+    "declarations": " font-family: \"IBM Plex Mono\"; src: url(\"https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3pQP8lJPg-IUDNg.woff2\"); font-style: normal; font-weight: 700 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 16,
+    "selector": "@font-face",
+    "declarations": " font-family: \"IBM Plex Mono\"; src: url(\"https://fonts.gstatic.com/s/ibmplexmono/v20/-F6sfjptAgt5VM-kVkqdyU8n1ioSblJFgsARHNh4zg.woff2\"); font-style: italic; font-weight: 700 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 17,
+    "selector": "@font-face",
+    "declarations": " font-family: \"IBM Plex Mono\"; src: url(\"https://fonts.gstatic.com/s/ibmplexmono/v20/-F6pfjptAgt5VM-kVkqdyU8n1ioq131hj-sNFQ.woff2\"); font-style: italic; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 18,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Geist\"; src: url(\"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RruM4mJPby1QNtA.woff2\"); font-style: normal; font-weight: 500 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 19,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 20,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 21,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 22,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 23,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 24,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 25,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 26,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 27,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 28,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 29,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 30,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 31,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 32,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 33,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 34,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 35,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 36,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 37,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 38,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 39,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 40,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 41,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 42,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 43,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 44,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 45,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/pKRFNWFoZl77qYCAIp84lN1h944.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 46,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 47,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 48,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 49,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/6mJuEAguuIuMog10gGvH5d3cl8.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 50,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/xYYWaj7wCU5zSQH0eXvSaS19wo.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 51,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/otTaNuNpVK4RbdlT7zDDdKvQBA.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 52,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 53,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/DolVirEGb34pEXEp8t8FQBSK4.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 54,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/khkJkwSL66WFg8SX6Wa726c.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 55,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/0E7IMbDzcGABpBwwqNEt60wU0w.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 56,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/NTJ0nQgIF0gcDelS14zQ9NR9Q.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 57,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/QrcNhgEPfRl0LS8qz5Ln8olanl8.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 58,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/JEXmejW8mXOYMtt0hyRg811kHac.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 59,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Bo5CNzBv77CafbxOtKIkpw9egw.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 60,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/uy9s0iWuxiNnVt8EpTI3gzohpwo.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 61,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/hyOgCu0Xnghbimh0pE8QTvtt2AU.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 62,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/NeGmSOXrPBfEFIy5YZeHq17LEDA.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 63,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/oYaAX5himiTPYuN8vLWnqBbfD2s.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 64,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/lEJLP4R0yuCaMCjSXYHtJw72M.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 65,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/cRJyLNuTJR5jbyKzGi33wU9cqIQ.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 66,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 67,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/A0Wcc7NgXMjUuFdquHDrIZpzZw0.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 68,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Matter TRIAL Regular\"; src: url(\"https://framerusercontent.com/assets/bRQfCxQ4QhDUP9pFOwCSCBZIYSA.otf\"); font-style: normal; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 69,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Matter TRIAL Medium\"; src: url(\"https://framerusercontent.com/assets/YnQ1tk2TGMKsIQEhNrRC5J20ec.otf\"); font-style: normal; font-weight: 500 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 70,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 71,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/ksvR4VsLksjpSwnC2fPgHRNMw.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 72,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/NXxvFRoY5LDh3yCm7MEP2jqYk.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 73,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/5CcgcVyoWSqO1THBiISd6oCog.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 74,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/MF544SVCvk3yNpLIz3pwDXFZPKM.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 75,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/TNtxudDBkAm2RXdtU3rvTBwoM.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 76,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/fIabp4VN5z7iJ3lNOz9qfNeQHc.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 77,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/8kSLqTnVCEtjx0nu8PxTD4Nh5UU.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 78,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/9iRSYClnXA0RMygyIn6yjjWXJw.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 79,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/MVhJhYeDWxeyqT939zMNyw9p8.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 80,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/WXQXYfAQJIi2pCJACAfWWXfIDqI.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 81,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/RJeJJARdrtNUtic58kOz7hIgBuE.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 82,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/4hBRAuM02i3fsxYDzyNvt5Az2so.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 83,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/fz1JbBffNGgK7BNUI1mmbFBlgA8.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 84,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Z4sGWU2OKBoXPWulb5P25vULA.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 85,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/eIZyQwIlHYR0mnMSneEDMtqBPgw.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 86,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/BkDpl4ghaqvMi1btKFyG2tdbec.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 87,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/zAMK70AQRFSShJgUiaR5IiIhgzk.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 88,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/IETjvc5qzUaRoaruDpPSwCUM8.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 89,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/oLCoaT3ioA0fHdJnWR9W6k7NY.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 90,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Sj0PCHQSBjFmEp6NBWg6FNaKc.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 91,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/aqiiD4LUKkKzXdjGL5UzHq8bo5w.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 92,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/H4TfENUY1rh8R9UaSD6vngjJP3M.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 93,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/PONfPc6h4EPYwJliXQBmjVx7QxI.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 94,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/zsnJN7Z1wdzUvepJniD3rbvJIyU.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 95,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/UrzZBOy7RyJEWAZGduzOeHiHuY.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 96,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/996sR9SfSDuYELz8oHhDOcErkY.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 97,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/ftN1HpyPVJEoEb4q36SOrNdLXU.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 98,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Mput0MSwESKlJ6TMz9MPDXhgrk.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 99,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/JAur4lGGSGRGyrFi59JSIKqVgU.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 100,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 101,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/X5hj6qzcHUYv7h1390c8Rhm6550.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 102,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 103,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/cugnVhSraaRyANCaUtI5FV17wk.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 104,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/5HcVoGak8k5agFJSaKa4floXVu0.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 105,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/rZ5DdENNqIdFTIyQQiP5isO7M.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 106,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/P2Bw01CtL0b9wqygO0sSVogWbo.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 107,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/YJsHMqeEm0oDHuxRTVCwg5eZuo.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 108,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/oJJMyJlDykMObEyb5VexHSxd24.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 109,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/IpeaX0WzLaonj68howNZg4SJJaY.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 110,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/KCj1bV3vDXY5OLHttTeRYcu9J8.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 111,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/biaVHhOprxbHaR3dIP7Z8cYurHg.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 112,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/3on0VNjjmogkq1f9ziKFcrY72MI.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 113,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/gNa011yWpVpNFgUhhSlDX8nUiPQ.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 114,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/vpq17U0WM26sBGHgq9jnrUmUf8.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 115,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/bNYh7lNMEpOegeRYAtyGel1WqBE.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 116,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/FBzcXZYmdulcZC0z278U6o0cw.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 117,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/ua60IRqWK94xCrq0SC639Hbsdjg.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 118,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/Pd8gNPn2dSCh4FyjWFw9PJysoQ.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 119,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/6OdIurwS6YHsVW2i5fR5CKn0gg.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 120,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/DtVQjTG8OGGKnwKYrMHRZVCyo.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 121,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/YYB6GZmCWnZq3RWZOghuZIOxQY.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 122,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/miJTzODdiyIr3tRo9KEoqXXk2PM.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 123,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/6ZMhcggRFfEfbf7lncCpaUbA.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 124,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/8sCN6PGUr4I8q5hC5twAXfcwqV0.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 125,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/aUYDUTztS7anQw5JuwCncXeLOBY.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 126,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/8mwKwShtYEXIZ5diRBT74yn9jdQ.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 127,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/yDiPvYxioBHsicnYxpPW35WQmx8.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 128,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/vxBnBhH8768IFAXAb4Qf6wQHKs.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 129,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/zSsEuoJdh8mcFVk976C05ZfQr8.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 130,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/b8ezwLrN7h2AUoPEENcsTMVJ0.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 131,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/mvNEIBLyHbscgHtwfsByjXUz3XY.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 132,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/6FI2EneKzM3qBy5foOZXey7coCA.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 133,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/fuyXZpVvOjq8NesCOfgirHCWyg.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 134,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/NHHeAKJVP0ZWHk5YZnQQChIsBM.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 135,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/if4nAQEfO1l3iBiurvlUSTaMA.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 136,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/GdJ7SQjcmkU1sz7lk5lMpKUlKY.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 137,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/sOA6LVskcCqlqggyjIZe0Zh39UQ.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 138,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/zUCSsMbWBcHOQoATrhsPVigkc.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 139,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/6eYp9yIAUvPZY7o0yfI4e2OP6g.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 140,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/8AYN209PzikkmqPEbOGJlpgu6M.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 141,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/L9nHaKi7ULzGWchEehsfwttxOwM.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 142,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 143,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 144,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 145,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/3ZmXbBKToJifDV9gwcifVd1tEY.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 146,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 147,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/gcnfba68tfm7qAyrWRCf9r34jg.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 148,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 149,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/FMAZXZOvzvP9daUF2pk7jeNQE.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 150,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/XRXDXcGEcHEhj5vRoCcaNzLUII.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 151,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/WL8JiibS9vHU7Cb3NGaJKioRjQ.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 152,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/LfqxQLLXCFxnUuZS8fkv9AT0uI.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 153,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/3IqofWpyruZr7Qc3kaedPmw7o.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 154,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/N9O1YBTY0ROZrE0GiMsoMSyPbQ.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 155,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Variable\"; src: url(\"https://framerusercontent.com/assets/Qpek1Wzh1dJ3f8j88Vebg4yC92w.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 156,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/2uIBiALfCHVpWbHqRMZutfT7giU.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 157,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/Zwfz6xbVe5pmcWRJRgBDHnMkOkI.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 158,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/U9LaDDmbRhzX3sB8g8glTy5feTE.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 159,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/tVew2LzXJ1t7QfxP1gdTIdj2o0g.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 160,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/DF7bjCRmStYPqSb945lAlMfCCVQ.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 161,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/bHYNJqzTyl2lqvmMiRRS6Y16Es.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 162,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/vebZUMjGyKkYsfcY73iwWTzLNag.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 163,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/Vu4RH4OOAYHIXg4LpXVzNVmbpY.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 164,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/eOWZqb2nQ1SLbtYmcGBFYFSOE5U.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 165,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/H0Z3dXk6VFBv9TPQedY7FZVVVQ.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 166,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/sMud1BrfhejzYfhsGoUtjWdRb90.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 167,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/SDel4nEmK9AyiBktaYZfYI9DrY.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 168,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/GoWsxcsKZ1Hiy2Y8l40zBgNwYvo.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 169,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/iPDparXDXhfwSxmuiEXzr0b1vAU.woff2\"); font-style: normal; font-weight: 100; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 170,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/kZK78sVb0ChIxwI4EF00ArQvpu0.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 171,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/zLXnIInNs9VhCJZQ1B0FvHgtWDM.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 172,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/yHa3FUh9QDCLkYGoHU44PsRbTI.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 173,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/w3wwH92cnNPcZVAf63gAmGQW0k.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 174,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/w9aHRXFhel7kScIgRMsPqEwE3AY.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 175,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/t5RNiwIqoB2GvYhcdv6NPQF6kfk.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 176,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/eDNmF3DmGWYDX8NrhNZOl1SDyQ.woff2\"); font-style: normal; font-weight: 200; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 177,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/MaMAn5Jp5gJg1z3VaLH65QwWPLc.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 178,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/fEqgEChcTaneQFxeugexHq7Bk.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 179,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/nL7d8Ph0ViwUQorApF89PoAagQI.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 180,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/YOHXUQlY1iC2t7qT4HeLSoBDtn4.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 181,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/TfzHIi6ZmZDuhnIFGcgM6Ipuim4.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 182,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/CnMzVKZxLPB68RITfNGUfLe65m4.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 183,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/ub5XwqqEAMrXQz31ej6fNqbxnBc.woff2\"); font-style: normal; font-weight: 300; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 184,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/ePuN3mCjzajIHnyCdvKBFiZkyY0.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 185,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/V3j1L0o5vPFKe26Sw4HcpXCfHo.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 186,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/F3kdpd2N0cToWV5huaZjjgM.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 187,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/0iDmxkizU9goZoclqIqsV5rvETU.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 188,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/r0mv3NegmA0akcQsNFotG32Las.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 189,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/iwWTDc49ENF2tCHbqlNARXw6Ug.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 190,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/Ii21jnSJkulBKsHHXKlapi7fv9w.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 191,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/gazZKZuUEtvr9ULhdA4SprP0AZ0.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 192,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/pe8RoujoPxuTZhqoNzYqHX2MXA.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 193,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/teGhWnhH3bCqefKGsIsqFy3hK8.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 194,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/qQHxgTnEk6Czu1yW4xS82HQWFOk.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 195,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/MJ3N6lfN4iP5Um8rJGqLYl03tE.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 196,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/PfdOpgzFf7N2Uye9JX7xRKYTgSc.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 197,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/0SEEmmWc3vovhaai4RlRQSWRrz0.woff2\"); font-style: normal; font-weight: 600; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 198,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/I11LrmuBDQZweplJ62KkVsklU5Y.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 199,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/UjFZPDy3qGuDktQM4q9CxhKfIa8.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 200,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/8exwVHJy2DhJ4N5prYlVMrEKmQ.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 201,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/UTeedEK21hO5jDxEUldzdScUqpg.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 202,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/Ig8B8nzy11hzIWEIYnkg91sofjo.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 203,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/qITWJ2WdG0wrgQPDb8lvnYnTXDg.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 204,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/qctQFoJqJ9aIbRSIp0AhCQpFxn8.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 205,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/RDJfWXA0aFdpD2OO2AJLBh2Z7E.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 206,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/e97VFGU1js4GGgvQCnvIiHpRf0.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 207,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/9WZaFuMg9OiQ7an8bugAJkUG04.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 208,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/Kc2pkIGjh9K7EmlGx2sorKHcJDw.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 209,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/pFve2DToKu0uyKsWs4NBTHpK7Vc.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 210,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/9Nu9BRcGkRrLnJCGqVdSUXJt2Ig.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 211,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/4hhgqiTCDCCa8WhFmTB7QXODupk.woff2\"); font-style: normal; font-weight: 800; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 212,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/EZSFVoaPWKnZ6GuVk5dlS5pk.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 213,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/TMYuLEOqLWgunxD5qCFeADEgk.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 214,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/EL4v8OG6t2XwHSJLO1YF25DNiDw.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 215,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/vSoBOmgqFUd0rVCgogjwL7jQI.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 216,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/bIwBTbnyeAOa9wQIBagEdRDHXhE.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 217,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/x8eJ5VkmPMHVhVbF0E8JYFJmwc.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 218,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/fmXYBApyDC604dR7g2aaACGvCk.woff2\"); font-style: normal; font-weight: 900; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 219,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/fWaKVy6hRB8Z8aBaXHMiFEvPILU.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 220,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/syX0favWwGMDkTs34aSUJp2FDg.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 221,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/MRDnh8epalyri0qENYQVaYkjNjA.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 222,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/dkR8k5Cze1rY2rQWCcFiLvNxm8M.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 223,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/3RO0kKTqHkJmvsJcJAr5at0.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 224,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/mKzAiDvphQ1qAmJcRwlQ0QOK3Dc.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 225,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/GSo3TkcX0SwmUNLnnUlsKhqgZI.woff2\"); font-style: italic; font-weight: 100; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 226,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/7b925B3vAlG2atcrbV7LoSudp7c.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 227,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/FuEG87bF2T2uEeI84KQYYAE9wA.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 228,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/l72nQILmlFUAK8OXlvJB8Qybl2M.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 229,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/PjAOIKsdFTryeYPWcKg4xHgWCTI.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 230,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/5u1LyW8isA2RA3QfYvCc6TVeGSU.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 231,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/OxW7bkxVYziGRnONbuXLAeuUEkQ.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 232,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/vFOa28RMJNgff4GnWLns8E8vGZw.woff2\"); font-style: italic; font-weight: 200; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 233,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/JVGAsgKKXCCsDQ3MCrxIs5u1U.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 234,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/GeFYhvsobZhw8u0Xza2zCmC8Cw.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 235,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/8dxmIktsyEgZt0OloSu5gz6TgLI.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 236,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/f2kclCrwmFV8YeznrosrT3kcjE.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 237,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/HTPyW5jOpXfwIja9CrgNJUDriY4.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 238,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/raPlI8zqlyoXu4yBGiiecGg2dI.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 239,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/xFtzow8wtMpaEQuIGgCbt25Qorg.woff2\"); font-style: italic; font-weight: 300; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 240,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/THWAFHoAcmqLMy81E8hCSdziVKA.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 241,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/sQxGYWDlRkDr0eOKqiNRl6g5rs.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 242,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/NNTAT1XAm8ZRkr824inYPkjNeL4.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 243,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/P2qr9PAWBt905929rHfxmneMUG0.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 244,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/2BmSa4TZZvFKAZg2DydxTbvKlTU.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 245,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/P0JCAnd2N1Q6qwTQohre3XmQ.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 246,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/KMFW46iYsEZaUBwXbwPc9nQm71o.woff2\"); font-style: italic; font-weight: 400; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 247,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/A5P4nkYCJlLQxGxaS1lzG8PNSc.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 248,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/vuPfygr1n1zYxscvWgGI8hRf3LE.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 249,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/jplzYzqFHXreyADwk9yrkQlWQ.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 250,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/sSIKP2TfVPvfK7YVENPE5H87A.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 251,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/gawbeo7iEJSRZ4kcrh6YRrU8o.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 252,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/RkMAGv2iAm3rw7tZzs7FaZf0rM.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 253,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/8E92vrr3j1gDqzepmeSbD2u0JxA.woff2\"); font-style: italic; font-weight: 500; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 254,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/KKQXBq6BF0xEmVbrTnWxh3Yw.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 255,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/ugFYeIKZEJXDxI6Kh0YQUX6EK9I.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 256,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/DgDysCLt0HkIpWMu2uN5tivgQ.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 257,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/2yEyxokC6poTg3Uc5E2ogfVi6WE.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 258,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/wmHLUqO4QxLaADUScavxvknnBQ.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 259,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/e3ySEnhUUpItjJUo5buJawUl4Y.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 260,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/DuYGXsyDXsSnxlZ8qzmcA4x3JiI.woff2\"); font-style: italic; font-weight: 600; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 261,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/fXvVh2JeZlehNcEhKHpHH0frSl0.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 262,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/7pScaNeb6M7n2HF2jKemDqzCIr4.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 263,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/qS4UjQYyATcVV9rODk0Zx9KhkY8.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 264,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/VfD2n20yM7v0hrUEBHEyafsmMBY.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 265,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/4oIO9fB59bn3cKFWz7piCj28z9s.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 266,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/MzumQQZJQBC6KM1omtmwOtsogtI.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 267,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/F5Lmfd3fCAu7TwiYbI4DLWw4ks.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 268,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/toNasQAsgu8B7dP8n9xdXRzdNhU.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 269,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/xPVm3TFQkuvdIaC7nzaBBAiE5Y.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 270,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/xwWV9Y5bwNwM4PjHKFG1XmdwA.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 271,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/oG51mTqVfF2JDETyCzOOIQOpzY.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 272,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/1aaySnsnw0pKE2qUemKvHaM1tw.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 273,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/QTKFuIAPTQlFFMI0HG9beHs3Xc.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 274,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/gLJVFeatQcrirAaS7jqVJIO4.woff2\"); font-style: italic; font-weight: 800; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 275,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/yHWoQPBZSEiCC3aW3JXtcoFby8o.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 276,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/UHqhq621TbUtspKtPKPA1Ne8qY.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 277,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/6dsy2CbviAWDcszGLlgyaLpRMk.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+1F00-1FFF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 278,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/TQqnntSFYYGDv7XtyT3ZhfvDA.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0370-03FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 279,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/nE03Xxh2GngsU8hDpg6CRGxqfoM.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 280,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/U1kEiQQO1ar9PuYJyyRkclmq8o.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 281,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter Display\"; src: url(\"https://framerusercontent.com/assets/dWFiPjtJpfcxAIDV8RPyuCq04.woff2\"); font-style: italic; font-weight: 900; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 282,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/DXD0Q7LSl7HEvDzucnyLnGBHM.woff2\"); font-style: normal; font-weight: 700; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 283,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/QxmhnWTzLtyjIiZcfaLIJ8EFBXU.woff2\"); font-style: italic; font-weight: 700; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 284,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Sentient Variable\"; src: url(\"https://framerusercontent.com/third-party-assets/fontshare/wf/NY2ZL3ZVCWEGOL6C3UVCNGYW5UU4EWVZ/E62VQS3OCYTBL5HEKIEGN3RTBX7KFK6F/NZPIPWPM74OTNMX6CKNACLBKCGJLJEBU.woff2\"); font-style: normal; font-weight: 400 ",
+    "context": []
+  },
+  {
+    "style_index": 2,
+    "rule_index": 285,
+    "selector": "@font-face",
+    "declarations": " font-family: \"Spline Sans\"; src: url(\"https://framerusercontent.com/third-party-assets/fontshare/wf/HCZXXPINU46XYN6HM6CN52UFRP7PKYMO/EZMYKLOKT2X7IFR2JWFJ4EXTESNC5FPY/ET47ZE7EE7PV64QS3FB4TKOB2VMVFFW2.woff2\"); font-style: normal; font-weight: 600 ",
+    "context": []
+  }
+]

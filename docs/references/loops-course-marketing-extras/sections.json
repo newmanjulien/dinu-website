@@ -1,0 +1,355 @@
+[
+  {
+    "key": "free-start",
+    "root": {
+      "class": "framer-gdgny6",
+      "data-framer-name": "Free tier"
+    },
+    "text": [
+      {
+        "tag": "h2",
+        "text": "Marketing email is free to start",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1okj5jz",
+          "data-styles-preset": "x83g6fSV3",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;--framer-text-color:var(--extracted-1of0zx5, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Every Loops plan includes campaigns, segments, and mailing lists. The free tier includes unlimited contacts and up to 4,000 combined marketing and transactional sends to your first 1,000 contacts in any rolling 30-day window. It does not expire.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-ghv5xh",
+          "data-styles-preset": "n9wNILLCe",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;--framer-text-color:var(--extracted-r6o4lv, var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "1,000",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:R0Y7TmV3c3JlYWRlci01MDA=;--framer-font-family:\"Newsreader\", \"Newsreader Placeholder\", serif;--framer-font-size:32px;--framer-font-weight:500;--framer-letter-spacing:-0.02em;--framer-line-height:1.1em;--framer-text-color:var(--extracted-r6o4lv, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Subscribed contacts",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1liac66",
+          "data-styles-preset": "z0sD2I3xx",
+          "dir": "auto",
+          "style": "--framer-text-color:var(--extracted-r6o4lv, var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "4,000",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:R0Y7TmV3c3JlYWRlci01MDA=;--framer-font-family:\"Newsreader\", \"Newsreader Placeholder\", serif;--framer-font-size:32px;--framer-font-weight:500;--framer-letter-spacing:-0.02em;--framer-line-height:1.1em;--framer-text-color:var(--extracted-r6o4lv, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Sends every 30 days",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1liac66",
+          "data-styles-preset": "z0sD2I3xx",
+          "dir": "auto",
+          "style": "--framer-text-color:var(--extracted-r6o4lv, var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "All",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:R0Y7TmV3c3JlYWRlci01MDA=;--framer-font-family:\"Newsreader\", \"Newsreader Placeholder\", serif;--framer-font-size:32px;--framer-font-weight:500;--framer-letter-spacing:-0.02em;--framer-line-height:1.1em;--framer-text-color:var(--extracted-r6o4lv, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Features included",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1liac66",
+          "data-styles-preset": "z0sD2I3xx",
+          "dir": "auto",
+          "style": "--framer-text-color:var(--extracted-r6o4lv, var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "$0",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:R0Y7TmV3c3JlYWRlci01MDA=;--framer-font-family:\"Newsreader\", \"Newsreader Placeholder\", serif;--framer-font-size:32px;--framer-font-weight:500;--framer-letter-spacing:-0.02em;--framer-line-height:1.1em;--framer-text-color:var(--extracted-r6o4lv, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Never expires",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1liac66",
+          "data-styles-preset": "z0sD2I3xx",
+          "dir": "auto",
+          "style": "--framer-text-color:var(--extracted-r6o4lv, var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e))"
+        }
+      }
+    ],
+    "links": [
+      {
+        "text": "Start for free",
+        "source_href": "https://app.loops.so/register",
+        "course_href": "https://app.loops.so/register",
+        "target": "_self",
+        "attributes": {
+          "class": "loops-action-button",
+          "href": "https://app.loops.so/register",
+          "data-framer-preserve-params": "true",
+          "style": "position:relative;display:inline-flex;align-items:center;justify-content:center;gap:0px;width:100%;min-height:52px;padding:14px 18px;border-radius:999px;border:none;background:linear-gradient(180deg, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219, #21201c) 0%, var(--token-b0856357-610e-4889-905e-d47f29499619, #21201c) 100%);box-shadow:inset 0 1px 2px color-mix(in srgb, var(--token-83f5fefd-8241-47f8-8f7c-5e6247fea9aa, rgb(255, 255, 255)) 4%, transparent), 0 2px 5px color-mix(in srgb, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219, rgb(33, 32, 28)) 12%, transparent);color:var(--token-83f5fefd-8241-47f8-8f7c-5e6247fea9aa, #ffffff);text-decoration:none;text-underline-offset:3px;cursor:pointer;user-select:none;box-sizing:border-box;overflow:hidden;transform:none;transition:background 180ms cubic-bezier(0.23, 1, 0.32, 1), border-color 180ms cubic-bezier(0.23, 1, 0.32, 1), color 180ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1), transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);-webkit-tap-highlight-color:transparent;height:100%"
+        }
+      }
+    ]
+  },
+  {
+    "key": "faq",
+    "root": {
+      "class": "framer-18qqy6j",
+      "data-border": "true",
+      "data-framer-name": "FAQ"
+    },
+    "text": [
+      {
+        "tag": "h2",
+        "text": "Frequently asked questions",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1okj5jz",
+          "data-styles-preset": "x83g6fSV3",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;position:relative;scroll-margin-top:100px",
+          "id": "frequently-asked-questions",
+          "data-cl-anchored": "1"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Campaigns in Loops use the same contact data as your product emails. Build audiences with saved segments or mailing lists, and let contacts choose what they receive.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-ghv5xh",
+          "data-styles-preset": "n9wNILLCe",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;--framer-text-color:var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e)"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "What is a marketing email?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "A marketing email promotes a product, service, or offer. In Loops, Campaigns send to a selected audience and include an unsubscribe link and a preference center. Promotional workflows also need marketing permission and unsubscribe handling.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "How are marketing and product emails different?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Campaigns go to a selected audience, while product emails are triggered by events or changes in customer data. Both can contain marketing content and require unsubscribe handling. Keep essential account messages separate from promotions.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Can I add marketing email without replacing my transactional provider?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Yes. Keep transactional sends on your current provider while you connect the same contact and event data. Loops also sends transactional email, so you can move those messages later if you want one product for all three email types.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Is marketing email free?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "The free tier includes unlimited contacts and up to 4,000 combined marketing and transactional sends to your first 1,000 contacts in any rolling 30-day window. It does not expire.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "How do marketing and transactional email share customer data?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Keep your app as the source of truth and sync the contact properties and product events each email needs. Loops uses one contact record across marketing, lifecycle, and transactional email, so you do not need a second marketing database.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "How much does Loops cost after the free tier?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Growth starts at $49 a month for up to 5,000 subscribed contacts, with unlimited marketing and transactional sends. There are no seat fees, every feature is on every plan, and unsubscribed contacts never count toward your price. Every tier is listed on the Loops pricing page.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Can I switch from another email tool?",
+        "attributes": {
+          "dir": "auto",
+          "class": "framer-text",
+          "style": "--font-selector:SW50ZXItU2VtaUJvbGQ=;--framer-font-size:17px;--framer-font-weight:600;--framer-line-height:1.3em;--framer-text-color:var(--extracted-r6o4lv, var(--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e))"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Yes. Upload your contacts as a CSV. Columns map to contact properties, including custom ones, and you can add everyone in the file to a mailing list during the upload. Rebuild your sequences as workflows and point your app's events at Loops. Enterprise includes priority support and migration help.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-xo0put",
+          "data-styles-preset": "uclRxYHRM",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "source_href": "#frequently-asked-questions",
+        "course_href": "#frequently-asked-questions",
+        "target": "_self",
+        "attributes": {
+          "class": "framer-text cl-h-anchor",
+          "href": "#frequently-asked-questions",
+          "aria-label": "Copy link to this section",
+          "title": "Copy link to this section"
+        }
+      }
+    ]
+  },
+  {
+    "key": "closing-cta",
+    "root": {
+      "class": "framer-14tbklm",
+      "data-border": "true",
+      "data-framer-name": "CTA band"
+    },
+    "text": [
+      {
+        "tag": "h2",
+        "text": "Send your next campaign with Loops",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-ej7lxg",
+          "data-styles-preset": "cUAQtgyKT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "tag": "p",
+        "text": "Create an account, connect your sending domain, and choose the audience for your first campaign.",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-m9dvj3",
+          "data-styles-preset": "RBpIXwqhJ",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start;--framer-text-color:var(--extracted-r6o4lv, var(--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e))"
+        }
+      }
+    ],
+    "links": [
+      {
+        "text": "Start for free",
+        "source_href": "https://app.loops.so/register",
+        "course_href": "https://app.loops.so/register",
+        "target": "_self",
+        "attributes": {
+          "class": "loops-action-button",
+          "href": "https://app.loops.so/register",
+          "data-framer-preserve-params": "true",
+          "style": "position:relative;display:inline-flex;align-items:center;justify-content:center;gap:0px;width:100%;min-height:52px;padding:14px 18px;border-radius:999px;border:none;background:linear-gradient(180deg, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219, #21201c) 0%, var(--token-b0856357-610e-4889-905e-d47f29499619, #21201c) 100%);box-shadow:inset 0 1px 2px color-mix(in srgb, var(--token-83f5fefd-8241-47f8-8f7c-5e6247fea9aa, rgb(255, 255, 255)) 4%, transparent), 0 2px 5px color-mix(in srgb, var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219, rgb(33, 32, 28)) 12%, transparent);color:var(--token-83f5fefd-8241-47f8-8f7c-5e6247fea9aa, #ffffff);text-decoration:none;text-underline-offset:3px;cursor:pointer;user-select:none;box-sizing:border-box;overflow:hidden;transform:none;transition:background 180ms cubic-bezier(0.23, 1, 0.32, 1), border-color 180ms cubic-bezier(0.23, 1, 0.32, 1), color 180ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1), transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);-webkit-tap-highlight-color:transparent;height:100%"
+        }
+      },
+      {
+        "text": "See pricing",
+        "source_href": "/pricing",
+        "course_href": "https://loops.so/pricing",
+        "target": "_self",
+        "attributes": {
+          "class": "loops-action-button",
+          "href": "/pricing",
+          "style": "position:relative;display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;width:fit-content;min-height:auto;align-self:center;padding:0px;border-radius:999px;border:none;background:transparent;box-shadow:none;color:var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219, #21201c);text-decoration:underline;text-underline-offset:3px;cursor:pointer;user-select:none;box-sizing:border-box;overflow:visible;transform:none;transition:background 180ms cubic-bezier(0.23, 1, 0.32, 1), border-color 180ms cubic-bezier(0.23, 1, 0.32, 1), color 180ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1), transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);-webkit-tap-highlight-color:transparent;height:100%"
+        }
+      }
+    ]
+  }
+]

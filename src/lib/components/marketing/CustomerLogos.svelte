@@ -70,6 +70,19 @@
       <div
         class={[
           'logo-item group/logo relative grid h-9 min-w-0 place-items-center first:[--tooltip-anchor:0%] last:[--tooltip-anchor:100%]',
+          {
+            rippling: '[--logo-ratio:calc(127/18)] [--logo-height:clamp(13.5px,1.35vw,15px)]',
+            ramp: '[--logo-ratio:calc(71/20)] [--logo-height:clamp(19.47663px,1.78771vw,21.6407px)]',
+            replit: '[--logo-ratio:calc(71/21)] [--logo-height:clamp(18.9px,1.7325vw,21px)]',
+            supabase: '[--logo-ratio:calc(581/113)] [--logo-height:clamp(18.753525px,1.79431875vw,20.83725px)]',
+            posthog: '[--logo-ratio:calc(160/28)] [--logo-height:clamp(15.714px,1.5035vw,17.46px)]',
+            retool: '[--logo-ratio:calc(87/17)] [--logo-height:clamp(14.6205px,1.398875vw,16.245px)]',
+            revenuecat: '[--logo-ratio:calc(138/40)] [--logo-height:clamp(23.4px,2.25vw,26px)]',
+            lattice: '[--logo-ratio:calc(112/21)] [--logo-height:clamp(16.587px,1.552vw,18.43px)]',
+            zip: '[--logo-ratio:calc(54/37)] [--logo-height:clamp(17.8695px,1.6245vw,19.855px)]',
+            webflow: '[--logo-ratio:calc(108/19)] [--logo-height:clamp(16.245px,1.489125vw,18.05px)]',
+            algolia: '[--logo-ratio:calc(2197/501)] [--logo-height:clamp(18.68175px,1.71475vw,20.7575px)]'
+          }[brand.id],
           layout === 'demo' ? 'lg:flex-none max-lg:flex-[0_1_calc(var(--logo-height)*var(--logo-ratio)*var(--logo-scale))]' : 'flex-none',
           animate && 'motion-safe:animate-[logo-enter_220ms_cubic-bezier(0.22,1,0.36,1)_calc(var(--logos-enter-delay,0ms)+var(--logo-index)*70ms)_both]',
           layout === 'default' && mobileCount !== undefined && index >= mobileCount && 'max-md:hidden',
@@ -94,7 +107,6 @@
           ]
         ]}
         style:--logo-index={index}
-        style={`--logo-ratio: ${brand.width / brand.height}; --logo-height: ${brand.displayHeight};`}
       >
         <span class={['block h-(--logo-height) aspect-(--logo-ratio) [transform:scale(var(--logo-scale))]', layout === 'demo' && 'lg:h-[calc(var(--logo-height)*var(--logo-scale))] lg:transform-none max-lg:min-w-0 max-lg:h-auto max-lg:justify-self-stretch max-lg:transform-none']}>
           <img class="block h-full w-full object-contain" src={brand.src} alt="" width={brand.width} height={brand.height} />

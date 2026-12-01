@@ -96,7 +96,7 @@
       <IntegrationsGrid />
     </ContentSection>
 
-    <ContentSection id={sections.customers.id} title={sections.customers.title} maxWidth={986.1}>
+    <ContentSection id={sections.customers.id} title={sections.customers.title} class="max-w-[986.1px]">
       {#snippet body()}
         <p>See how sales teams use Dinu to let their sales reps handle more negotiations themselves, speed up their sales cycles and to increase rep productivity.</p>
       {/snippet}

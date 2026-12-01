@@ -7,13 +7,30 @@
   import Footer from '$lib/components/site/Footer.svelte';
   import MobileHeader from '$lib/components/site/MobileHeader.svelte';
   import HomepageFrame from '$lib/components/site/HomepageFrame.svelte';
+  import { setBookingReveal } from '$lib/components/site/booking-reveal';
+  import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
 
   let { children }: LayoutProps = $props();
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
+  // Only a document initially loaded at /course waits for its entrance.
+  let courseEntranceReady = $state(page.route.id !== '/course');
   const isHomepage = $derived(page.url.pathname === '/');
+  const bookingVisible = $derived(
+    isHomepage ? frameRevealed : page.route.id !== '/course' || courseEntranceReady
+  );
+
+  setBookingReveal({
+    complete() {
+      courseEntranceReady = true;
+    }
+  });
+
+  afterNavigate(({ from }) => {
+    if (from !== null) courseEntranceReady = true;
+  });
 </script>
 
 <svelte:head>
@@ -28,7 +45,7 @@
     <MobileHeader />
     <BookingWidget
       bind:widget={bookingWidget}
-      visible={!isHomepage || frameRevealed}
+      visible={bookingVisible}
       brandSectionId={isHomepage ? CTA_SECTION_ID : undefined}
     />
 

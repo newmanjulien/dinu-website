@@ -177,15 +177,16 @@
       grid grid-cols-3 grid-rows-[repeat(7,auto)] gap-x-3 [--lm-pad:24px] @max-[1000px]/lm:[--lm-pad:18px]
       @max-[719px]/lm:flex @max-[719px]/lm:flex-col @max-[719px]/lm:gap-4
     ">
-      {#each PRICING_TIERS as tier, column (tier)}
+      {#each PRICING_TIERS as tier (tier)}
         <div
           class="
             pointer-events-none relative row-span-full -mx-11 -my-7 overflow-hidden opacity-0 transition-opacity
             duration-[320ms] ease-[ease]
             [mask-image:linear-gradient(to_right,transparent,#000_80px,#000_calc(100%_-_80px),transparent),linear-gradient(transparent,#000_56px,#000_calc(100%_-_56px),transparent)]
             [mask-composite:intersect] data-[active=true]:opacity-100 motion-reduce:transition-none @max-[719px]/lm:hidden
+            data-[plan=free]:[grid-column:1] data-[plan=growth]:[grid-column:2] data-[plan=custom]:[grid-column:3]
           "
-          style:grid-column={column + 1}
+          data-plan={tier}
           data-active={details.activeTier === tier}
           aria-hidden="true"
         >
@@ -193,7 +194,7 @@
         </div>
       {/each}
 
-      {#each PRICING_TIERS as tier, column (tier)}
+      {#each PRICING_TIERS as tier (tier)}
         <section
           class="
             relative z-1 row-span-full grid min-w-0 grid-rows-subgrid text-sm leading-[1.5] text-pretty text-pricing-muted
@@ -204,8 +205,8 @@
             @max-[719px]/lm:rounded-[20px] @max-[719px]/lm:border @max-[719px]/lm:border-pricing-border
             @max-[719px]/lm:data-[plan=growth]:-order-1 @max-[719px]/lm:data-[plan=growth]:border-pricing-border-strong
             @max-[719px]/lm:data-[plan=growth]:bg-pricing-mobile-growth
+            data-[plan=free]:[grid-column:1] data-[plan=growth]:[grid-column:2] data-[plan=custom]:[grid-column:3]
           "
-          style:grid-column={column + 1}
           data-active={details.activeTier === tier}
           data-plan={tier}
           aria-label={`${tier === 'free' ? 'Free' : tier === 'growth' ? 'Growth' : 'Custom'} plan`}
@@ -284,8 +285,8 @@
 
       <PricingSlider {position} onPositionChange={updatePosition} onCommit={commitPosition} />
 
-      {#each [3, 5, 6, 7] as row (row)}
-        <div class="pointer-events-none z-1 col-span-full h-0 self-start border-t border-pricing-border @max-[719px]/lm:hidden" style:grid-row={row} aria-hidden="true"></div>
+      {#each ['[grid-row:3]', '[grid-row:5]', '[grid-row:6]', '[grid-row:7]'] as rowClass (rowClass)}
+        <div class={['pointer-events-none z-1 col-span-full h-0 self-start border-t border-pricing-border @max-[719px]/lm:hidden', rowClass]} aria-hidden="true"></div>
       {/each}
     </div>
   </div>

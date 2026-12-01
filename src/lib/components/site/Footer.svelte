@@ -14,10 +14,9 @@
   ]}
 >
   <ContentMeasure
-    maxWidth={tone === 'brand' ? 'var(--site-footer-content-width)' : 'var(--site-container-width)'}
     class={tone === 'brand'
-      ? 'border-t border-white/15 py-[var(--site-footer-padding)]'
-      : 'py-[var(--site-footer-padding)]'}
+      ? 'max-w-(--site-footer-content-width) border-t border-white/15 py-[var(--site-footer-padding)]'
+      : 'max-w-(--site-container-width) py-[var(--site-footer-padding)]'}
   >
     <p class="text-[15px] font-book">Dinusaur, Inc.</p>
   </ContentMeasure>

@@ -1,0 +1,92 @@
+[
+  {
+    "font_face_index": 5,
+    "style_index": 2,
+    "family": "Newsreader",
+    "weight": "500",
+    "style": "normal",
+    "unicode_range": null,
+    "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wSo_ACexEPjCggA.woff2",
+    "capture_file": "fonts/newsreader-500.woff2",
+    "sha256": "ee706e36edf7266545803aa5acbd527f33f49dbb5e706d650271fef7da006eaa",
+    "identical_existing_files": [
+      "static/fonts/course/newsreader-500.woff2"
+    ],
+    "existing_runtime_file": "static/fonts/course/newsreader-500.woff2"
+  },
+  {
+    "font_face_index": 13,
+    "style_index": 2,
+    "family": "Newsreader",
+    "weight": "600",
+    "style": "normal",
+    "unicode_range": null,
+    "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wpojACexEPjCggA.woff2",
+    "capture_file": "fonts/newsreader-600.woff2",
+    "sha256": "bcb401a81f01194439f7bd206b109a2b17c0a65d0f75538b392ff00843e89459",
+    "identical_existing_files": [
+      "static/fonts/course/newsreader-600.woff2"
+    ],
+    "existing_runtime_file": "static/fonts/course/newsreader-600.woff2"
+  },
+  {
+    "font_face_index": 26,
+    "style_index": 2,
+    "family": "Inter",
+    "weight": "400",
+    "style": "normal",
+    "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+    "capture_file": "fonts/inter-400.woff2",
+    "sha256": "362b168da82d69bc67d2a358fa20c59151cb4ceac8a5506be6baef5e6827fa42",
+    "identical_existing_files": [
+      "static/fonts/pricing/inter-400.woff2"
+    ],
+    "existing_runtime_file": "static/fonts/pricing/inter-400.woff2"
+  },
+  {
+    "font_face_index": 54,
+    "style_index": 2,
+    "family": "Inter",
+    "weight": "500",
+    "style": "normal",
+    "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "url": "https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+    "capture_file": "fonts/inter-500.woff2",
+    "sha256": "216fcca1239e2ce6a2cc6009eac87e7a90ae36e3e0bf1992fdf712f83f58ef06",
+    "identical_existing_files": [
+      "static/fonts/pricing/inter-500.woff2"
+    ],
+    "existing_runtime_file": "static/fonts/pricing/inter-500.woff2"
+  },
+  {
+    "font_face_index": 68,
+    "style_index": 2,
+    "family": "Inter",
+    "weight": "600",
+    "style": "normal",
+    "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "url": "https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+    "capture_file": "fonts/inter-600.woff2",
+    "sha256": "236c9fe41df720209dd1a1f942b5c95e338831b29df381e8ce9f405b40a9209a",
+    "identical_existing_files": [
+      "static/fonts/course/inter-600.woff2"
+    ],
+    "existing_runtime_file": "static/fonts/course/inter-600.woff2"
+  },
+  {
+    "font_face_index": 72,
+    "style_index": 2,
+    "family": "Inter",
+    "weight": "500",
+    "style": "normal",
+    "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    "url": "https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2",
+    "capture_file": "fonts/inter-500-final.woff2",
+    "sha256": "2f1040eb66570b6eb6b943d10ca5d91fb8c6dddecac26fe8823627437291229b",
+    "identical_existing_files": [
+      "static/fonts/course/inter-500-final.woff2"
+    ],
+    "existing_runtime_file": "static/fonts/course/inter-500-final.woff2"
+  }
+]

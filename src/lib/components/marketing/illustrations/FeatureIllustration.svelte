@@ -6,13 +6,13 @@
 	import { observeLayout } from '$lib/utils/layout-observer';
 	import { motionDuration, type IllustrationState, type IllustrationStep, type IllustrationTarget } from './click-reveal-tour';
 
-	let { label, document: documentContent, card, actions, documentPosition = 'middle', mobileCardHeight = 220, tour }: {
+	let { label, document: documentContent, card, actions, documentPosition = 'middle', class: className, tour }: {
 		label: string;
 		document: Snippet<[IllustrationState]>;
 		card?: Snippet<[IllustrationState]>;
 		actions?: Snippet<[IllustrationState]>;
 		documentPosition?: 'middle' | 'ending';
-		mobileCardHeight?: number;
+		class?: string;
 		tour: readonly IllustrationStep[];
 	} = $props();
 
@@ -142,10 +142,10 @@
 	});
 </script>
 
-<div class="
+<div class={[`
 	@container/illustration relative overflow-hidden rounded-xl border border-line bg-canvas font-body text-[14px]
 	font-book leading-[1.5] text-ink text-left shadow-feature select-none [--color-accent:var(--color-brand)]
-" style:--mobile-card-height={`${mobileCardHeight}px`} bind:this={frame} role="img" aria-label={label}>
+`, className]} bind:this={frame} role="img" aria-label={label}>
 	<div class={[`
 		grid items-center gap-5 p-[var(--illustration-padding)] pointer-events-none [--illustration-padding:20px]
 		[--paper-padding:20px] [zoom:0.9481665] grid-rows-[400px] @max-[640px]/illustration:gap-4
@@ -153,7 +153,7 @@
 		@max-[640px]/illustration:[zoom:1]
 	`, card ? `
 		grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)] @max-[640px]/illustration:grid-cols-[minmax(0,1fr)]
-		@max-[640px]/illustration:grid-rows-[480px_var(--mobile-card-height)]
+		@max-[640px]/illustration:grid-rows-[480px_var(--mobile-card-height,220px)]
 	` : 'grid-cols-[minmax(0,1fr)] @max-[640px]/illustration:grid-rows-[480px]']} aria-hidden="true" inert>
 		<div class={['flex min-h-0 min-w-0 flex-col self-stretch', documentPosition === 'middle' && '[clip-path:inset(calc(-1*var(--illustration-padding))_0)]', !card && 'w-full max-w-[680px] justify-self-center']}>
 			<article class={['flex min-h-0 flex-1 border border-line bg-surface px-[var(--paper-padding)]', documentPosition === 'middle' ? 'my-[calc(-2*var(--illustration-padding))] py-0' : 'mt-[calc(-2*var(--illustration-padding))] flex-col justify-end py-[var(--paper-padding)]']}>

@@ -2,6 +2,7 @@
 @import "../components/pricing/pricing.css";
 @source "../components";
 @source "../../routes/**/*.svelte";
+@source "../../app.html";
 
 @theme static {
   --font-body: var(--site-font-body);
@@ -45,18 +46,6 @@
   --homepage-band-2: #ff8177;
   --homepage-band-3: var(--color-brand);
   --homepage-band-4: var(--color-brand-dark);
-  font-family: var(--site-font-body);
-  background-color: var(--site-bg);
-  color: var(--color-ink);
-}
-
-html,
-body {
-  background-color: var(--site-bg);
-}
-
-body {
-  min-width: 320px;
 }
 
 @keyframes hero-content-enter {

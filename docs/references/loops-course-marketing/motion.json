@@ -1,0 +1,110 @@
+{
+  "evidence": [
+    "source/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+    "source/shared.B5LNnbL8.mjs",
+    "heading-links.source.txt",
+    "selected-rules.css"
+  ],
+  "source_inspection_only": true,
+  "items": [
+    {
+      "name": "Desktop sticky text",
+      "trigger": "Native document scrolling at viewport width >=1200px",
+      "properties": [
+        "position:sticky",
+        "top:120px"
+      ],
+      "duration_ms": null,
+      "easing": null,
+      "reduced_motion": "Unchanged native layout; no animation",
+      "smaller_viewports": "position:relative; top:unset"
+    },
+    {
+      "name": "Copy anchor visibility and color",
+      "trigger": "Heading hover, anchor focus-visible, or copied attribute; anchor hover changes color when not copied",
+      "properties": [
+        "opacity 0 to 1",
+        "color muted to ink"
+      ],
+      "duration_ms": 120,
+      "easing": "ease",
+      "reduced_motion": "transition:none"
+    },
+    {
+      "name": "Hash glyph fade",
+      "trigger": "Normal hash pseudo-element animation applies when rendered/recreated",
+      "properties": [
+        "opacity from 0 to underlying 1"
+      ],
+      "duration_ms": 150,
+      "easing": "ease",
+      "fill_mode": "default",
+      "reduced_motion": "animation:none"
+    },
+    {
+      "name": "Copied checkmark",
+      "trigger": "Anchor click prevents default, replaces hash, attempts clipboard write, sets copied attribute",
+      "properties": [
+        "opacity"
+      ],
+      "duration_ms": 1350,
+      "easing": "ease",
+      "fill_mode": "forwards",
+      "keyframes": {
+        "0%": 0,
+        "11%": 1,
+        "89%": 1,
+        "100%": 0
+      },
+      "state_timeout_ms": 1350,
+      "repeated_clicks": "Source schedules additional removal timers and does not restart animation while data-copied already exists",
+      "clipboard_failure": "Feedback still displayed",
+      "reduced_motion": "animation:none; copied state still lasts until timer removes it"
+    },
+    {
+      "name": "Clipping placement",
+      "trigger": "Initialization, one delayed check at 1500ms, resize scheduled through requestAnimationFrame",
+      "properties": [
+        "leading absolute placement or trailing inline placement"
+      ],
+      "duration_ms": null,
+      "easing": null,
+      "scope": "Source toggles all anchors together; implementation scopes the equivalent state to the three-section group",
+      "expected_placement": "Trailing because selected heading groups clip their leading anchors",
+      "reduced_motion": "No animation"
+    },
+    {
+      "name": "Initial hash restoration",
+      "trigger": "600ms after mount if window.scrollY <4 and a valid initial hash target exists",
+      "properties": [
+        "Native scrollIntoView({block:start})",
+        "scroll-margin-top:100px"
+      ],
+      "delay_ms": 600,
+      "duration_ms": null,
+      "easing": null,
+      "reduced_motion": "No custom smooth scrolling"
+    },
+    {
+      "name": "Cards and icons",
+      "trigger": null,
+      "properties": [],
+      "duration_ms": null,
+      "easing": null,
+      "evidence": "All 11 icon invocations animated:false; selected card CSS has no hover transform/transition, and selected section markup has no entrance or looping animation",
+      "reduced_motion": "Static in both modes"
+    },
+    {
+      "name": "External card and lifecycle links",
+      "trigger": "Ordinary link activation",
+      "properties": [],
+      "duration_ms": null,
+      "easing": null,
+      "smooth_scroll": false,
+      "target": "Same tab",
+      "hover": "Card appearance unchanged; lifecycle sentence stays ink-colored and underlined",
+      "reduced_motion": "Ordinary navigation"
+    }
+  ],
+  "cleanup_requirement": "Dispose of component-local timeout IDs, pending requestAnimationFrame callbacks, and resize listeners on unmount; do not copy global source listeners or document attributes."
+}

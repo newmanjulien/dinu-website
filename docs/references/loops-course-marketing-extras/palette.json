@@ -1,0 +1,74 @@
+{
+  "colors": [
+    {
+      "role": "ink",
+      "source_token": "--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219",
+      "light": "#21201c",
+      "dark": "#eeeeec"
+    },
+    {
+      "role": "faq-question-ink",
+      "source_token": "--token-6069a1bc-df72-42e6-ae5c-4cb031f2d77e",
+      "light": "#21201c",
+      "dark": "#eeeeec"
+    },
+    {
+      "role": "muted",
+      "source_token": "--token-0d7325af-cd74-4cc9-ac1e-38bcfcff3f4e",
+      "light": "#63635e",
+      "dark": "#b5b3ad"
+    },
+    {
+      "role": "faq-answer-muted",
+      "source_token": "--token-b2f485ce-7e0b-486e-8adf-fec8c3e8d95e",
+      "light": "#63635e",
+      "dark": "#b5b3ad"
+    },
+    {
+      "role": "faq-icon-muted",
+      "source_token": "--token-390b9784-f3ae-44d2-8ca8-55f2f52314b4",
+      "light": "#63635e",
+      "dark": "#b5b3ad"
+    },
+    {
+      "role": "surface-page-start-button-text",
+      "source_token": "--token-83f5fefd-8241-47f8-8f7c-5e6247fea9aa",
+      "light": "#fdfdfc",
+      "dark": "#111110"
+    },
+    {
+      "role": "border",
+      "source_token": "--token-6b4c9de0-1933-4ebb-b983-b632663eba1c",
+      "light": "#dad9d6",
+      "dark": "#3b3a37"
+    },
+    {
+      "role": "free-gradient-start",
+      "source_token": "--token-e5fe42bb-0171-444b-bb6c-b12015a4b434",
+      "light": "#f1f0ef",
+      "dark": "#222221"
+    },
+    {
+      "role": "free-and-page-gradient-end",
+      "source_token": "--token-04e187b4-6515-4f0f-b3c0-d356152b5248",
+      "light": "#f9f9f8",
+      "dark": "#191918"
+    },
+    {
+      "role": "button-rest-end",
+      "source_token": "--token-b0856357-610e-4889-905e-d47f29499619",
+      "light": "#21201c",
+      "dark": "#eeeeec"
+    },
+    {
+      "role": "button-hover-start",
+      "source_token": "--token-d562ad1e-3b58-4610-8216-bd455396fc72",
+      "light": "#21201c",
+      "dark": "#eeeeec"
+    }
+  ],
+  "free_gradient_angle_deg": 180,
+  "page_gradient_angle_deg": 180,
+  "border_geometry": "Inset 1px pseudo-element; no content-box subtraction",
+  "source_override": "Resolve body tokens, not fallback literals"
+}

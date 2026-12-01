@@ -62,8 +62,18 @@
             alt=""
             width={brand.width}
             height={brand.height}
-            class="block max-w-full w-auto scale-95 object-contain"
-            style:height={`${brand.tileHeight}px`}
+            class={['block max-w-full w-auto scale-95 object-contain', {
+              rippling: 'h-[14px]',
+              ramp: 'h-[20.6998px]',
+              replit: 'h-[19.95px]',
+              supabase: 'h-[19.679625px]',
+              posthog: 'h-[16.49px]',
+              retool: 'h-[15.3425px]',
+              revenuecat: 'h-[24px]',
+              lattice: 'h-[17.46px]',
+              zip: 'h-[18.9525px]',
+              webflow: 'h-[17.1475px]'
+            }[brand.id]]}
           />
         </div>
       {/each}

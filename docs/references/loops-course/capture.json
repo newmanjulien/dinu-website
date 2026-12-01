@@ -1,0 +1,87 @@
+{
+  "url": "https://loops.so/transactional-email",
+  "captured_at": "2026-11-30T21:52:46.431018+00:00",
+  "published": "Nov 30, 2026, 9:39 PM UTC",
+  "modules": [
+    "https://events.framer.com/script?v=2",
+    "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/script_main.CMltNiS6.mjs",
+    "/route-schema-loader.js"
+  ],
+  "purpose": "Phase 1 reference capture: hero and bottom FAQ; source only, no browser validation.",
+  "page_module": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/z2QXUsLRRF3s_bpL3DPOiw096kwg0-F8HtXx8rB3K3k.dOWOQ7QZ.mjs",
+  "font_assets": [
+    {
+      "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wSo_ACexEPjCggA.woff2",
+      "declaration": "@font-face { font-family: \"Newsreader\"; src: url(\"https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wSo_ACexEPjCggA.woff2\"); font-style: normal; font-weight: 500 }"
+    },
+    {
+      "url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+      "declaration": "@font-face { font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2\"); font-style: normal; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }"
+    },
+    {
+      "url": "https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+      "declaration": "@font-face { font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }"
+    },
+    {
+      "url": "https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2",
+      "declaration": "@font-face { font-family: \"Inter\"; src: url(\"https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2\"); font-style: normal; font-weight: 500; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }"
+    }
+  ],
+  "font_comparison": {
+    "inter_400": "Byte-identical to static/fonts/pricing/inter-400.woff2",
+    "inter_500_first": "UjlFhCnUjxhNfep4oYBPqnEssyo.woff2 is byte-identical to static/fonts/pricing/inter-500.woff2",
+    "inter_500_final": "Later d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2 overlaps the earlier Latin declaration; saved as inter-500-final.woff2",
+    "newsreader_500": "Published static asset differs from existing variable Newsreader; saved as newsreader-500.woff2"
+  },
+  "files": {
+    "page.html": {
+      "bytes": 677070,
+      "sha256": "2075178bcf3effb21c3beb09146907066c82968349de8ea683f4b90fc1818084"
+    },
+    "AgentAssistant.Cj83_Zci.mjs": {
+      "bytes": 11313,
+      "sha256": "c221104555f6d9e5f5c6a696227264c933debc49e4d20c9df8f268fcddeb2191"
+    },
+    "hero-and-faq-rules.json": {
+      "bytes": 33390,
+      "sha256": "1bbf185ce9f335cf93a31e569baa396827f6177a9846b2d02a93596db62cca45"
+    },
+    "inter-500-final.woff2": {
+      "bytes": 28032,
+      "sha256": "2f1040eb66570b6eb6b943d10ca5d91fb8c6dddecac26fe8823627437291229b"
+    },
+    "page.css": {
+      "bytes": 308020,
+      "sha256": "43f601eb65a20e7f07dd9d594ed1ef5a4b8dcce1558ab1dbfebaee4831bc78db"
+    },
+    "LogoMarkBar.BgVaig_O.mjs": {
+      "bytes": 135619,
+      "sha256": "cd70699f844a221955c39e8461375b0a2c4e117851d02d40f44ce55bcfa8538f"
+    },
+    "transactional-page.mjs": {
+      "bytes": 71747,
+      "sha256": "e62c7d9aa8b34d2dededca3c7ea9143e225cdb4d9dd6ac83361318e1eeb1d119"
+    },
+    "action-button.published.mjs": {
+      "bytes": 10661,
+      "sha256": "ed002c24926d1e2f6017f76de06a9a586d2dbac113a9f99100fca9ef1c4b5525"
+    },
+    "Testimonials.DSWM79AL.mjs": {
+      "bytes": 18028,
+      "sha256": "31761d9d1f2cbdeb44ac92a242d1716ff4ccdcd9fc2f5df65ac08c6dc10bae00"
+    },
+    "fonts.css": {
+      "bytes": 1248,
+      "sha256": "58bdfe50d5e7c35d37d33dd4f2497788a51d6d951f1e85af0c267f2f927ef366"
+    },
+    "shared.B5LNnbL8.mjs": {
+      "bytes": 61960,
+      "sha256": "fc3ff8a20a1de1e05f4d897e2f722438952eee5eec36d2d527321752b53d7445"
+    },
+    "newsreader-500.woff2": {
+      "bytes": 44204,
+      "sha256": "ee706e36edf7266545803aa5acbd527f33f49dbb5e706d650271fef7da006eaa"
+    }
+  }
+}

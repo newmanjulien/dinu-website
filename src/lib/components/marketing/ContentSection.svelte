@@ -8,13 +8,13 @@
     body,
     children,
     id,
-    maxWidth = 936.79
+    class: className = 'max-w-[936.79px]'
   }: {
     title: string;
     body: Snippet;
     children?: Snippet;
     id?: string;
-    maxWidth?: number;
+    class?: string;
   } = $props();
 
   const revealWhenViewed: Attachment = (node) => {
@@ -50,7 +50,7 @@
 
 <div {@attach revealWhenViewed}>
   <section {id} class={['px-[18px] sm:px-8', id && 'scroll-mt-[calc(var(--site-mobile-header-height)+18px)] lg:scroll-mt-12']}>
-    <ContentMeasure {maxWidth}>
+    <ContentMeasure class={className}>
       <h2 class="font-heading text-[25px] leading-[1.8] tracking-[0.2px] text-ink">
         {title}
       </h2>

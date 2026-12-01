@@ -16,7 +16,7 @@
     height="200"
     class="pointer-events-none absolute right-[clamp(16px,calc(3vw-2px),42px)] bottom-full hidden h-auto w-[123.5px] select-none lg:block"
   />
-  <ContentMeasure maxWidth="var(--site-footer-content-width)" class="flex flex-col items-stretch gap-[33px] text-left md:flex-row md:items-center md:justify-between md:gap-8">
+  <ContentMeasure class="max-w-(--site-footer-content-width) flex flex-col items-stretch gap-[33px] text-left md:flex-row md:items-center md:justify-between md:gap-8">
     <div>
       <h2 class="font-heading text-[26px] leading-[1.08] sm:text-[36px] sm:leading-[1.06]">
         Speed up your revenue

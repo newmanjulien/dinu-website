@@ -1,0 +1,252 @@
+{
+  "source_inspection_only": true,
+  "evidence": [
+    "source/shared.B5LNnbL8.mjs",
+    "source/framer.D8wUg4Ai.mjs",
+    "source/motion.DQIWehTk.mjs",
+    "source/script_main.C5anZ5N1.mjs",
+    "source/toplevel-deps.CYy5p39B.mjs",
+    "source/CC1v860Cp.CS2Yq0Vm.mjs",
+    "source/lb2ahLiGI.BGRFSIKe.mjs"
+  ],
+  "accordion": {
+    "initial_state": "All seven Closed, explicitly selected by page",
+    "exclusive": false,
+    "cycle": [
+      "fGIDwAQIc (Open)",
+      "CIni9EISH (Closed)"
+    ],
+    "initial_animation": false,
+    "transition": {
+      "type": "spring",
+      "bounce": 0.2,
+      "duration_seconds": 0.4,
+      "delay_seconds": 0
+    },
+    "properties": {
+      "answer_height": [
+        0,
+        "auto"
+      ],
+      "answer_opacity": [
+        0,
+        1
+      ],
+      "internal_gap": [
+        0,
+        14
+      ],
+      "surrounding_layout": "Shared native/Motion layout projection"
+    },
+    "duration_solver": {
+      "module": "motion.DQIWehTk.mjs",
+      "function": "Fe",
+      "newton_iterations": 11,
+      "initial_guess": "5 / duration_seconds",
+      "damping_ratio": 0.8,
+      "mass": 1,
+      "angular_frequency": 22.485741723230994,
+      "stiffness": 505.60858084385114,
+      "damping": 35.97718675716959,
+      "progress": "1-exp(-z*w*t)*(cos(wd*t)+z/sqrt(1-z*z)*sin(wd*t)); t=0.4u; wd=w*sqrt(1-z*z); return 1 at u>=1",
+      "computed_by": "Manual transcription of source equations; captured module not executed"
+    },
+    "icon": {
+      "size": 20,
+      "viewbox": "0 0 24 24",
+      "stroke_width": 2,
+      "color": "faq-icon-muted",
+      "closed": "Plus",
+      "open": "Minus",
+      "animated": true,
+      "source_behavior": "Component identity swap under same shared layout ID; no authored rotation or path morph",
+      "crossfade_in": {
+        "progress_range": [
+          0,
+          0.5
+        ],
+        "opacity": [
+          0,
+          1
+        ],
+        "easing": "circInOut"
+      },
+      "crossfade_out": {
+        "progress_range": [
+          0.5,
+          0.95
+        ],
+        "opacity": [
+          1,
+          0
+        ],
+        "easing": "linear"
+      },
+      "transition": "Inherits item spring"
+    }
+  },
+  "actions": {
+    "selected_variants": [
+      {
+        "locations": [
+          "free-start",
+          "closing-primary"
+        ],
+        "variant": "solid",
+        "size": "lg",
+        "arrow": false,
+        "sparkle": false
+      },
+      {
+        "locations": [
+          "closing-secondary"
+        ],
+        "variant": "inline",
+        "size": "lg",
+        "arrow": true,
+        "sparkle": false
+      }
+    ],
+    "lg": {
+      "font_size": 15,
+      "min_height": 52,
+      "padding": "14px 18px",
+      "radius": 999,
+      "solid_line_height": "20px",
+      "inline_line_height": "150%",
+      "solid_tracking": "-0.01em",
+      "inline_tracking": "-0.02em",
+      "inline_arrow_size": 14
+    },
+    "hover_trigger": "Mouse enter/leave; leave resets pressed state",
+    "press_trigger": "Mouse down/up",
+    "solid_press_transform": "scale(0.98)",
+    "solid_lg_hover_transform": "none",
+    "inline_wrapper_transform": "none",
+    "transitions": {
+      "background_border_color_color": {
+        "duration_ms": 180,
+        "ease": "cubic-bezier(0.23,1,0.32,1)"
+      },
+      "shadow": {
+        "duration_ms": 220,
+        "ease": "cubic-bezier(0.23,1,0.32,1)"
+      },
+      "transform": {
+        "duration_ms": 220,
+        "ease": "cubic-bezier(0.34,1.56,0.64,1)"
+      },
+      "inline_arrow": {
+        "duration_ms": 260,
+        "ease": "cubic-bezier(0.22,1,0.36,1)",
+        "transform_hover": "translateX(4px)"
+      },
+      "inline_underline": {
+        "duration_ms": 280,
+        "ease": "cubic-bezier(0.23,1,0.32,1)",
+        "scale_x": [
+          0,
+          1
+        ],
+        "origin": "left center",
+        "bottom": -3,
+        "height": 1.5,
+        "radius": 1
+      }
+    },
+    "solid_shadow_rest": "inset 0 1px 2px surface/4%, 0 2px 5px ink/12%",
+    "solid_shadow_hover": "inset 0 1px 3px surface/6.5%, 0 3px 8px -2px ink/18%",
+    "focus": {
+      "outline": "2px solid ink",
+      "offset": 3
+    },
+    "sheen": "Selected lg size disables XL/2XL-only hover sheen. Sparkle flag controls separate sparkle icon.",
+    "navigation": "Ordinary same-tab external links; no analytics copied"
+  },
+  "heading_copy": [
+    {
+      "name": "Copy anchor visibility and color",
+      "trigger": "Heading hover, anchor focus-visible, or copied attribute; anchor hover changes color when not copied",
+      "properties": [
+        "opacity 0 to 1",
+        "color muted to ink"
+      ],
+      "duration_ms": 120,
+      "easing": "ease",
+      "reduced_motion": "transition:none"
+    },
+    {
+      "name": "Hash glyph fade",
+      "trigger": "Normal hash pseudo-element animation applies when rendered/recreated",
+      "properties": [
+        "opacity from 0 to underlying 1"
+      ],
+      "duration_ms": 150,
+      "easing": "ease",
+      "fill_mode": "default",
+      "reduced_motion": "animation:none"
+    },
+    {
+      "name": "Copied checkmark",
+      "trigger": "Anchor click prevents default, replaces hash, attempts clipboard write, sets copied attribute",
+      "properties": [
+        "opacity"
+      ],
+      "duration_ms": 1350,
+      "easing": "ease",
+      "fill_mode": "forwards",
+      "keyframes": {
+        "0%": 0,
+        "11%": 1,
+        "89%": 1,
+        "100%": 0
+      },
+      "state_timeout_ms": 1350,
+      "repeated_clicks": "Source schedules additional removal timers and does not restart animation while data-copied already exists",
+      "clipboard_failure": "Feedback still displayed",
+      "reduced_motion": "animation:none; copied state still lasts until timer removes it"
+    },
+    {
+      "name": "Clipping placement",
+      "trigger": "Initialization, one delayed check at 1500ms, resize scheduled through requestAnimationFrame",
+      "properties": [
+        "leading absolute placement or trailing inline placement"
+      ],
+      "duration_ms": null,
+      "easing": null,
+      "scope": "Only the new marketing FAQ heading",
+      "expected_placement": "Leading when it fits the FAQ outer clipping/viewport constraints; trailing when it clips. No steps-style hidden title group.",
+      "reduced_motion": "No animation"
+    },
+    {
+      "name": "Initial hash restoration",
+      "trigger": "600ms after mount if window.scrollY <4 and a valid initial hash target exists",
+      "properties": [
+        "Native scrollIntoView({block:start})",
+        "scroll-margin-top:100px"
+      ],
+      "delay_ms": 600,
+      "duration_ms": null,
+      "easing": null,
+      "reduced_motion": "No custom smooth scrolling"
+    }
+  ],
+  "source_reduced_motion": {
+    "entry_isReducedMotion": "undefined; Framer defaults false",
+    "motion_config": "never",
+    "button_branch": false,
+    "heading_copy_css": "Animations/transitions disabled under prefers-reduced-motion"
+  },
+  "local_reduced_motion": {
+    "accordion": "Settle state/height/gap/icon immediately",
+    "buttons": "Disable decorative movement and transitions",
+    "heading": "Keep existing explicit source reduced-motion behavior",
+    "note": "Accessibility accommodation requested by plan, beyond source Motion config"
+  },
+  "static_sections": {
+    "free_and_closing": "No authored entrance, loop, or scroll-reveal animation",
+    "faq_sticky": "Native sticky top120px desktop; relative below1200px"
+  },
+  "cleanup": "Cancel component-owned timers, animation frames, resize/preference listeners and stale toggle callbacks; restore natural open answer height and retain valid states on resize/repeated toggles.",
+  "semantics": "Native question buttons; aria-expanded and unique stable aria-controls/answer IDs; closed answers hidden/inert. Hero FAQ remains separate."
+}

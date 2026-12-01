@@ -7,7 +7,7 @@
 
 <FeatureIllustration
 	label="A rep applies preapproved net 45 in a software agreement. Redlines change 30 to 45 days in both Section 3 and the Order Form, while annual invoicing stays unchanged. The rep opens Changes need to be approved to see Finance, the approver for quarterly billing. The applied net-45 change needs no approval."
-	mobileCardHeight={300}
+	class="[--mobile-card-height:300px]"
 	tour={acceptChangesTour}
 >
 	{#snippet document({ revealed })}

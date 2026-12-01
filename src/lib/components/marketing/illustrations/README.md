@@ -53,7 +53,7 @@ page. There are no hidden sizing copies or overlapping action labels.
 Desktop layout uses a 400px paper row, two columns, and 20px padding and gaps.
 At container widths below 640px, the card stacks below a 480px paper row, with a
 220px card slot, 12px outer padding, 16px gaps, and 18px paper padding. Summary
-sets `mobileCardHeight={320}` to fit its explanation and negotiation advice;
+sets `class="[--mobile-card-height:320px]"` to fit its explanation and negotiation advice;
 negotiation uses 300px to fit both dropdowns and their content.
 These dimensions depend on available width and remain constant throughout playback,
 including when an action label wraps differently. Cards have 16px padding and

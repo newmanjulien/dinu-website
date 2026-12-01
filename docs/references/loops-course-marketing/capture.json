@@ -1,0 +1,418 @@
+{
+  "reference_url": "https://loops.so/marketing-email",
+  "phase_1_captured_at_utc": "2026-11-30T22:50:28.267620+00:00",
+  "publication_comment": "Published Nov 30, 2026, 10:29 PM UTC",
+  "page_optimized_at_utc": "2026-11-30T22:29:56.985Z",
+  "planning_html_fetched_at_utc": "2026-11-30T22:41:31.640241+00:00",
+  "fresh_live_fetch_at_utc": "2026-11-30T22:47:31.609991+00:00",
+  "fresh_live_sha256": "60708aee45325bb3ad5d9efd2e868783449aab268e7b59b403d04e4ee507d6e3",
+  "planning_html_sha256": "22fbdd135ef13f9179b7f529b46131372912cd827308aee422ce3d57d70051b7",
+  "live_byte_identical_to_planning": false,
+  "selected_markup_identical": true,
+  "styles_identical": true,
+  "original_sections": [
+    1,
+    4,
+    5
+  ],
+  "course_sections": [
+    1,
+    2,
+    3
+  ],
+  "capture_method": "curl downloads and HTML/CSS/module source inspection; no browser execution",
+  "application_tests_or_browser_verification_run": false,
+  "resources": [
+    {
+      "file": "source/DeHtY4563.XIfszN52.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/DeHtY4563.XIfszN52.mjs",
+      "sha256": "26a2c05da98d61375e08a08516532a80b5100c502e1ce50327247b4dd7b71e32",
+      "bytes": 2751,
+      "kind": "download"
+    },
+    {
+      "file": "source/IKTVpX5qn.C2GQUZ1H.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/IKTVpX5qn.C2GQUZ1H.mjs",
+      "sha256": "33b2544ec04faef18c0917c429fe421ce7cd407840afbb43b8993ec37c2218aa",
+      "bytes": 3016,
+      "kind": "download"
+    },
+    {
+      "file": "source/Marketing.C9wComiF.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/Marketing.C9wComiF.mjs",
+      "sha256": "d16f7de9813c5532116f1b36c4901afc93bff98acf7a55f75c48668f8b4a587b",
+      "bytes": 28991,
+      "kind": "download"
+    },
+    {
+      "file": "source/ZGlL56KHT.D-ibVOph.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/ZGlL56KHT.D-ibVOph.mjs",
+      "sha256": "d5f4c173be009c3cd7f668f52001803f11d8b75913103807730e3fbd2501a21c",
+      "bytes": 8715,
+      "kind": "download"
+    },
+    {
+      "file": "source/cnD21AQTM.C1rWdxOk.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/cnD21AQTM.C1rWdxOk.mjs",
+      "sha256": "2cc166d14d2eaa72c2bcc4930937a6b3a8755bca19eed1eaf1b8e74782610a61",
+      "bytes": 3256,
+      "kind": "download"
+    },
+    {
+      "file": "source/inline-styles.css",
+      "source_url": null,
+      "sha256": "634f278befe501157a243a7247cab9421158142ee14b6c880a4444a52f1c477d",
+      "bytes": 287754,
+      "kind": "derived source extract"
+    },
+    {
+      "file": "source/jiyAOZNbE.CqWQcrAm.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/jiyAOZNbE.CqWQcrAm.mjs",
+      "sha256": "ad8d420dc3db09721ab70515308a28df92f065c5eea4848a635d55b60f57a4c4",
+      "bytes": 2632,
+      "kind": "download"
+    },
+    {
+      "file": "source/marketing-email.html",
+      "source_url": "https://loops.so/marketing-email",
+      "sha256": "22fbdd135ef13f9179b7f529b46131372912cd827308aee422ce3d57d70051b7",
+      "bytes": 609613,
+      "kind": "download"
+    },
+    {
+      "file": "source/qUX6TkDch.Bw4w632n.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/qUX6TkDch.Bw4w632n.mjs",
+      "sha256": "ee60e14eb5c988365755fe9c9ef49bb0c2ea542fad4a8fa7ac7c2ff5e207fe31",
+      "bytes": 2876,
+      "kind": "download"
+    },
+    {
+      "file": "source/rBV10wjU7.Bw8jtG3y.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/rBV10wjU7.Bw8jtG3y.mjs",
+      "sha256": "cbd799485697d320005b33d720affbecb4f4142122ebbb3c9e99ccddecdbfb94",
+      "bytes": 3109,
+      "kind": "download"
+    },
+    {
+      "file": "source/sFjCGjy1B.C7EvgAtA.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/sFjCGjy1B.C7EvgAtA.mjs",
+      "sha256": "dcdd75328c1fe55583269bc67451eabdacd9ca12c53512c23f74cef792d40f4c",
+      "bytes": 4282,
+      "kind": "download"
+    },
+    {
+      "file": "source/script_main.C5anZ5N1.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/script_main.C5anZ5N1.mjs",
+      "sha256": "379b35752a95a7576ceffcf804a28a7ec763466e4710114a6bc3e13ca3d6917b",
+      "bytes": 31898,
+      "kind": "download"
+    },
+    {
+      "file": "source/selected-svg-definitions.svg",
+      "source_url": null,
+      "sha256": "0e1357b334b867cfd512b0e33f8bea8bd74c9dd6c8f6935ba4277b90b1fd93bc",
+      "bytes": 16604,
+      "kind": "derived source extract"
+    },
+    {
+      "file": "source/shared.B5LNnbL8.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/shared.B5LNnbL8.mjs",
+      "sha256": "fc3ff8a20a1de1e05f4d897e2f722438952eee5eec36d2d527321752b53d7445",
+      "bytes": 61960,
+      "kind": "download"
+    },
+    {
+      "file": "source/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+      "sha256": "4c2e59466cddc3f4dfdb3bc03ec216b0a32a48a47d25c24f2df34a9c55762e52",
+      "bytes": 61840,
+      "kind": "download"
+    },
+    {
+      "file": "source/x83g6fSV3.CATDKOzC.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/x83g6fSV3.CATDKOzC.mjs",
+      "sha256": "0745cf3939e193a8f21dc481120aaff6f493e5552734f5d5ab61c68ed7062a46",
+      "bytes": 1765,
+      "kind": "download"
+    },
+    {
+      "file": "source/z0sD2I3xx.CjLCTK-O.mjs",
+      "source_url": "https://framerusercontent.com/sites/6mKmSN0Irj9Tv9spjec3zG/z0sD2I3xx.CjLCTK-O.mjs",
+      "sha256": "16a1bca69a97434d459881807578a1f25f05af17a47294d97e11ad15522125ff",
+      "bytes": 8709,
+      "kind": "download"
+    },
+    {
+      "file": "fonts/newsreader-500.woff2",
+      "source_url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wSo_ACexEPjCggA.woff2",
+      "sha256": "ee706e36edf7266545803aa5acbd527f33f49dbb5e706d650271fef7da006eaa",
+      "bytes": 44204,
+      "kind": "download"
+    },
+    {
+      "file": "fonts/newsreader-600.woff2",
+      "source_url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wpojACexEPjCggA.woff2",
+      "sha256": "bcb401a81f01194439f7bd206b109a2b17c0a65d0f75538b392ff00843e89459",
+      "bytes": 44780,
+      "kind": "download"
+    },
+    {
+      "file": "fonts/inter-400.woff2",
+      "source_url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+      "sha256": "362b168da82d69bc67d2a358fa20c59151cb4ceac8a5506be6baef5e6827fa42",
+      "bytes": 27380,
+      "kind": "download"
+    },
+    {
+      "file": "fonts/inter-500.woff2",
+      "source_url": "https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+      "sha256": "216fcca1239e2ce6a2cc6009eac87e7a90ae36e3e0bf1992fdf712f83f58ef06",
+      "bytes": 27996,
+      "kind": "download"
+    },
+    {
+      "file": "fonts/inter-600.woff2",
+      "source_url": "https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+      "sha256": "236c9fe41df720209dd1a1f942b5c95e338831b29df381e8ce9f405b40a9209a",
+      "bytes": 28088,
+      "kind": "download"
+    },
+    {
+      "file": "fonts/inter-500-final.woff2",
+      "source_url": "https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2",
+      "sha256": "2f1040eb66570b6eb6b943d10ca5d91fb8c6dddecac26fe8823627437291229b",
+      "bytes": 28032,
+      "kind": "download"
+    }
+  ],
+  "live_difference": "Only Cloudflare email-protection token in the unrelated footer; full HTML is identical after normalizing that token. Selected sections and all style blocks are byte-identical.",
+  "live_html_equal_after_email_token_normalization": true,
+  "phase_1_completed_at_utc": "2026-11-30T22:53:04.589062+00:00",
+  "artifacts": [
+    {
+      "file": "README.md",
+      "sha256": "c7c374ca66bf1fbc761762516e5dd8191c196ed0df75b5d315fcc4c4522db8f2",
+      "bytes": 11767
+    },
+    {
+      "file": "font-declarations.json",
+      "sha256": "6e9d186a363e26912d20d87e6ea66b90829a012f6ea7e1f78699de62e96dd996",
+      "bytes": 90418
+    },
+    {
+      "file": "fonts/inter-400.woff2",
+      "sha256": "362b168da82d69bc67d2a358fa20c59151cb4ceac8a5506be6baef5e6827fa42",
+      "bytes": 27380
+    },
+    {
+      "file": "fonts/inter-500-final.woff2",
+      "sha256": "2f1040eb66570b6eb6b943d10ca5d91fb8c6dddecac26fe8823627437291229b",
+      "bytes": 28032
+    },
+    {
+      "file": "fonts/inter-500.woff2",
+      "sha256": "216fcca1239e2ce6a2cc6009eac87e7a90ae36e3e0bf1992fdf712f83f58ef06",
+      "bytes": 27996
+    },
+    {
+      "file": "fonts/inter-600.woff2",
+      "sha256": "236c9fe41df720209dd1a1f942b5c95e338831b29df381e8ce9f405b40a9209a",
+      "bytes": 28088
+    },
+    {
+      "file": "fonts/newsreader-500.woff2",
+      "sha256": "ee706e36edf7266545803aa5acbd527f33f49dbb5e706d650271fef7da006eaa",
+      "bytes": 44204
+    },
+    {
+      "file": "fonts/newsreader-600.woff2",
+      "sha256": "bcb401a81f01194439f7bd206b109a2b17c0a65d0f75538b392ff00843e89459",
+      "bytes": 44780
+    },
+    {
+      "file": "fonts.css",
+      "sha256": "2fa0e655933dcf53eae2648ea8e5caa28bc8dcd09469fbbad7023b6d007ac152",
+      "bytes": 1804
+    },
+    {
+      "file": "heading-links.source.txt",
+      "sha256": "630cc0f988e077c16344871d32421a9f84486e63f822bed165eea730d04158d1",
+      "bytes": 7033
+    },
+    {
+      "file": "icons/1-marketing.svg",
+      "sha256": "52c0e6536f6a82c2ed6f7fffd369227b9c1033f5f9fd2fae486d3b45ac4ee778",
+      "bytes": 1249
+    },
+    {
+      "file": "icons/1-product.svg",
+      "sha256": "c8057068f7541e99347cc1d2cfacb0bbfd59a5b1e17971715c624b99889de07f",
+      "bytes": 1064
+    },
+    {
+      "file": "icons/1-transactional.svg",
+      "sha256": "86256f1704324fbf71dd019b1eb1f30a4e4df4ff51d9cb967e834699b59df817",
+      "bytes": 1336
+    },
+    {
+      "file": "icons/4-product-launches.svg",
+      "sha256": "e3d94404d6038e0acb2c6fb6ce9dc7dba775754f49aae76ebf3b0410c85352b3",
+      "bytes": 2333
+    },
+    {
+      "file": "icons/4-product-updates.svg",
+      "sha256": "318d532bd29e98922d22d76a16a75b5c4ffb35f1d164d43219b74f964da74446",
+      "bytes": 2124
+    },
+    {
+      "file": "icons/4-seasonal-campaigns.svg",
+      "sha256": "5341d948314c4508018548ddd96c217781d87724d7dc2eb8a73f5d7c5e6e7e42",
+      "bytes": 1340
+    },
+    {
+      "file": "icons/4-surveys.svg",
+      "sha256": "33c76458385d1c6f276347152ed1eb456bf1b521d6f282f2825aa847f40b6481",
+      "bytes": 1774
+    },
+    {
+      "file": "icons/5-activation.svg",
+      "sha256": "f717a658ac72f583617dca74ffd48211105f03bfe4acbf273ca1a5c14a59dd65",
+      "bytes": 862
+    },
+    {
+      "file": "icons/5-product-update.svg",
+      "sha256": "52c0e6536f6a82c2ed6f7fffd369227b9c1033f5f9fd2fae486d3b45ac4ee778",
+      "bytes": 1249
+    },
+    {
+      "file": "icons/5-trial-conversion.svg",
+      "sha256": "eb1f434f30d28eb7c6b69929ee64e844c941ab050a6859ca81438aac4a045858",
+      "bytes": 1444
+    },
+    {
+      "file": "icons/5-winback.svg",
+      "sha256": "7338fc0fa3054d0bf2f12e8d862c4453ebdfd56985df36135ecf2311b8880890",
+      "bytes": 970
+    },
+    {
+      "file": "icons.json",
+      "sha256": "1028949eff5cd21d73e5fa95ea15309903bba066df79b89a6b9d1d019ed24c80",
+      "bytes": 22194
+    },
+    {
+      "file": "motion.json",
+      "sha256": "ac17bc7ac4a8fa2cc317e961b1c24bc888d254e8a11720cdb722e096ad386b41",
+      "bytes": 3919
+    },
+    {
+      "file": "resolved-fonts.json",
+      "sha256": "066692b4173fc83e196b1a9d942ed9609dbd2e1a4669dc939d68854ad8ba457e",
+      "bytes": 3421
+    },
+    {
+      "file": "sections.json",
+      "sha256": "032443e2b5e8430fdfe312c64c00f95d039e1b2c96293e09231b7dc4e14fe163",
+      "bytes": 9866
+    },
+    {
+      "file": "selected-rules.css",
+      "sha256": "58d16aaa87a0ee91a529673a229ec0741ddb382dc38f864c96a1c9ca185f5375",
+      "bytes": 106624
+    },
+    {
+      "file": "selected-rules.json",
+      "sha256": "d906d9610930db1939bc0ccdbaaa4247370cfcc47e6f59437bbafcc441ad7627",
+      "bytes": 117762
+    },
+    {
+      "file": "selected-sections.html",
+      "sha256": "4f90498de38515571aec18bcdbe0411a6b4e204f2e12c7cd6bc188182d76e901",
+      "bytes": 14848
+    },
+    {
+      "file": "source/DeHtY4563.XIfszN52.mjs",
+      "sha256": "26a2c05da98d61375e08a08516532a80b5100c502e1ce50327247b4dd7b71e32",
+      "bytes": 2751
+    },
+    {
+      "file": "source/IKTVpX5qn.C2GQUZ1H.mjs",
+      "sha256": "33b2544ec04faef18c0917c429fe421ce7cd407840afbb43b8993ec37c2218aa",
+      "bytes": 3016
+    },
+    {
+      "file": "source/Marketing.C9wComiF.mjs",
+      "sha256": "d16f7de9813c5532116f1b36c4901afc93bff98acf7a55f75c48668f8b4a587b",
+      "bytes": 28991
+    },
+    {
+      "file": "source/ZGlL56KHT.D-ibVOph.mjs",
+      "sha256": "d5f4c173be009c3cd7f668f52001803f11d8b75913103807730e3fbd2501a21c",
+      "bytes": 8715
+    },
+    {
+      "file": "source/cnD21AQTM.C1rWdxOk.mjs",
+      "sha256": "2cc166d14d2eaa72c2bcc4930937a6b3a8755bca19eed1eaf1b8e74782610a61",
+      "bytes": 3256
+    },
+    {
+      "file": "source/inline-styles.css",
+      "sha256": "634f278befe501157a243a7247cab9421158142ee14b6c880a4444a52f1c477d",
+      "bytes": 287754
+    },
+    {
+      "file": "source/jiyAOZNbE.CqWQcrAm.mjs",
+      "sha256": "ad8d420dc3db09721ab70515308a28df92f065c5eea4848a635d55b60f57a4c4",
+      "bytes": 2632
+    },
+    {
+      "file": "source/marketing-email.html",
+      "sha256": "22fbdd135ef13f9179b7f529b46131372912cd827308aee422ce3d57d70051b7",
+      "bytes": 609613
+    },
+    {
+      "file": "source/qUX6TkDch.Bw4w632n.mjs",
+      "sha256": "ee60e14eb5c988365755fe9c9ef49bb0c2ea542fad4a8fa7ac7c2ff5e207fe31",
+      "bytes": 2876
+    },
+    {
+      "file": "source/rBV10wjU7.Bw8jtG3y.mjs",
+      "sha256": "cbd799485697d320005b33d720affbecb4f4142122ebbb3c9e99ccddecdbfb94",
+      "bytes": 3109
+    },
+    {
+      "file": "source/sFjCGjy1B.C7EvgAtA.mjs",
+      "sha256": "dcdd75328c1fe55583269bc67451eabdacd9ca12c53512c23f74cef792d40f4c",
+      "bytes": 4282
+    },
+    {
+      "file": "source/script_main.C5anZ5N1.mjs",
+      "sha256": "379b35752a95a7576ceffcf804a28a7ec763466e4710114a6bc3e13ca3d6917b",
+      "bytes": 31898
+    },
+    {
+      "file": "source/selected-svg-definitions.svg",
+      "sha256": "0e1357b334b867cfd512b0e33f8bea8bd74c9dd6c8f6935ba4277b90b1fd93bc",
+      "bytes": 16604
+    },
+    {
+      "file": "source/shared.B5LNnbL8.mjs",
+      "sha256": "fc3ff8a20a1de1e05f4d897e2f722438952eee5eec36d2d527321752b53d7445",
+      "bytes": 61960
+    },
+    {
+      "file": "source/vCalQD5_O10vtc2M3THpUZCbAFoOTa4Xeue2yCzoM7w.CcP2HUdl.mjs",
+      "sha256": "4c2e59466cddc3f4dfdb3bc03ec216b0a32a48a47d25c24f2df34a9c55762e52",
+      "bytes": 61840
+    },
+    {
+      "file": "source/x83g6fSV3.CATDKOzC.mjs",
+      "sha256": "0745cf3939e193a8f21dc481120aaff6f493e5552734f5d5ab61c68ed7062a46",
+      "bytes": 1765
+    },
+    {
+      "file": "source/z0sD2I3xx.CjLCTK-O.mjs",
+      "sha256": "16a1bca69a97434d459881807578a1f25f05af17a47294d97e11ad15522125ff",
+      "bytes": 8709
+    }
+  ]
+}

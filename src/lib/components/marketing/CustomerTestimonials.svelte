@@ -12,9 +12,11 @@
           alt=""
           width={brand.width}
           height={brand.height}
-          class="block max-w-full w-auto object-contain object-left"
-          class:brightness-0={brand.id === 'replit'}
-          style={`height: ${testimonial.displayHeight}px`}
+          class={['block max-w-full w-auto object-contain object-left', {
+            rippling: 'h-[18px]',
+            ramp: 'h-[23.5225px]',
+            replit: 'h-[23.1px] brightness-0'
+          }[testimonial.brandId]]}
         />
       </div>
 

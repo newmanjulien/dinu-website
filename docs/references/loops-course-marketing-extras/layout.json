@@ -1,0 +1,167 @@
+{
+  "breakpoints": {
+    "desktop": "min-width:1200px",
+    "tablet": "min-width:810px and max-width:1199.98px",
+    "phone": "max-width:809.98px"
+  },
+  "shell": {
+    "main_display": "contents",
+    "outer_width": "100%",
+    "gap": 0,
+    "background": "180deg surface to gradient-end"
+  },
+  "free_start": {
+    "outer": {
+      "padding": "32px 24px",
+      "phone_padding": "24px",
+      "width": "100%",
+      "inner_max_width": 1248
+    },
+    "card": {
+      "radius": 16,
+      "border": "inset 1px",
+      "overflow": "clip",
+      "columns": "repeat(auto-fill,minmax(520px,1fr))",
+      "auto_rows": "min-content",
+      "column_gap": 64,
+      "row_gap": 32,
+      "padding": "56px 40px",
+      "source_inline_width_override": "width:100%;max-width:100%"
+    },
+    "copy": {
+      "gap": 20,
+      "paragraph_max_width": 640,
+      "button_width": "intrinsic"
+    },
+    "facts": {
+      "columns": "repeat(auto-fill,minmax(240px,1fr))",
+      "column_gap": 32,
+      "row_gap": 28,
+      "auto_rows": "min-content",
+      "fact_gap": 6,
+      "fact_padding": "14px 0 0",
+      "divider": "inset 1px top"
+    },
+    "phone": {
+      "card_display": "flex column",
+      "gap": 24,
+      "padding": "32px 24px",
+      "copy_width": "100%",
+      "button_width": "100%",
+      "fact_columns": "repeat(auto-fill,minmax(120px,1fr))"
+    }
+  },
+  "faq": {
+    "outer": {
+      "padding": "64px 24px 96px",
+      "border": "inset 1px top",
+      "overflow": "clip",
+      "display": "row",
+      "gap": 64,
+      "align": "start",
+      "justify": "center"
+    },
+    "introduction": {
+      "width": 320,
+      "max_width": 320,
+      "gap": 28,
+      "position": "sticky",
+      "top": 120
+    },
+    "accordion": {
+      "flex": "1 0 0",
+      "width": 1,
+      "max_width": 864,
+      "gap": 8
+    },
+    "tablet": {
+      "outer_display": "column",
+      "outer_gap": 28,
+      "introduction_width": "92%",
+      "introduction_max_width": 700,
+      "introduction_position": "relative",
+      "top": "unset",
+      "accordion_flex": "none",
+      "accordion_width": "100%",
+      "accordion_max_width": 700
+    },
+    "phone": {
+      "outer_display": "column",
+      "outer_gap": 28,
+      "outer_padding": "48px 24px 72px",
+      "introduction_width": "100%",
+      "introduction_max_width": 700,
+      "introduction_position": "relative",
+      "top": "unset",
+      "accordion_flex": "none",
+      "accordion_width": "100%",
+      "accordion_max_width": 700
+    },
+    "item": {
+      "padding": "22px 24px",
+      "radius": 12,
+      "border": "inset 1px",
+      "overflow": "clip",
+      "width": "100%",
+      "question_icon_gap": 14,
+      "icon_size": 20,
+      "open_gap": 14,
+      "closed_gap": 0,
+      "closed_answer_height": 0,
+      "closed_answer_opacity": 0,
+      "open_answer_height": "auto",
+      "open_answer_opacity": 1
+    },
+    "heading_id": "frequently-asked-questions",
+    "scroll_margin_top": 100,
+    "heading_copy": "only selected new heading override"
+  },
+  "closing_cta": {
+    "outer": {
+      "padding": "64px 24px 80px",
+      "border": "inset 1px top",
+      "overflow": "clip",
+      "inner_max_width": 1248
+    },
+    "component": {
+      "width": "100%",
+      "max_width": "100%",
+      "gap": 24,
+      "padding": 0,
+      "overflow": "visible",
+      "alignment": "start"
+    },
+    "content": {
+      "gap": 8,
+      "description_max_width": 640,
+      "heading_wrap": "balance",
+      "description_wrap": "pretty",
+      "min_width": 0
+    },
+    "actions": {
+      "direction": "row",
+      "gap": 24,
+      "width": "min-content",
+      "alignment": "center",
+      "containers_width": "auto"
+    },
+    "phone": {
+      "outer_padding": "48px 24px 64px",
+      "component_gap": 20,
+      "actions_direction": "column",
+      "actions_gap": 16,
+      "actions_width": "100%",
+      "primary_width": "100%",
+      "secondary_width": "intrinsic"
+    },
+    "settings": {
+      "eyebrow": false,
+      "internal_top_rule": false,
+      "description": true,
+      "secondary": true,
+      "new_tab": false,
+      "secondary_new_tab": false
+    }
+  },
+  "sizing_note": "All dimensions in CSS pixels unless a CSS expression/string is given. Auto-fill grids remain width-dependent, including phone facts."
+}

@@ -1,0 +1,291 @@
+[
+  {
+    "original_number": 1,
+    "class": "framer-xgrnui",
+    "links": [
+      {
+        "text": "",
+        "href": "#1-where-marketing-email-fits",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#1-where-marketing-email-fits"
+      },
+      {
+        "text": "",
+        "href": "#marketing",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#marketing"
+      },
+      {
+        "text": "ProductSent automatically as people use your app, like onboarding.",
+        "href": "./product-email",
+        "class": "framer-l8gn1y framer-qd018",
+        "course_destination": "https://loops.so/product-email"
+      },
+      {
+        "text": "TransactionalSent to one person right after they do something, like a receipt.",
+        "href": "./transactional-email",
+        "class": "framer-ayultw framer-qd018",
+        "course_destination": "https://loops.so/transactional-email"
+      }
+    ],
+    "headings": [
+      {
+        "text": "1. Where marketing email fits",
+        "id": "1-where-marketing-email-fits",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1okj5jz",
+          "data-styles-preset": "x83g6fSV3",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;--framer-text-color:var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219);position:relative;scroll-margin-top:100px",
+          "id": "1-where-marketing-email-fits",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "1-where-marketing-email-fits",
+        "copy_url": "CURRENT_ORIGIN/course#1-where-marketing-email-fits"
+      },
+      {
+        "text": "Marketing",
+        "id": "marketing",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start;position:relative;scroll-margin-top:100px",
+          "id": "marketing",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "marketing",
+        "copy_url": "CURRENT_ORIGIN/course#marketing"
+      },
+      {
+        "text": "Product",
+        "id": null,
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "text": "Transactional",
+        "id": null,
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      }
+    ],
+    "course_number": 1
+  },
+  {
+    "original_number": 4,
+    "class": "framer-1wvi0qg",
+    "links": [
+      {
+        "text": "",
+        "href": "#4-campaigns-for-your-customers",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#2-campaigns-for-your-customers"
+      },
+      {
+        "text": "Product launchesRally your audience for a Product Hunt or big feature launch.",
+        "href": "./examples/product-hunt-launch-email-examples",
+        "class": "framer-13ytrkb framer-qd018",
+        "course_destination": "https://loops.so/examples/product-hunt-launch-email-examples"
+      },
+      {
+        "text": "Product updatesAnnounce new features and share what you have shipped.",
+        "href": "./examples/product-update-email-examples",
+        "class": "framer-1q0sxn0 framer-qd018",
+        "course_destination": "https://loops.so/examples/product-update-email-examples"
+      },
+      {
+        "text": "SurveysCollect feedback and NPS from your whole audience at once.",
+        "href": "./examples/survey-email-examples",
+        "class": "framer-1h4b4wy framer-qd018",
+        "course_destination": "https://loops.so/examples/survey-email-examples"
+      },
+      {
+        "text": "Seasonal campaignsSend year-in-review emails and holiday campaigns.",
+        "href": "./examples/new-year-email-examples",
+        "class": "framer-4xe3yw framer-qd018",
+        "course_destination": "https://loops.so/examples/new-year-email-examples"
+      }
+    ],
+    "headings": [
+      {
+        "text": "4. Campaigns for your customers",
+        "id": "4-campaigns-for-your-customers",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1okj5jz",
+          "data-styles-preset": "x83g6fSV3",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;--framer-text-color:var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219);position:relative;scroll-margin-top:100px",
+          "id": "4-campaigns-for-your-customers",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "2-campaigns-for-your-customers",
+        "copy_url": "CURRENT_ORIGIN/course#2-campaigns-for-your-customers"
+      },
+      {
+        "text": "Product launches",
+        "id": null,
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "text": "Product updates",
+        "id": null,
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "text": "Surveys",
+        "id": null,
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      },
+      {
+        "text": "Seasonal campaigns",
+        "id": null,
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "style": "--framer-text-alignment:start"
+        }
+      }
+    ],
+    "course_number": 2
+  },
+  {
+    "original_number": 5,
+    "class": "framer-emzwh2",
+    "links": [
+      {
+        "text": "",
+        "href": "#5-automate-around-customer-behavior",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#3-automate-around-customer-behavior"
+      },
+      {
+        "text": "Set the trigger, branch, and exit rules for each lifecycle Workflow.",
+        "href": "./resources/lifecycle-email",
+        "class": "framer-text framer-styles-preset-1wicq5s",
+        "course_destination": "https://loops.so/resources/lifecycle-email"
+      },
+      {
+        "text": "",
+        "href": "#activation",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#activation"
+      },
+      {
+        "text": "",
+        "href": "#trial-conversion",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#trial-conversion"
+      },
+      {
+        "text": "",
+        "href": "#product-update",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#product-update"
+      },
+      {
+        "text": "",
+        "href": "#winback",
+        "class": "framer-text cl-h-anchor",
+        "course_destination": "#winback"
+      }
+    ],
+    "headings": [
+      {
+        "text": "5. Automate around customer behavior",
+        "id": "5-automate-around-customer-behavior",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-1okj5jz",
+          "data-styles-preset": "x83g6fSV3",
+          "dir": "auto",
+          "style": "--framer-text-alignment:left;--framer-text-color:var(--token-e5dd00a8-a1c8-408b-b050-1cf1ab615219);position:relative;scroll-margin-top:100px",
+          "id": "5-automate-around-customer-behavior",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "3-automate-around-customer-behavior",
+        "copy_url": "CURRENT_ORIGIN/course#3-automate-around-customer-behavior"
+      },
+      {
+        "text": "Activation",
+        "id": "activation",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "id": "activation",
+          "style": "position:relative;scroll-margin-top:100px",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "activation",
+        "copy_url": "CURRENT_ORIGIN/course#activation"
+      },
+      {
+        "text": "Trial conversion",
+        "id": "trial-conversion",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "id": "trial-conversion",
+          "style": "position:relative;scroll-margin-top:100px",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "trial-conversion",
+        "copy_url": "CURRENT_ORIGIN/course#trial-conversion"
+      },
+      {
+        "text": "Product update",
+        "id": "product-update",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "id": "product-update",
+          "style": "position:relative;scroll-margin-top:100px",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "product-update",
+        "copy_url": "CURRENT_ORIGIN/course#product-update"
+      },
+      {
+        "text": "Winback",
+        "id": "winback",
+        "attributes": {
+          "class": "framer-text framer-styles-preset-8xkngi",
+          "data-styles-preset": "ZGlL56KHT",
+          "dir": "auto",
+          "id": "winback",
+          "style": "position:relative;scroll-margin-top:100px",
+          "data-cl-anchored": "1"
+        },
+        "course_id": "winback",
+        "copy_url": "CURRENT_ORIGIN/course#winback"
+      }
+    ],
+    "course_number": 3
+  }
+]

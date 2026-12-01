@@ -12,7 +12,7 @@
 </script>
 
 <div class="w-full px-[18px] sm:px-8">
-  <ContentMeasure maxWidth="var(--site-container-width)" class={className}>
+  <ContentMeasure class={`max-w-(--site-container-width) ${className ?? ''}`}>
     {@render children()}
   </ContentMeasure>
 </div>

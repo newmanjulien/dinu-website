@@ -1,0 +1,94 @@
+<script lang="ts">
+  import { replaceState } from '$app/navigation';
+  import { page } from '$app/state';
+  import { onDestroy } from 'svelte';
+
+  let { id, trailing }: { id: string; trailing: boolean } = $props();
+  let copied = $state(false);
+  const feedbackTimers = new Set<number>();
+
+  function copyLink(event: MouseEvent) {
+    event.preventDefault();
+    const anchor = event.currentTarget as HTMLAnchorElement;
+
+    try {
+      replaceState(anchor.hash, page.state);
+    } catch {
+      // Copy feedback remains available if history replacement is unavailable.
+    }
+
+    try {
+      navigator.clipboard
+        ?.writeText(window.location.origin + window.location.pathname + anchor.hash)
+        .catch(() => {});
+    } catch {
+      // The reference also shows feedback when clipboard access fails.
+    }
+
+    copied = true;
+    // Repeated clicks keep the current animation and schedule separate removals.
+    const timer = window.setTimeout(() => {
+      copied = false;
+      feedbackTimers.delete(timer);
+    }, 1350);
+    feedbackTimers.add(timer);
+  }
+
+  onDestroy(() => {
+    feedbackTimers.forEach((timer) => window.clearTimeout(timer));
+  });
+</script>
+
+<a
+  class="
+    absolute left-[-1.15em] top-0 inline-flex items-center h-[1em] pt-[0.14em] opacity-0
+    [transition:opacity_120ms_ease,color_120ms_ease] no-underline text-(--course-steps-muted)
+    [font-family:inherit] text-[length:inherit] [font-style:inherit] font-semibold leading-[inherit]
+    tracking-[inherit] cursor-pointer select-none before:content-['#']
+    before:animate-[hash-in_150ms_ease] data-copied:before:content-[''] data-copied:before:inline-block
+    data-copied:before:w-[0.26em] data-copied:before:h-[0.52em] data-copied:before:mt-[-0.3em]
+    data-copied:before:mx-[0.15em] data-copied:before:mb-0
+    data-copied:before:[border:solid_currentColor] data-copied:before:[border-width:0_0.085em_0.085em_0]
+    data-copied:before:[transform:rotate(45deg)]
+    data-copied:before:animate-[copied-checkmark_1350ms_ease_forwards]
+    [.course-copy-heading:hover>&]:opacity-100 focus-visible:opacity-100 data-copied:opacity-100
+    [&:hover:not([data-copied])]:text-(--course-steps-ink)
+    focus-visible:[outline:2px_solid_var(--course-steps-ink)] focus-visible:outline-offset-[2px]
+    focus-visible:rounded-[4px] data-trailing:static data-trailing:inline-block data-trailing:w-0
+    data-trailing:h-auto data-trailing:pt-0 data-trailing:whitespace-nowrap
+    data-trailing:before:ml-[0.3em] data-trailing:data-copied:before:ml-[0.45em]
+    data-trailing:data-copied:before:align-[0.2em] [@media(max-width:767px)]:left-[-1em]
+    [@media(max-width:767px)]:text-[0.85em] motion-reduce:animate-none! motion-reduce:transition-none!
+    motion-reduce:before:animate-none! motion-reduce:before:transition-none!
+  "
+  data-trailing={trailing ? '' : undefined}
+  href={`#${id}`}
+  aria-label="Copy link to this section"
+  title="Copy link to this section"
+  data-course-section-link
+  data-copied={copied ? '' : undefined}
+  onclick={copyLink}
+></a>
+
+<style>
+  @keyframes -global-hash-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes -global-copied-checkmark {
+    0% {
+      opacity: 0;
+    }
+    11% {
+      opacity: 1;
+    }
+    89% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+</style>

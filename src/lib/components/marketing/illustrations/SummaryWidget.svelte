@@ -7,7 +7,7 @@
 
 <FeatureIllustration
 	label="A rep clicks an already-highlighted publicity clause to reveal a plain English explanation, then opens How to negotiate. Listing the customer's name and logo does not permit testimonials, case studies, press releases, or implied endorsement. The rep can offer the preapproved option of requiring written permission first. The animation explains this option without changing the contract."
-	mobileCardHeight={320}
+	class="[--mobile-card-height:320px]"
 	tour={summaryTour}
 >
 	{#snippet document()}
