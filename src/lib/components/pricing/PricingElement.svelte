@@ -1,5 +1,7 @@
 <script lang="ts">
+  import { page } from '$app/state';
   import { onMount } from 'svelte';
+  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
   import PricingBackground from './PricingBackground.svelte';
   import PricingSlider from './PricingSlider.svelte';
   import {
@@ -15,6 +17,7 @@
   } from './pricing-model';
 
   type ButtonState = 'selected' | 'departed' | 'idle';
+  type CtaLinkProps = { href: string; target?: string; rel?: string };
 
   let position = $state(STOP_POSITIONS[FIRST_GROWTH_STOP]);
   let buttonSelection = $state<{ tier: PricingTier; departed: boolean }>({
@@ -105,11 +108,11 @@
   <p class="mt-0.5 text-[0.8125rem] leading-[1.45] text-pretty text-pricing-muted">{note}</p>
 {/snippet}
 
-{#snippet cta(label: string, state: ButtonState, href?: string)}
+{#snippet cta(label: string, state: ButtonState, linkProps?: CtaLinkProps)}
   <svelte:element
-    this={href ? 'a' : 'button'}
-    type={href ? undefined : 'button'}
-    {href}
+    this={linkProps ? 'a' : 'button'}
+    type={linkProps ? undefined : 'button'}
+    {...linkProps}
     data-state={state}
     class="
       relative isolate m-0 inline-flex h-11 w-full cursor-pointer appearance-none items-center justify-center
@@ -278,7 +281,13 @@
             @max-[719px]/lm:border-t @max-[719px]/lm:border-pricing-border @max-[719px]/lm:px-5 @max-[719px]/lm:pt-4
             @max-[719px]/lm:pb-5
           ">
-            {@render cta(tier === 'custom' ? 'Contact us' : 'Start for free', getButtonState(tier), tier === 'custom' ? 'mailto:julien@dinu.co' : undefined)}
+            {@render cta(
+              tier === 'custom' ? 'Contact us' : 'Start for free',
+              getButtonState(tier),
+              tier === 'custom'
+                ? { href: 'mailto:julien@dinu.co' }
+                : getPortalAuthLinkProps('create-account', page.url.pathname)
+            )}
           </div>
         </section>
       {/each}
@@ -299,6 +308,6 @@
     text-pricing-ink antialiased [font-style:normal] [line-height:normal] max-[810px]:block
     motion-safe:animate-pricing-bar-in
   " use:portal>
-    {@render cta('Start for free', 'selected')}
+    {@render cta('Start for free', 'selected', getPortalAuthLinkProps('create-account', page.url.pathname))}
   </div>
 {/if}

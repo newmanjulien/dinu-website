@@ -4,7 +4,7 @@
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
   import CustomerLogos from '$lib/components/marketing/CustomerLogos.svelte';
   import ProductAnimation from '$lib/components/product-animation/ProductAnimation.svelte';
-  import { createPortalAuthUrl } from '$lib/utils/portal-auth';
+  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
 
   let { id }: { id?: string } = $props();
 </script>
@@ -37,9 +37,7 @@
       motion-safe:[--hero-enter-offset:10px] mt-[28px] flex flex-wrap items-center gap-[12px]
     ">
       <ButtonLink
-        href={createPortalAuthUrl('join', '/')}
-        target="_blank"
-        rel="noopener noreferrer"
+        {...getPortalAuthLinkProps('create-account')}
         variant="primary"
         size="large"
         shape="soft-pill"

@@ -3,7 +3,7 @@
   import BrandLogo from '$lib/components/site/BrandLogo.svelte';
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
-  import { createPortalAuthUrl } from '$lib/utils/portal-auth';
+  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
 </script>
 
 <header class="site-header relative z-[1] hidden h-[72px] shrink-0 items-center md:flex">
@@ -28,16 +28,12 @@
 
       <div class="flex items-center gap-[10px]">
         <ButtonLink
-          href={createPortalAuthUrl('login', page.url.pathname)}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...getPortalAuthLinkProps('login', page.url.pathname)}
           variant="secondary"
           size="small"
         >Log in</ButtonLink>
         <ButtonLink
-          href={createPortalAuthUrl('join', page.url.pathname)}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...getPortalAuthLinkProps('create-account', page.url.pathname)}
           variant="primary"
           size="small"
         >Start for free</ButtonLink>

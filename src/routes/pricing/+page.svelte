@@ -10,25 +10,25 @@
     {
       question: "Wait, what’s your price again?",
       answers: [
-        `Up to ${FREE_ALLOWANCE} signed contracts each month is free. Once you exceed that limit, Growth charges for all signed contracts, starting at $${PRICING_BANDS[0].rate} each.`
+        `Use our Free plan which is free forever and gives you up to ${FREE_ALLOWANCE} signed contracts each month. Once you exceed that limit, the Growth plan charges you per contract signed and starts at $${PRICING_BANDS[0].rate} per contract.`
       ]
     },
     {
+      question: 'What does the free plan include?',
+      answers: [
+        `The free plan give you up to ${FREE_ALLOWANCE} signed contracts each month. You also get support from Dinu's Legal Ops Managers and access to all the features in the Growth plan.`
+      ]
+    },
+      {
       question: 'How is a signed contract defined?',
       answers: [
         'A signed contract is a contract which you send to a buyer and which gets signed by that buyer.'
       ]
     },
     {
-      question: 'What does the free plan include?',
+      question: 'How fast is it to get set up?',
       answers: [
-        `The free plan includes up to ${FREE_ALLOWANCE} signed contracts each month.`
-      ]
-    },
-    {
-      question: 'Do you charge for team seats?',
-      answers: [
-        'No, Dinu does not charge for team seats. You can invite your team without adding a separate per-seat fee to your plan.'
+        "Usually 30 minutes. Dinu's Legal Ops Managers take care of everything so it's quick and easy for you."
       ]
     }
   ] as const;
@@ -37,8 +37,8 @@
 <Subpage
   title="Free plan & contract-based plan"
   heading="Pricing"
-  description={`Get up to ${FREE_ALLOWANCE} contracts signed each month for free. Then pay a small fee per signed contract.`}
-  descriptionClass="mx-auto max-w-[590px]"
+  description={`Get up to ${FREE_ALLOWANCE} contracts signed each month for free. Then pay a monthly fee based on the number of contracts you sign.`}
+  descriptionClass="mx-auto max-w-[660px]"
   centered
 >
   {#snippet wideContent()}

@@ -34,7 +34,7 @@
 </script>
 
 <svelte:head>
-  <link rel="preconnect" href="https://portal.overbase.app" />
+  <link rel="preconnect" href="https://app.dinu.co" />
 </svelte:head>
 <div bind:this={shell} class={['site-shell group/site relative isolate flex min-h-[100dvh] flex-col bg-[var(--site-bg)]', isHomepage ? '[--header-logo-color:var(--color-ink)] lg:pb-[var(--homepage-rail-width)]' : '[--header-logo-color:#fc3636]']} class:homepage-shell={isHomepage}>
   {#if isHomepage}

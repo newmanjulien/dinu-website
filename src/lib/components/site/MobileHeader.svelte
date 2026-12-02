@@ -6,7 +6,7 @@
   import { slide } from 'svelte/transition';
   import BrandLogo from '$lib/components/site/BrandLogo.svelte';
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
-  import { createPortalAuthUrl } from '$lib/utils/portal-auth';
+  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
 
   const lineClasses = 'absolute left-[3px] top-1/2 h-0.5 w-5 origin-center rounded-full bg-current rotate-0 transition-transform duration-[260ms] ease-[ease] group-aria-expanded:translate-y-0 motion-reduce:duration-[1ms]';
   let open = $state(false);
@@ -53,17 +53,13 @@
       </div>
       <div class="mt-[30px] grid grid-cols-2 gap-[12px] border-t border-line px-[18px] pt-[24px] sm:px-8">
         <ButtonLink
-          href={createPortalAuthUrl('login', page.url.pathname)}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...getPortalAuthLinkProps('login', page.url.pathname)}
           variant="soft"
           size="large"
           fullWidth
         >Log in</ButtonLink>
         <ButtonLink
-          href={createPortalAuthUrl('join', page.url.pathname)}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...getPortalAuthLinkProps('create-account', page.url.pathname)}
           variant="primary"
           size="large"
           fullWidth

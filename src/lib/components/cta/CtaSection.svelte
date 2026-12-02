@@ -2,7 +2,7 @@
   import ContentMeasure from '$lib/components/ui/ContentMeasure.svelte';
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import { BOOK_DEMO_URL } from '$lib/data/booking';
-  import { createPortalAuthUrl } from '$lib/utils/portal-auth';
+  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
 
   let { id }: { id?: string } = $props();
 </script>
@@ -29,9 +29,7 @@
 
     <div class="flex w-full shrink-0 flex-col gap-[12px] md:w-auto md:flex-row md:flex-wrap md:items-center md:justify-center">
       <ButtonLink
-        href={createPortalAuthUrl('join', '/')}
-        target="_blank"
-        rel="noopener noreferrer"
+        {...getPortalAuthLinkProps('create-account')}
         variant="inverse"
         size="large-plus"
       >
