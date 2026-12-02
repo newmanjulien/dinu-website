@@ -14,7 +14,7 @@
       We’re excited to help reps take ownership of their deals. We believe in giving them the skills and support to close their deals themselves.
     </p>
     <p>
-      We love working with experienced software engineers who care deeply about customers. If that sounds like you, we’d love to hear from you at hiring@dinu.co.
+      We love working with experienced software engineers who care deeply about customers. If that sounds like you, we’d love to hear from you at julien@dinu.co.
     </p>
   </div>
 </Subpage>
