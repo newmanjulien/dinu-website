@@ -13,7 +13,7 @@
     </a>
 
     <div class="flex items-center gap-[32px]">
-      <nav aria-label="Primary" class="flex items-center gap-[4px] font-book text-[16px] leading-none text-ink">
+      <nav aria-label="Primary" class="flex items-center gap-[4px] font-book text-[15px] leading-none text-ink">
         <a
           href="/pricing"
           aria-current={page.url.pathname === '/pricing' ? 'page' : undefined}
