@@ -35,6 +35,13 @@
 
 <svelte:head>
   <link rel="preconnect" href="https://app.dinu.co" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dinu" />
+  <meta property="og:image" content="https://dinu.co/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://dinu.co/og.png" />
 </svelte:head>
 <div bind:this={shell} class={['site-shell group/site relative isolate flex min-h-[100dvh] flex-col bg-[var(--site-bg)]', isHomepage ? '[--header-logo-color:var(--color-ink)] lg:pb-[var(--homepage-rail-width)]' : '[--header-logo-color:#fc3636]']} class:homepage-shell={isHomepage}>
   {#if isHomepage}
