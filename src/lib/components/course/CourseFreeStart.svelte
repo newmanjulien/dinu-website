@@ -41,7 +41,7 @@
       <h2 class="
         m-0 w-full [font-family:var(--course-marketing-newsreader,'Loops_Course_Steps_Newsreader',serif)]
         text-[1.25rem] font-medium tracking-[-0.02em] leading-[1.25]
-      " id="course-free-start-heading" dir="auto">Marketing email is free to start</h2>
+      " id="course-free-start-heading" dir="auto">$3,000 per rep for 3 months of learning</h2>
       <p class="m-0 w-full max-w-[640px] text-(--free-start-muted) text-[17px] tracking-[0] leading-[1.6]" dir="auto">
         Every Loops plan includes campaigns, segments, and mailing lists. The free tier includes
         unlimited contacts and up to 4,000 combined marketing and transactional sends to your first

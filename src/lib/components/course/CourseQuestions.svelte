@@ -19,8 +19,8 @@
     },
     {
       id: 'domain',
-      question: 'How much time does it take?',
-      description: '1h per month plus 1:1 coaching.',
+      question: 'What value do I get?',
+      description: 'Faster sales and career growth for reps.',
       answer:
         'Add your sending domain in Loops, copy the supplied records into your DNS settings, and verify the domain after the records have propagated.'
     }

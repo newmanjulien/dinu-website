@@ -72,7 +72,7 @@
       "howToExplainToBuyers": "Your data stays yours. We only process it to run and secure the service, provide support, or meet legal duties—not to sell it or train general-purpose AI.",
       "commonObjections": "Customers may worry staff changes mean buying extra seats, or want to share logins or give others access.",
       "negotiation": "Explain that replacing a user needs no extra seat. For more users, agree a written order. Different access rights or pricing need Legal and Finance.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": false,
@@ -112,7 +112,7 @@
       "howToExplainToBuyers": "We aim to reply within one business day during 9–5 Pacific support hours; that is not a fix deadline. Cancellation under this warranty refunds unused prepaid fees and cancels remaining fees for that period.",
       "commonObjections": "Customers commonly want weekend support, guaranteed fix times, or a refund if the software does not work as described.",
       "negotiation": "Explain the existing fix-or-refund protection. If they need guaranteed response or repair times or extra support hours, ask Legal and Finance before committing.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": false,
@@ -165,7 +165,7 @@
       "howToExplainToBuyers": "We can give you 45 days to pay without approval. That changes the deadline, not the annual invoice or year-long commitment.",
       "commonObjections": "Customers commonly request more time to pay or smaller, more frequent invoices. These are different changes.",
       "negotiation": "Offer 45 days for payment-processing delays. If the annual bill is the problem, request Finance approval for quarterly invoices at net 30. Choose one option.",
-      "changesNeedApproval": "Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [
       {
@@ -281,7 +281,7 @@
       "howToExplainToBuyers": "A reasonable billing dispute does not trigger late charges or suspension over that amount. Suspension requires 15 days’ written warning and preserves data-export rights.",
       "commonObjections": "Customers may worry a billing mistake will cut off access. Others object to late charges or need more time to pay.",
       "negotiation": "Point out the disputed-bill protection and warning period. Offer preapproved net 45 for payment delays; changing late charges or suspension rights needs Legal and Finance.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S. and Angie"
     },
     "concessions": [],
     "importantToNegotiate": false,
@@ -334,7 +334,7 @@
       "howToExplainToBuyers": "You can stop the next renewal without an extra charge by emailing the notice address on time. Changing plans does not let you cancel the current year.",
       "commonObjections": "Customers may want to avoid automatic renewal or cancel at any time. Stopping the next term and ending the current one have different consequences.",
       "negotiation": "Show them the nonrenewal deadline and notice email. Early cancellation or changes to renewal terms need Legal and Finance; explain the current year remains committed.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": true,
@@ -361,7 +361,7 @@
       "howToExplainToBuyers": "We must tell you about an increase before your nonrenewal deadline, giving you time to decide. Your current-year price does not change.",
       "commonObjections": "Customers commonly ask for a smaller increase or a price that cannot change without their agreement.",
       "negotiation": "Offer the preapproved 3% limit. If they need control over every increase, request Finance approval to keep the current fee unless both sides agree otherwise in writing.",
-      "changesNeedApproval": "Finance."
+      "changesNeedApproval": "Angie"
     },
     "concessions": [
       {
@@ -441,7 +441,7 @@
       "howToExplainToBuyers": "If you end it for our uncorrected breach or insolvency, we refund unused prepaid fees within 30 days and cancel remaining fees for that period.",
       "commonObjections": "Customers may want immediate cancellation or refunds when they are at fault. If we end it for their breach, committed current-term fees remain due.",
       "negotiation": "Use their example to explain the 30-day fix period and who owes what. Shorter deadlines, broader cancellation rights, or different refunds need Legal and Finance.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": false,
@@ -468,7 +468,7 @@
       "howToExplainToBuyers": "Only people who need the information for this agreement can see it, including contractors bound to keep it confidential. We remain responsible for our contractors.",
       "commonObjections": "Customers may want protection forever or a separate confidentiality agreement. Trade secrets and retained customer data already have longer protection.",
       "negotiation": "Point out the longer protection for trade secrets and retained data. A different duration or separate confidentiality agreement needs Legal.",
-      "changesNeedApproval": "Legal."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": false,
@@ -495,7 +495,7 @@
       "howToExplainToBuyers": "The incident deadline starts when we confirm the breach, without waiting for a completed investigation. Active data is deleted within 60 days; backups within 90, unless law requires retention.",
       "commonObjections": "Customers may need specific certifications, storage locations, or safeguards for sensitive data. The agreement does not promise those.",
       "negotiation": "Explain the existing safeguards and free export. Specific security or storage commitments need Legal and Finance. Agree required data-processing terms before processing; do not promise sensitive-data support.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": true,
@@ -522,14 +522,14 @@
       "howToExplainToBuyers": "Security, confidentiality, and covered copyright or patent claims share each side’s limit. Due fees and promised refunds are not capped; neither are fraud, deliberate misconduct, or liability the law forbids limiting.",
       "commonObjections": "Customers commonly say the cap is too low or want security and confidentiality claims outside it. The cap is not a fresh allowance per claim.",
       "negotiation": "Explain that the cap applies even before fees are paid. If they need more cover, propose twelve months of fees, subject to Legal approval.",
-      "changesNeedApproval": "Legal."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [
       {
         "id": "liability-cap-twelve-months",
         "tier": "preferred",
         "requiresApproval": true,
-        "description": "With Legal approval, raise each side’s total cap to twelve months of fees, initially $24,000 USD. The other calculation rules and exceptions stay the same.",
+        "description": "Raise each side’s total cap to twelve months of fees, initially $24,000 USD. The other calculation rules and exceptions stay the same.",
         "changes": [
           {
             "range": {
@@ -576,7 +576,7 @@
       "howToExplainToBuyers": "Tell us promptly about a claim. We handle the defense, but need your written consent to admit your fault or make you do anything beyond paying money.",
       "commonObjections": "Customers may want coverage for their uploaded content or a higher cap. Claims caused by their content, unauthorized changes, or certain combinations are excluded.",
       "negotiation": "Explain that our software is already covered. A higher general cap needs Legal; broader claim coverage or changes to defense and payment duties need Legal and Finance.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": false,
@@ -603,7 +603,7 @@
       "howToExplainToBuyers": "This only lets us list you as a customer. Withdraw permission in writing and we remove the listing within ten business days; the same deadline applies when the agreement ends.",
       "commonObjections": "Customers may require marketing approval before any public use, or prefer not to be listed at all.",
       "negotiation": "Offer the preapproved change requiring written permission before name or logo use. They can decline permission. Broader marketing rights need Legal.",
-      "changesNeedApproval": "Legal."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [
       {
@@ -657,7 +657,7 @@
       "howToExplainToBuyers": "The transferring company must give prompt written notice. Other transfers need consent, which neither side can unreasonably refuse, delay, or attach conditions to.",
       "commonObjections": "Customers may worry this blocks an acquisition or want transfers to related companies. A transfer to a related company is not automatically covered.",
       "negotiation": "Explain that mergers and sales of almost all relevant business assets already have an exception, with written acceptance and prompt notice. Broader transfer rights need Legal.",
-      "changesNeedApproval": "Legal."
+      "changesNeedApproval": "Mark S."
     },
     "concessions": [],
     "importantToNegotiate": true,
@@ -684,7 +684,7 @@
       "howToExplainToBuyers": "Purchase-order terms do not change this agreement. If an outside event prevents material service delivery for over 30 days, you can end it with unused fees refunded or canceled.",
       "commonObjections": "Customers may want their own courts or purchase-order terms. Neither applies automatically just because it appears in their paperwork.",
       "negotiation": "Show where the agreed terms and notice emails belong. Different courts or contract wording need Legal and Finance; a purchase order alone cannot override the agreement.",
-      "changesNeedApproval": "Legal and Finance."
+      "changesNeedApproval": "Mark S. and Angie"
     },
     "concessions": [],
     "importantToNegotiate": false,

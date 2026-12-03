@@ -10,7 +10,7 @@
     },
     {
       brandId: 'ramp',
-      quote: 'This took ~1h per month and it was a lot of fun.',
+      quote: "Probably the best investment I've made in myself.",
       name: 'Alex Morgan',
       role: 'Account Executive'
     }

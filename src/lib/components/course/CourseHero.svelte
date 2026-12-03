@@ -38,7 +38,7 @@
               variant="primary"
               size="large-plus"
               class="h-auto! min-h-[52px] py-[14px] leading-[20px]! text-[15px]! border border-transparent"
-            >Apply for course</ButtonLink>
+            >Apply for Cohort 3</ButtonLink>
             <ButtonLink
               variant="secondary"
               size="large-plus"
