@@ -5,22 +5,22 @@
   const questions = [
     {
       id: 'send',
-      question: 'How do I send a transactional email?',
-      description: 'Send, test, and troubleshoot transactional email.',
+      question: 'Who is this course for?',
+      description: 'Sales reps in SaaS startups.',
       answer:
         'Publish a transactional template in the Loops editor, then send its transactionalId, the recipient’s email, and any data variables through the API. Loops builds and sends the message from your template.'
     },
     {
       id: 'dns',
-      question: 'How do I set up SPF, DKIM, and DMARC?',
-      description: 'How SPF, DKIM, and DMARC work with Loops.',
+      question: 'Who teaches the course?',
+      description: 'A General Counsel in a top SaaS startup.',
       answer:
         'Add the DNS records Loops provides for your sending domain and configure DMARC. SPF authorizes sending systems, DKIM signs messages, and DMARC checks alignment with the visible From domain.'
     },
     {
       id: 'domain',
-      question: 'How do I add and verify a sending domain?',
-      description: 'Add a sending domain to your account.',
+      question: 'How much time does it take?',
+      description: '1h per month plus 1:1 coaching.',
       answer:
         'Add your sending domain in Loops, copy the supplied records into your DNS settings, and verify the domain after the records have propagated.'
     }

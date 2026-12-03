@@ -26,10 +26,10 @@
                 [@media(810px<=width<1200px)]:max-w-[440px] min-[1200px]:max-w-[700px]
               "
             >
-              Transactional email service for your app
+              Contract mastery for sales reps
             </h1>
             <p class="m-0 max-w-[640px] font-light text-[21px] leading-[1.40] text-ink-muted">
-              Send password resets, login codes, and receipts with Loops. Start on a that never expires.
+              Help your reps close deals faster and grow their careers with a short course taught by General Counsels of top SaaS startups
             </p>
           </div>
 
@@ -38,12 +38,12 @@
               variant="primary"
               size="large-plus"
               class="h-auto! min-h-[52px] py-[14px] leading-[20px]! text-[15px]! border border-transparent"
-            >Start for free</ButtonLink>
+            >Apply for course</ButtonLink>
             <ButtonLink
               variant="secondary"
               size="large-plus"
               class="h-auto! min-h-[52px] py-[14px] leading-[20px]! text-[15px]!"
-            >Read the API docs</ButtonLink>
+            >Learn more</ButtonLink>
           </div>
         </div>
 

@@ -4,15 +4,15 @@
   const testimonials = [
     {
       brandId: 'rippling',
-      quote: 'Everything feels simple and clear, and our team picked it up without any extra training.',
+      quote: 'Upskilling reps sped up our sales and cut our legal fees by +50% .',
       name: 'Maya Bennett',
       role: 'Sales Lead'
     },
     {
       brandId: 'ramp',
-      quote: 'We spend less time figuring things out and more time moving our work forward.',
+      quote: 'This took ~1h per month and it was a lot of fun.',
       name: 'Alex Morgan',
-      role: 'Operations Lead'
+      role: 'Account Executive'
     }
   ] as const;
 </script>
