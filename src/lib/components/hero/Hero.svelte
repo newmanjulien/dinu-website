@@ -29,7 +29,7 @@
         font-light text-[21px] leading-[1.40] text-ink-muted
       "
     >
-    Dinu gives sales reps the guardrails, information and support they need to handle contract negotiation themselves.
+    The fastest way to speed up your sales cycle is to help reps safely handle contract negotiation themselves.
     </p>
 
     <div class="
