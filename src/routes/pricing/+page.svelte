@@ -30,6 +30,12 @@
       answers: [
         "Usually 30 minutes. Dinu's Legal Ops Managers take care of everything so it's quick and easy for you."
       ]
+    },
+    {
+      question: 'What does the Legal Ops Manager do?',
+      answers: [
+        "Dinu assigns a Legal Ops Manager to your company even for free plans. You can talk to them on Zoom or connect over email, Slack, etc. This Legal Ops Manager does all the work to get your contracts set up (that's why it's so fast to get started!). And they constantly monitor the back-and-forth with buyers about your contracts to find and propose way to optimize and speed up your contract negotiation motion."
+      ]
     }
   ] as const;
 </script>
