@@ -16,8 +16,8 @@
   const sections = {
     intro: { id: 'intro', title: 'Your sales stall at the finish line' },
     upload: { id: 'upload', title: 'No law degree required' },
-    accept: { id: 'accept', title: 'Make preapproved changes' },
-    respond: { id: 'respond', title: 'Skip the back-and-forth' },
+    accept: { id: 'accept', title: 'Keep legal in control' },
+    respond: { id: 'respond', title: "Keep reps in the lead" },
     integrations: {
       id: 'integrations',
       title: 'Works with the tools you already use',
@@ -77,14 +77,14 @@
 
     <ContentSection id={sections.accept.id} title={sections.accept.title}>
       {#snippet body()}
-        <p>Reps apply standard concessions directly to the contract. And easily escalate anything outside those limits.</p>
+        <p>Reps apply concessions legal has already approved. Anything else goes to the right person for sign-off.</p>
       {/snippet}
       <AcceptChangesWidget />
     </ContentSection>
 
     <ContentSection id={sections.respond.id} title={sections.respond.title}>
       {#snippet body()}
-        <p>When a change needs sign-off, reps ask the right person on your team for approval with one click.</p>
+        <p>Get lawyer or finance approval in one click, without handing off the conversation. Your rep stays the buyer's single point of contact.</p>
       {/snippet}
       <ApprovalWidget />
     </ContentSection>
