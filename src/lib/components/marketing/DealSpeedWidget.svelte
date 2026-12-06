@@ -613,7 +613,7 @@
     </div>
 
     <div
-      class="grid grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] gap-x-[56px] px-6 pt-5 pb-[22px] @max-[559px]/deal:grid-cols-1 @max-[559px]/deal:gap-7 @max-[559px]/deal:px-4 @max-[559px]/deal:py-3"
+      class="grid grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] gap-x-20 px-6 pt-5 pb-[22px] @max-[559px]/deal:grid-cols-1 @max-[559px]/deal:gap-7 @max-[559px]/deal:px-4 @max-[559px]/deal:py-3"
     >
       <div>
         <div class="flex items-baseline justify-between gap-3 pb-1 text-[14px] font-medium">
@@ -650,7 +650,7 @@
 
       <div>
         <div class="flex items-baseline justify-between gap-3 pb-1 text-[14px] font-medium">
-          Deal outcomes
+          Outcome
         </div>
         <div bind:this={outcomesEl}>
           {#each DEAL_OUTCOMES as outcome, idx (outcome.id)}

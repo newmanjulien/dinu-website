@@ -6,6 +6,7 @@
   // import SummaryWidget from '$lib/components/marketing/illustrations/SummaryWidget.svelte';
   import AcceptChangesWidget from '$lib/components/marketing/illustrations/AcceptChangesWidget.svelte';
   import ApprovalWidget from '$lib/components/marketing/illustrations/ApprovalWidget.svelte';
+  import SetupWidget from '$lib/components/marketing/SetupWidget.svelte';
   import DealSpeedWidget from '$lib/components/marketing/DealSpeedWidget.svelte';
   import IntegrationsGrid from '$lib/components/marketing/IntegrationsGrid.svelte';
   import SectionNav from '$lib/components/site/SectionNav.svelte';
@@ -64,6 +65,13 @@
         <p>Reps get lawyer or finance approval in one click, without handing off the conversation. Your rep stays the buyer's single point of contact.</p>
       {/snippet}
       <ApprovalWidget />
+    </ContentSection>
+
+    <ContentSection id="setup" title="Speed up sales in under 30 minutes" navLabel="Setup">
+      {#snippet body()}
+        <p>Go live in minutes and boost sales velocity by up to 10% right away. Your dedicated Legal Ops Manager handles the setup and brings proven best practices from day one.</p>
+      {/snippet}
+      <SetupWidget />
     </ContentSection>
 
     <ContentSection id="speed" title="The more you sell, the smarter Dinu gets" navLabel="Speed">
