@@ -1,19 +1,20 @@
 <script lang="ts">
   import type { Attachment } from 'svelte/attachments';
   import type { Snippet } from 'svelte';
-  import ContentMeasure from '../ui/ContentMeasure.svelte';
 
   let {
     title,
     body,
     children,
     id,
+    navLabel,
     class: className = 'max-w-[936.79px]'
   }: {
     title: string;
     body: Snippet;
     children?: Snippet;
     id?: string;
+    navLabel?: string;
     class?: string;
   } = $props();
 
@@ -49,8 +50,8 @@
 </script>
 
 <div {@attach revealWhenViewed}>
-  <section {id} class={['px-[18px] sm:px-8', id && 'scroll-mt-[calc(var(--site-mobile-header-height)+18px)] lg:scroll-mt-12']}>
-    <ContentMeasure class={className}>
+  <section {id} data-nav-label={id ? (navLabel ?? title) : undefined} class={['px-[18px] sm:px-8', id && 'scroll-mt-[calc(var(--site-mobile-header-height)+18px)] lg:scroll-mt-12']}>
+    <div class={['mx-auto w-full', className]}>
       <h2 class="font-heading text-[25px] leading-[1.8] tracking-[0.2px] text-ink">
         {title}
       </h2>
@@ -64,6 +65,6 @@
           {@render children()}
         </div>
       {/if}
-    </ContentMeasure>
+    </div>
   </section>
 </div>

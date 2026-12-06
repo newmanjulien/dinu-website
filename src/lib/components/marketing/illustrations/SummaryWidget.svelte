@@ -1,7 +1,6 @@
 <script lang="ts">
 	import CaretDownIcon from 'phosphor-svelte/lib/CaretDownIcon';
 	import FeatureIllustration from './FeatureIllustration.svelte';
-	import ContractExcerpt from './ContractExcerpt.svelte';
 	import { summaryTour } from './click-reveal-tour';
 </script>
 
@@ -11,12 +10,15 @@
 	tour={summaryTour}
 >
 	{#snippet document()}
-		<ContractExcerpt clausePosition="middle">
-			<p class="m-0 text-ink-muted">
-				<mark class="box-decoration-clone rounded-[3px] bg-success/[28%] py-px text-inherit no-underline">Customer permits Provider to display Customer’s <span data-illustration-target>name and logo</span> in a customer list on Provider’s website, following any brand guidelines Customer supplies.</mark>
-				This permission does not allow testimonials, case studies, press releases, or an implied endorsement.
-			</p>
-		</ContractExcerpt>
+		<p class="m-0 text-ink-muted">Provider will make Workspace Cloud, its hosted project and document collaboration software, available to Customer during the subscription term.</p>
+		<p class="m-0 text-ink-muted">Provider owns the service and its documentation. Customer owns Customer Data. Each party retains its other intellectual property; no ownership transfers under this Agreement.</p>
+		<p class="m-0 text-ink-muted">Customer Data remains protected for as long as the receiving party retains it.</p>
+		<p class="m-0 text-ink-muted">
+			<mark class="box-decoration-clone rounded-[3px] bg-success/[28%] py-px text-inherit no-underline">Customer permits Provider to display Customer’s <span data-illustration-target>name and logo</span> in a customer list on Provider’s website, following any brand guidelines Customer supplies.</mark>
+			This permission does not allow testimonials, case studies, press releases, or an implied endorsement.
+		</p>
+		<p class="m-0 text-ink-muted">Neither party may terminate the subscription early for convenience. Nonrenewal ends the subscription at the end of the current term and does not create an additional charge.</p>
+		<p class="m-0 text-ink-muted">Neither party’s failure to enforce a term waives it. If a provision is unenforceable, the remaining provisions continue in effect. The parties are independent contractors. Electronic signatures and counterparts are permitted.</p>
 	{/snippet}
 	{#snippet card({ revealed, expanded, progress })}
 		<aside class="illustration-card rounded-2xl border border-line bg-surface p-4 shadow-[0_8px_24px_-20px_rgb(32_33_36/18%)]" style:opacity={revealed ? expanded ? 1 : progress : 0}>

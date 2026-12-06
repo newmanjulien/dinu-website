@@ -1,6 +1,4 @@
 <script lang="ts">
-  import ContentMeasure from '$lib/components/ui/ContentMeasure.svelte';
-
   let { tone = 'default' }: { tone?: 'default' | 'brand' } = $props();
 </script>
 
@@ -13,11 +11,14 @@
       : 'border-t border-line text-ink-muted/60'
   ]}
 >
-  <ContentMeasure
-    class={tone === 'brand'
-      ? 'max-w-(--site-footer-content-width) border-t border-white/15 py-[var(--site-footer-padding)]'
-      : 'max-w-(--site-container-width) py-[var(--site-footer-padding)]'}
+  <div
+    class={[
+      'mx-auto w-full py-[var(--site-footer-padding)]',
+      tone === 'brand'
+        ? 'max-w-(--site-footer-content-width) border-t border-white/15'
+        : 'max-w-(--site-container-width)'
+    ]}
   >
     <p class="text-[15px] font-book">Dinusaur, Inc.</p>
-  </ContentMeasure>
+  </div>
 </footer>

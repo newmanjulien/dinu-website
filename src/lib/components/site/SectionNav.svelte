@@ -14,8 +14,7 @@
   const MAX_H = 3;
   const FALL_OFF = 2.2;
 
-  let { sections, cover }: { sections: Section[]; cover?: string } = $props();
-
+  let sections = $state<Section[]>([]);
   let activeId = $state('');
   let visible = $state(false);
   let navEl = $state<HTMLElement | null>(null);
@@ -51,11 +50,10 @@
   });
 
   $effect(() => {
-    const items = sections;
-    const coverId = cover;
     const nav = navEl;
     if (!desktop.current || !nav) {
       visible = false;
+      sections = [];
       targets.clear();
       return;
     }
@@ -64,13 +62,15 @@
     let layout: ReturnType<typeof observeLayout> | undefined;
     const onScroll = () => layout?.update();
 
-    void tick().then(() => {
+    void tick().then(async () => {
       if (disposed) return;
-      targets = new Map(items.flatMap((item) => {
-        const element = document.getElementById(item.id);
-        return element ? [[item.id, element] as const] : [];
-      }));
-      const coverEl = coverId ? document.getElementById(coverId) : null;
+      const elements = Array.from(document.querySelectorAll<HTMLElement>('[id][data-nav-label]'));
+      const items = elements.map((el) => ({ id: el.id, label: el.dataset.navLabel! }));
+      sections = items;
+      targets = new Map(elements.map((el) => [el.id, el]));
+      await tick();
+      if (disposed) return;
+      const coverEl = document.querySelector<HTMLElement>('.brand-cta');
       const shell = nav.closest('.site-shell');
       const flow = shell?.querySelectorAll('.site-page, .homepage-content') ?? [];
       let bounds: { id: string; top: number; bottom: number }[] = [];

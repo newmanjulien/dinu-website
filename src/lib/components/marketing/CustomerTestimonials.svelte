@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { CUSTOMER_BRANDS, CUSTOMER_TESTIMONIALS } from '$lib/data/customers';
+  import { CUSTOMER_BRAND_BY_ID, CUSTOMER_TESTIMONIALS } from '$lib/data/customers';
 </script>
 
 <div class="grid gap-[34px] md:grid-cols-3 md:gap-x-[32px] lg:gap-x-[40px]">
   {#each CUSTOMER_TESTIMONIALS as testimonial (testimonial.brandId)}
-    {@const brand = CUSTOMER_BRANDS.find((brand) => brand.id === testimonial.brandId)!}
+    {@const brand = CUSTOMER_BRAND_BY_ID[testimonial.brandId]}
     <figure class="flex min-w-0 flex-col border-t border-line pt-[18px] sm:pt-[20px]">
       <div class="mb-[16px] flex h-[40px] items-center sm:mb-[18px]">
         <img
@@ -12,11 +12,8 @@
           alt=""
           width={brand.width}
           height={brand.height}
-          class={['block max-w-full w-auto object-contain object-left', {
-            rippling: 'h-[18px]',
-            ramp: 'h-[23.5225px]',
-            replit: 'h-[23.1px] brightness-0'
-          }[testimonial.brandId]]}
+          style:height={`${brand.testimonialHeight ?? Number((brand.logoHeight * 1.16).toFixed(2))}px`}
+          class={['block max-w-full w-auto object-contain object-left', brand.monochrome && 'brightness-0']}
         />
       </div>
 

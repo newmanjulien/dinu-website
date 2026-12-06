@@ -1,13 +1,10 @@
 <script lang="ts">
-  import ContentMeasure from '$lib/components/ui/ContentMeasure.svelte';
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import { BOOK_DEMO_URL } from '$lib/data/booking';
   import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
-
-  let { id }: { id?: string } = $props();
 </script>
 
-<section {id} class="brand-cta relative lg:group-[.homepage-shell]/site:ml-[var(--homepage-rail-width)] bg-brand-dark px-[18px] py-[72px] text-white sm:px-8 sm:py-[90px]">
+<section class="brand-cta relative lg:group-[.homepage-shell]/site:ml-[var(--homepage-rail-width)] bg-brand-dark px-[18px] py-[72px] text-white sm:px-8 sm:py-[90px]">
   <img
     src="/dinu-dinosaur.svg"
     alt=""
@@ -16,7 +13,7 @@
     height="200"
     class="pointer-events-none absolute right-[clamp(16px,calc(3vw-2px),42px)] bottom-full hidden h-auto w-[123.5px] select-none lg:block"
   />
-  <ContentMeasure class="max-w-(--site-footer-content-width) flex flex-col items-stretch gap-[33px] text-left md:flex-row md:items-center md:justify-between md:gap-8">
+  <div class="mx-auto w-full max-w-(--site-footer-content-width) flex flex-col items-stretch gap-[33px] text-left md:flex-row md:items-center md:justify-between md:gap-8">
     <div>
       <h2 class="font-heading text-[26px] leading-[1.08] sm:text-[36px] sm:leading-[1.06]">
         Speed up your revenue
@@ -45,5 +42,5 @@
         Book a demo
       </ButtonLink>
     </div>
-  </ContentMeasure>
+  </div>
 </section>

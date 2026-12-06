@@ -1,11 +1,9 @@
 <script lang="ts">
   import '$lib/styles/marketing.css';
-  import { CTA_SECTION_ID } from '$lib/data/homepage';
   import type { LayoutProps } from './$types';
   import BookingWidget from '$lib/components/site/BookingWidget.svelte';
-  import DesktopHeader from '$lib/components/site/DesktopHeader.svelte';
   import Footer from '$lib/components/site/Footer.svelte';
-  import MobileHeader from '$lib/components/site/MobileHeader.svelte';
+  import SiteHeader from '$lib/components/site/SiteHeader.svelte';
   import HomepageFrame from '$lib/components/site/HomepageFrame.svelte';
   import { setBookingReveal } from '$lib/components/site/booking-reveal';
   import { afterNavigate } from '$app/navigation';
@@ -48,12 +46,10 @@
     <HomepageFrame root={shell} revealTarget={bookingWidget} bind:revealed={frameRevealed} />
   {/if}
   <div class={['site-body flex flex-1 flex-col', !isHomepage && 'relative']}>
-    <DesktopHeader />
-    <MobileHeader />
+    <SiteHeader />
     <BookingWidget
       bind:widget={bookingWidget}
       visible={bookingVisible}
-      brandSectionId={isHomepage ? CTA_SECTION_ID : undefined}
     />
 
     <div class="site-page relative z-[1] flex-1">

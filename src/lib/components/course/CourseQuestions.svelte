@@ -1,6 +1,6 @@
 <script lang="ts">
   import { MediaQuery } from 'svelte/reactivity';
-  import { slide } from 'svelte/transition';
+  import { springReveal } from './spring-reveal';
 
   const questions = [
     {
@@ -28,30 +28,6 @@
 
   let expanded = $state<Record<string, boolean>>({});
   const reduceMotion = new MediaQuery('(prefers-reduced-motion: reduce)');
-
-  function springEase(progress: number) {
-    if (progress === 0 || progress === 1) return progress;
-    // A damped spring with the reference's 0.2 bounce, settled over 400ms.
-    const damping = 0.8;
-    const frequency = 10;
-    const oscillation = Math.sqrt(1 - damping * damping);
-    return 1 - Math.exp(-damping * frequency * progress) * (
-      Math.cos(frequency * oscillation * progress) +
-      (damping / oscillation) * Math.sin(frequency * oscillation * progress)
-    );
-  }
-
-  function revealAnswer(node: HTMLElement) {
-    const transition = slide(node, {
-      duration: reduceMotion.current ? 0 : 400,
-      easing: springEase
-    });
-    return {
-      ...transition,
-      css: (progress: number, inverse: number) =>
-        `${transition.css?.(progress, inverse) ?? ''}; opacity: ${Math.max(0, Math.min(1, progress))};`
-    };
-  }
 </script>
 
 <section class="
@@ -131,7 +107,7 @@
           inert={!open}
         >
           {#if open}
-            <div class="pt-0 px-[18px] pb-[8px]" transition:revealAnswer>
+            <div class="pt-0 px-[18px] pb-[8px]" transition:springReveal={{ reduced: reduceMotion.current }}>
               <p class="m-0 wrap-break-word text-ink-muted font-body text-[14px] font-light leading-[1.55]">{item.answer}</p>
             </div>
           {/if}

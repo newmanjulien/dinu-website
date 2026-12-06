@@ -6,11 +6,12 @@
   import ProductAnimation from '$lib/components/product-animation/ProductAnimation.svelte';
   import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
 
-  let { id }: { id?: string } = $props();
+  let { id, navLabel }: { id?: string; navLabel?: string } = $props();
 </script>
 
 <section
   {id}
+  data-nav-label={id ? navLabel : undefined}
   class={[
     'homepage-hero lg:relative lg:z-[1] pt-[calc(105px-var(--site-mobile-header-height))] lg:pt-[60px]',
     id && 'scroll-mt-[18px] lg:scroll-mt-12'
@@ -29,7 +30,7 @@
         font-light text-[21px] leading-[1.40] text-ink-muted
       "
     >
-    The fastest way to speed up your sales cycle is to help your reps safely handle contract negotiation themselves.
+    Speed up your sales cycle by helping reps safely handle contract negotiation themselves.
     </p>
 
     <div class="
@@ -39,9 +40,9 @@
       <ButtonLink
         {...getPortalAuthLinkProps('create-account')}
         variant="primary"
-        size="large"
+        size="medium"
         shape="soft-pill"
-        class="h-[44px]! shadow-[0_4px_10px_rgba(32,33,36,0.18)] motion-safe:hover:-translate-y-[2px] hover:shadow-[0_5px_12px_rgba(32,33,36,0.18)]"
+        class="shadow-[0_4px_10px_rgba(32,33,36,0.18)] motion-safe:hover:-translate-y-[2px] hover:shadow-[0_5px_12px_rgba(32,33,36,0.18)]"
       >
         Start for free
       </ButtonLink>
@@ -50,8 +51,7 @@
         target="_blank"
         rel="noopener noreferrer"
         variant="secondary"
-        size="large"
-        class="h-[44px]!"
+        size="medium"
       >
         Book a demo
       </ButtonLink>
@@ -59,7 +59,6 @@
     <div class="relative motion-safe:animate-[hero-content-enter_320ms_cubic-bezier(0.22,1,0.36,1)_690ms_both] [--logos-enter-delay:750ms] mt-[80px] w-full">
       <CustomerLogos
         interactive
-        layout="demo"
         class="lg:pr-[max(0px,calc(var(--homepage-rail-width)+2rem-(100vw-100%)/2))] mb-[24px] sm:mb-[28px]"
       />
 

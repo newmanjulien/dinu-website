@@ -7,9 +7,8 @@
     | (Omit<HTMLButtonAttributes, 'type' | 'children'> & { href?: never })
   ) & {
     variant: 'primary' | 'secondary' | 'soft' | 'inverse' | 'inverse-outline';
-    size: 'small' | 'medium' | 'large' | 'large-plus' | 'xlarge';
+    size?: 'small' | 'medium' | 'large' | 'large-plus';
     shape?: 'pill' | 'soft-pill';
-    weight?: 'book' | 'text';
     fullWidth?: boolean;
     children: Snippet;
   };
@@ -18,7 +17,6 @@
     variant,
     size,
     shape = 'pill',
-    weight = 'book',
     fullWidth = false,
     children,
     href,
@@ -27,31 +25,30 @@
   }: ButtonLinkProps = $props();
 
   const baseClasses =
-    'inline-flex cursor-pointer items-center justify-center leading-none ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2';
+    'inline-flex cursor-pointer items-center justify-center font-book leading-none ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2';
   const sizeClasses = {
     small: 'h-[40px] px-[12px] text-[14px]',
-    medium: 'h-[44px] px-[10px] text-[14px]',
+    medium: 'h-[44px] px-[17px] text-[16px]',
     large: 'h-[48px] px-[17px] text-[16px]',
-    'large-plus': 'h-[52px] px-[18px] text-[16px]',
-    xlarge: 'h-[58px] px-[22px] text-[17px]'
+    'large-plus': 'h-[52px] px-[18px] text-[16px]'
   };
   const variantClasses = {
-    primary: 'bg-ink text-white',
-    secondary: 'border border-line bg-surface text-ink hover:border-line-mid hover:bg-canvas',
-    soft: 'bg-canvas text-ink hover:bg-[#eaeaea]',
-    inverse: 'bg-white text-brand-dark hover:bg-[#fff1f0]',
-    'inverse-outline': 'border border-white/35 text-white hover:border-white/60 hover:bg-white/10'
+    primary: 'bg-ink text-white focus-visible:outline-black',
+    secondary:
+      'border border-line bg-surface text-ink hover:border-line-mid hover:bg-canvas hover:shadow-[0_2px_6px_rgba(32,33,36,0.08)] focus-visible:outline-black',
+    soft: 'bg-canvas text-ink hover:bg-[#eaeaea] hover:shadow-[0_2px_6px_rgba(32,33,36,0.08)] focus-visible:outline-black',
+    inverse:
+      'bg-white text-brand-dark hover:bg-[#fff1f0] hover:shadow-[0_2px_6px_rgba(32,33,36,0.08)] focus-visible:outline-white',
+    'inverse-outline':
+      'border border-white/35 text-white hover:border-white/60 hover:bg-white/10 hover:shadow-[0_2px_6px_rgba(32,33,36,0.08)] focus-visible:outline-white'
   };
   const classes = $derived([
     baseClasses,
-    weight === 'text' ? 'font-text' : 'font-book',
     shape === 'soft-pill'
       ? 'rounded-[20px] transition-[background-color,border-color,box-shadow,translate] duration-[180ms] motion-reduce:transition-none'
       : 'rounded-full transition-[color,background-color,border-color,box-shadow] duration-200',
-    sizeClasses[size],
+    size && sizeClasses[size],
     variantClasses[variant],
-    variant === 'inverse' || variant === 'inverse-outline' ? 'focus-visible:outline-white' : 'focus-visible:outline-black',
-    variant !== 'primary' && 'hover:shadow-[0_2px_6px_rgba(32,33,36,0.08)]',
     fullWidth && 'w-full',
     className
   ]);

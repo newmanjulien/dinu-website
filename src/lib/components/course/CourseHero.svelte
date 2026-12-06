@@ -36,13 +36,11 @@
           <div class="flex flex-wrap items-center gap-[12px]">
             <ButtonLink
               variant="primary"
-              size="large-plus"
-              class="h-auto! min-h-[52px] py-[14px] leading-[20px]! text-[15px]! border border-transparent"
+              class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px] border border-transparent"
             >Apply for Cohort 3</ButtonLink>
             <ButtonLink
               variant="secondary"
-              size="large-plus"
-              class="h-auto! min-h-[52px] py-[14px] leading-[20px]! text-[15px]!"
+              class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px]"
             >Learn more</ButtonLink>
           </div>
         </div>

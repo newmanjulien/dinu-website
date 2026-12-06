@@ -220,6 +220,11 @@ paginate: (state: ContractStateId, fontVersion: number) => Promise<boolean>) {
 		}
 		const { clauses, actions: actionBounds } = measurements;
 		const nextPanelTop = beat.state.box ? Math.max(0, clauses.get(beat.state.box.clause)?.top ?? 24) : 24;
+		const targetKey = (wanted: AnimationTarget) =>
+			wanted.kind === 'section' ? `section:${wanted.section}`
+				: wanted.kind === 'concession' ? `concession:${wanted.concession}`
+					: wanted.kind === 'clause' ? `clause:${wanted.clause}`
+						: wanted.kind;
 		const resolve = (wanted: AnimationTarget): TargetPoint | undefined => {
 			if (wanted.kind === 'origin') return { attachment: 'origin', x: 0, y: 0 };
 			if (wanted.kind === 'panel') {
@@ -227,8 +232,7 @@ paginate: (state: ContractStateId, fontVersion: number) => Promise<boolean>) {
 				return position ? { ...position,
 					y: nextPanelTop + (mobile ? 80 : 0) + Math.min(measurements!.panelHeight, height - (mobile ? 140 : 48)) / 2 } : undefined;
 			}
-			const key = wanted.kind === 'section' ? `section:${wanted.section}` : wanted.kind === 'concession' ? `concession:${wanted.concession}` : wanted.kind === 'clause' ? `clause:${wanted.clause}` : wanted.kind;
-			const destination = measurements!.targets.get(key);
+			const destination = measurements!.targets.get(targetKey(wanted));
 			return destination?.attachment === 'panel' ? { ...destination, y: destination.y + nextPanelTop + (mobile ? 80 : 0) } : destination;
 		};
 		const cursorTarget = beat.cursor?.target;
@@ -247,7 +251,7 @@ paginate: (state: ContractStateId, fontVersion: number) => Promise<boolean>) {
 			else if (body && beat.state.box.scroll === 'end' && cursorTarget?.kind === 'panel') panelScroll = body.bottom - boxHeight + 16;
 			else if (body && cursorTarget?.kind === 'section' && cursorTarget.section === section && body.bottom - values.panelScroll > boxHeight - 16) panelScroll = measurements.panelBounds.get(`section:${section}`)!.top - 12;
 			else if (cursorTarget) {
-				const bounds = measurements.panelBounds.get(cursorTarget.kind === 'section' ? `section:${cursorTarget.section}` : cursorTarget.kind === 'concession' ? `concession:${cursorTarget.concession}` : cursorTarget.kind);
+				const bounds = measurements.panelBounds.get(targetKey(cursorTarget));
 				if (bounds) {
 					if (bounds.top - panelScroll < 14) panelScroll = bounds.top - 14;
 					else if (bounds.bottom - panelScroll > boxHeight - 14) panelScroll = bounds.bottom - boxHeight + 14;

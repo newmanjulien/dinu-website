@@ -5,21 +5,6 @@
 
   const bookingReveal = getBookingReveal();
 
-  // Fixed placeholder counts until actual course participation data is available.
-  const placeholderRepCounts: Record<(typeof CUSTOMER_BRANDS)[number]['id'], number> = {
-    rippling: 48,
-    ramp: 32,
-    replit: 24,
-    supabase: 18,
-    posthog: 36,
-    retool: 21,
-    revenuecat: 15,
-    lattice: 28,
-    zip: 17,
-    webflow: 42,
-    algolia: 26
-  };
-
   let wrapper: HTMLDivElement | undefined = $state();
   let strip: HTMLDivElement | undefined = $state();
 
@@ -106,31 +91,19 @@
     aria-label="Customer logos"
   >
     {#each CUSTOMER_BRANDS as brand, index (brand.id)}
-      {@const repCount = placeholderRepCounts[brand.id]}
       <button
         type="button"
-        class={[`
+        class="
           group/logo box-border relative inline-flex flex-[0_0_auto] items-center justify-start min-w-0
           min-h-[32px] p-0 border-0 bg-transparent text-ink-muted [font:inherit] appearance-none
           cursor-pointer
           motion-safe:animate-[logo-enter_220ms_cubic-bezier(0.22,1,0.36,1)_calc(var(--logos-enter-delay,0ms)+var(--logo-index)*70ms)_both]
           focus-visible:rounded-[3px] focus-visible:[outline:2px_solid_var(--color-ink)]
           focus-visible:outline-offset-[4px]
-        `, {
-          rippling: '[--logo-scale:calc(14/18)]',
-          ramp: '[--logo-scale:calc(20.6998/18)]',
-          replit: '[--logo-scale:calc(19.95/18)]',
-          supabase: '[--logo-scale:calc(19.679625/18)]',
-          posthog: '[--logo-scale:calc(16.49/18)]',
-          retool: '[--logo-scale:calc(15.3425/18)]',
-          revenuecat: '[--logo-scale:calc(24/18)]',
-          lattice: '[--logo-scale:calc(17.46/18)]',
-          zip: '[--logo-scale:calc(18.9525/18)]',
-          webflow: '[--logo-scale:calc(17.1475/18)]',
-          algolia: '[--logo-scale:calc(19.855/18)]'
-        }[brand.id]]}
-        aria-label={`${brand.name}, ${repCount} reps took the course`}
+        "
+        aria-label={`${brand.name}, ${brand.courseReps} reps took the course`}
         style:--logo-index={index}
+        style:--logo-scale={brand.logoHeight / 18}
         onpointerenter={(event) => positionTooltip(event.currentTarget)}
         onfocus={(event) => positionTooltip(event.currentTarget)}
       >
@@ -152,7 +125,7 @@
           motion-reduce:group-focus/logo:[transform:translateX(-50%)] motion-reduce:group-focus/logo:delay-0
           motion-reduce:group-hover/logo:[transform:translateX(-50%)] motion-reduce:group-hover/logo:delay-0
         " aria-hidden="true">
-          {brand.name}<span class="font-normal"> · {repCount} reps took the course</span>
+          {brand.name}<span class="font-normal"> · {brand.courseReps} reps took the course</span>
         </span>
       </button>
     {/each}

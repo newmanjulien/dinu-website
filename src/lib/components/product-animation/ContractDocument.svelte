@@ -17,6 +17,14 @@
 	let cacheKey = '';
 	let version = 0;
 
+	const sheetClasses = `
+		relative min-h-[1056px] border border-line bg-white px-24 pt-24 pb-[88px]
+		group-data-[mobile=true]/animation:min-h-[540px] group-data-[mobile=true]/animation:px-6
+		group-data-[mobile=true]/animation:pt-9 group-data-[mobile=true]/animation:pb-[60px]
+		data-[first-page=true]:pt-[116px] group-data-[mobile=true]/animation:data-[first-page=true]:pt-9
+	`;
+	const pageContentClasses = 'page-content flow-root text-[#171717] [&>:last-child]:mb-0';
+
 	export async function paginate(state: ContractStateId, fontVersion: number): Promise<boolean> {
 		const request = ++version;
 		const nextSnapshot = contract.states[state];
@@ -96,13 +104,8 @@
 
 <div class="contract-paper flex w-[816px] flex-col gap-4 group-data-[mobile=true]/animation:w-full" bind:this={paper}>
 	{#each pages as page, index}
-		<article data-first-page={index === 0} class="
-			relative min-h-[1056px] border border-line bg-white px-24 pb-[88px]
-			group-data-[mobile=true]/animation:min-h-[540px] group-data-[mobile=true]/animation:px-6
-			group-data-[mobile=true]/animation:pt-9 group-data-[mobile=true]/animation:pb-[60px] pt-24
-			data-[first-page=true]:pt-[116px] group-data-[mobile=true]/animation:data-[first-page=true]:pt-9
-		">
-			<div class="page-content flow-root text-[#171717] [&>:last-child]:mb-0">
+		<article data-first-page={index === 0} class={sheetClasses}>
+			<div class={pageContentClasses}>
 				{#each page as entry (entry.key)}{@render renderBlock(entry)}{/each}
 			</div>
 			<span class="absolute right-12 bottom-8 text-[15px] text-[#a3a3a3]">{index + 1}</span>
@@ -111,12 +114,7 @@
 </div>
 
 <div class="pointer-events-none invisible absolute top-0 left-0 w-[816px] group-data-[mobile=true]/animation:w-full" aria-hidden="true">
-	<article class="
-		relative min-h-[1056px] border border-line bg-white px-24 pt-24 pb-[88px]
-		group-data-[mobile=true]/animation:min-h-[540px] group-data-[mobile=true]/animation:px-6
-		group-data-[mobile=true]/animation:pt-9 group-data-[mobile=true]/animation:pb-[60px]
-		data-[first-page=true]:pt-[116px] group-data-[mobile=true]/animation:data-[first-page=true]:pt-9
-	" bind:this={measurementSheet}>
-		<div class="page-content flow-root text-[#171717] [&>:last-child]:mb-0"></div>
+	<article class={sheetClasses} bind:this={measurementSheet}>
+		<div class={pageContentClasses}></div>
 	</article>
 </div>

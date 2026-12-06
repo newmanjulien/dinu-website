@@ -1,15 +1,14 @@
 <script lang="ts">
+  import { page } from '$app/state';
   import { onMount, tick } from 'svelte';
   import { MediaQuery } from 'svelte/reactivity';
   import { BOOK_DEMO_URL } from '$lib/data/booking';
   import { DESKTOP_QUERY, observeLayout } from '$lib/utils/layout-observer';
 
   let {
-    brandSectionId,
     visible = true,
     widget = $bindable()
   }: {
-    brandSectionId?: string;
     visible?: boolean;
     widget?: HTMLDivElement;
   } = $props();
@@ -31,9 +30,10 @@
 
   $effect(() => {
     const element = widget;
-    const sectionId = brandSectionId;
     const view = expanded;
-    if (!desktop.current || !element || !sectionId || view === null) {
+    // Re-evaluate brand overlap on route changes.
+    void page.url.pathname;
+    if (!desktop.current || !element || view === null) {
       brandOverlap = 0;
       return;
     }
@@ -45,14 +45,14 @@
     void tick().then(() => {
       if (disposed) return;
       const shell = element.closest('.site-shell');
-      if (!shell) {
+      if (!shell || !shell.querySelector('.brand-cta')) {
         brandOverlap = 0;
         return;
       }
 
       let section: Element | null = null;
       const resolveElements = () => {
-        section = shell.querySelector(`#${CSS.escape(sectionId)}`);
+        section = shell.querySelector('.brand-cta');
         const flow = shell.querySelectorAll('.site-page, .homepage-hero, .homepage-content, #site-footer');
         return [shell, element, ...flow, ...(section ? [section] : [])];
       };
@@ -127,7 +127,6 @@
         transition-[background-color,border-color,box-shadow] duration-200 ease-out motion-reduce:transition-none
       `,
       expanded ? 'text-left' : 'grid min-h-11 place-items-center',
-      expanded && visible && 'motion-safe:animate-[booking-enter_196ms_ease-out]',
       white ? `
         absolute inset-0 bg-brand-dark text-white [clip-path:inset(calc(100%-var(--brand-overlap))_0_0_0)]
         [--face-border:rgb(255_255_255/35%)]
@@ -197,9 +196,9 @@
       <div
         bind:this={widget}
         class={[
-          'group/booking relative shrink-0',
+          'group/booking relative shrink-0 motion-safe:transition-opacity motion-safe:duration-[196ms] motion-safe:ease-out',
           expanded ? 'w-40 rounded-[9px]' : 'w-11 rounded-lg',
-          visible ? 'pointer-events-auto' : 'pointer-events-none invisible',
+          visible ? 'pointer-events-auto opacity-100 motion-safe:starting:opacity-0' : 'pointer-events-none invisible opacity-0',
           brandOverlap > 0 ? '[--focus-color:white]' : '[--focus-color:var(--color-ink)]'
         ]}
         style:--brand-overlap={`${brandOverlap}%`}

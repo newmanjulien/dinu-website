@@ -6,78 +6,41 @@
   };
 
   let { href, label, variant = 'solid' }: Props = $props();
-  let hovered = $state(false);
-  let pressed = $state(false);
 
-  function resetPointer() {
-    hovered = false;
-    pressed = false;
-  }
+  const baseClass = `
+    group/action relative inline-flex box-border items-center border-none rounded-[999px]
+    underline-offset-[3px] cursor-pointer select-none
+    [transition:background_180ms_cubic-bezier(0.23,1,0.32,1),border-color_180ms_cubic-bezier(0.23,1,0.32,1),color_180ms_cubic-bezier(0.23,1,0.32,1),box-shadow_220ms_cubic-bezier(0.23,1,0.32,1),transform_220ms_cubic-bezier(0.34,1.56,0.64,1)]
+    [-webkit-tap-highlight-color:transparent] focus-visible:outline-2 focus-visible:outline-[#21201c]
+    dark:focus-visible:outline-[#eeeeec] focus-visible:outline-offset-[3px]
+    motion-reduce:[transform:none] motion-reduce:transition-none
+  `;
 </script>
 
-<a
-  class={[
-    `
-      [--action-ink:var(--course-marketing-ink,#21201c)]
-      dark:[--action-ink:var(--course-marketing-ink,#eeeeec)]
-      [--action-surface:var(--course-marketing-surface,#fdfdfc)]
-      dark:[--action-surface:var(--course-marketing-surface,#111110)] group/action relative inline-flex
-      box-border items-center border-none rounded-[999px] underline-offset-[3px] cursor-pointer
-      select-none [transform:none]
-      [transition:background_180ms_cubic-bezier(0.23,1,0.32,1),border-color_180ms_cubic-bezier(0.23,1,0.32,1),color_180ms_cubic-bezier(0.23,1,0.32,1),box-shadow_220ms_cubic-bezier(0.23,1,0.32,1),transform_220ms_cubic-bezier(0.34,1.56,0.64,1)]
-      [-webkit-tap-highlight-color:transparent] focus-visible:[outline:2px_solid_var(--action-ink)]
-      focus-visible:outline-offset-[3px] motion-reduce:[transform:none] motion-reduce:transition-none
-    `,
-    variant === 'inline'
-      ? `
-        self-center justify-start gap-[8px] w-fit min-h-auto p-0 bg-transparent shadow-none
-        text-(--action-ink) underline overflow-visible
-      `
-      : `
-        justify-center gap-0 w-full min-h-[52px] py-[14px] px-[18px]
-        [background:linear-gradient(180deg,var(--action-ink)_0%,var(--action-ink)_100%)]
-        [box-shadow:inset_0_1px_2px_color-mix(in_srgb,var(--action-surface)_4%,transparent),0_2px_5px_color-mix(in_srgb,var(--action-ink)_12%,transparent)]
-        text-(--action-surface) no-underline overflow-hidden
-        data-hovered:[box-shadow:inset_0_1px_3px_color-mix(in_srgb,var(--action-surface)_6.5%,transparent),0_3px_8px_-2px_color-mix(in_srgb,var(--action-ink)_18%,transparent)]
-        data-pressed:[transform:scale(0.98)] motion-reduce:data-pressed:[transform:none]
-      `
-  ]}
-  data-hovered={hovered ? '' : undefined}
-  data-pressed={pressed ? '' : undefined}
-  {href}
-  onpointerenter={(event) => (hovered = event.pointerType !== 'touch')}
-  onpointerleave={resetPointer}
-  onpointerdown={(event) => {
-    if (event.button === 0) pressed = true;
-  }}
-  onpointerup={() => (pressed = false)}
-  onpointercancel={resetPointer}
-  onlostpointercapture={() => (pressed = false)}
-  onblur={resetPointer}
->
-  <span class={[
-    `
-      relative [font-family:var(--course-marketing-inter,'Loops_Course_Steps_Inter',sans-serif)]
-      not-italic text-[15px] font-medium whitespace-nowrap
-    `,
-    variant === 'inline' ? 'tracking-[-0.02em] leading-[1.5]' : 'tracking-[-0.01em] leading-[20px]'
-  ]}>
-    {label}
-    {#if variant === 'inline'}
-      <span class="
-        absolute left-0 right-0 bottom-[-3px] h-[1.5px] rounded-[1px] bg-current [transform:scaleX(0)]
-        origin-left [transition:transform_280ms_cubic-bezier(0.23,1,0.32,1)]
-        group-data-hovered/action:[transform:scaleX(1)] motion-reduce:hidden
-      " aria-hidden="true"></span>
-    {/if}
-  </span>
-  {#if variant === 'inline'}
+{#if variant === 'inline'}
+  <a
+    {href}
+    class={[
+      baseClass,
+      'self-center justify-start gap-[8px] w-fit p-0 bg-transparent text-[#21201c] dark:text-[#eeeeec] underline overflow-visible'
+    ]}
+  >
+    <span class="relative font-inter text-[15px] font-medium leading-[1.5] tracking-[-0.02em] whitespace-nowrap">
+      {label}
+      <span
+        class="
+          absolute left-0 right-0 bottom-[-3px] h-[1.5px] rounded-[1px] bg-current [transform:scaleX(0)]
+          origin-left [transition:transform_280ms_cubic-bezier(0.23,1,0.32,1)]
+          group-hover/action:[transform:scaleX(1)] motion-reduce:hidden
+        "
+        aria-hidden="true"
+      ></span>
+    </span>
     <svg
       class="
-        block flex-none [transform:translateX(0)]
-        [transition:transform_260ms_cubic-bezier(0.22,1,0.36,1),background_180ms_cubic-bezier(0.23,1,0.32,1),color_180ms_cubic-bezier(0.23,1,0.32,1)]
-        group-data-hovered/action:[transform:translateX(4px)] motion-reduce:[transform:none]
-        motion-reduce:transition-none motion-reduce:group-data-hovered/action:[transform:none]
+        block flex-none [transition:transform_260ms_cubic-bezier(0.22,1,0.36,1)]
+        group-hover/action:[transform:translateX(4px)] motion-reduce:transition-none
+        motion-reduce:group-hover/action:[transform:none]
       "
       width="14"
       height="14"
@@ -91,5 +54,25 @@
         fill="currentColor"
       />
     </svg>
-  {/if}
-</a>
+  </a>
+{:else}
+  <a
+    {href}
+    class={[
+      baseClass,
+      `
+        justify-center w-full min-h-[52px] py-[14px] px-[18px] bg-[#21201c] dark:bg-[#eeeeec]
+        [box-shadow:inset_0_1px_2px_color-mix(in_srgb,#fdfdfc_4%,transparent),0_2px_5px_color-mix(in_srgb,#21201c_12%,transparent)]
+        dark:[box-shadow:inset_0_1px_2px_color-mix(in_srgb,#111110_4%,transparent),0_2px_5px_color-mix(in_srgb,#eeeeec_12%,transparent)]
+        text-[#fdfdfc] dark:text-[#111110] no-underline overflow-hidden
+        hover:[box-shadow:inset_0_1px_3px_color-mix(in_srgb,#fdfdfc_6.5%,transparent),0_3px_8px_-2px_color-mix(in_srgb,#21201c_18%,transparent)]
+        dark:hover:[box-shadow:inset_0_1px_3px_color-mix(in_srgb,#111110_6.5%,transparent),0_3px_8px_-2px_color-mix(in_srgb,#eeeeec_18%,transparent)]
+        active:[transform:scale(0.98)] motion-reduce:active:[transform:none]
+      `
+    ]}
+  >
+    <span class="relative font-inter text-[15px] font-medium leading-[20px] tracking-[-0.01em] whitespace-nowrap">
+      {label}
+    </span>
+  </a>
+{/if}

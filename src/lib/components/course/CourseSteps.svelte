@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import CourseSectionLink from './CourseSectionLink.svelte';
+  import { observeSectionLinkPlacement } from './section-link-placement';
   import megaphone from './icons/megaphone.svg?raw';
   import flowArrow from './icons/flow-arrow.svg?raw';
   import paperPlane from './icons/paper-plane.svg?raw';
@@ -25,6 +26,11 @@
     id: string;
     title: string;
     description: string;
+    columns: 2 | 3;
+    topBorder?: boolean;
+    tightHeaderGap?: boolean;
+    mobileGrid?: boolean;
+    borderedCards?: boolean;
     cards: Card[];
   };
 
@@ -35,6 +41,9 @@
       title: 'Where marketing email fits',
       description:
         'Send a launch announcement, product update, or survey to the audience it concerns. Choose a mailing list or a segment based on contact properties and subscription status.',
+      columns: 3,
+      topBorder: true,
+      borderedCards: true,
       cards: [
         {
           title: 'Marketing',
@@ -62,6 +71,10 @@
       title: 'Campaigns for your customers',
       description:
         'Product launches, feature updates, surveys, and seasonal campaigns sent to the right segment.',
+      columns: 2,
+      tightHeaderGap: true,
+      mobileGrid: true,
+      borderedCards: true,
       cards: [
         {
           title: 'Product launches',
@@ -95,6 +108,7 @@
       title: 'Automate around customer behavior',
       description:
         'Target people by plan, activity, or lifecycle stage. Your audiences update on their own as your app sends new data.',
+      columns: 2,
       cards: [
         {
           title: 'Activation',
@@ -130,66 +144,7 @@
 
   onMount(() => {
     if (!group) return;
-    const root = group;
-    let resizeFrame: number | undefined;
-
-    function updateLinkPlacement() {
-      trailing = Array.from(
-        root.querySelectorAll<HTMLAnchorElement>('[data-course-section-link]')
-      ).some((anchor) => {
-        const heading = anchor.parentElement;
-        if (!heading) return false;
-        const leadingLeft =
-          heading.getBoundingClientRect().left -
-          parseFloat(window.getComputedStyle(heading).fontSize) * 1.15;
-        if (leadingLeft < 0) return true;
-
-        for (
-          let ancestor = heading.parentElement;
-          ancestor && ancestor !== document.body;
-          ancestor = ancestor.parentElement
-        ) {
-          if (
-            window.getComputedStyle(ancestor).overflowX !== 'visible' &&
-            leadingLeft < ancestor.getBoundingClientRect().left
-          ) {
-            return true;
-          }
-        }
-        return false;
-      });
-    }
-
-    function onResize() {
-      if (resizeFrame !== undefined) window.cancelAnimationFrame(resizeFrame);
-      resizeFrame = window.requestAnimationFrame(() => {
-        resizeFrame = undefined;
-        updateLinkPlacement();
-      });
-    }
-
-    updateLinkPlacement();
-    const placementTimer = window.setTimeout(updateLinkPlacement, 1500);
-    const hashTimer = window.setTimeout(() => {
-      if (window.scrollY >= 4) return;
-      let id: string;
-      try {
-        id = decodeURIComponent(window.location.hash.replace(/^#/, ''));
-      } catch {
-        return;
-      }
-      if (!id) return;
-      const heading = document.getElementById(id);
-      if (heading && root.contains(heading)) heading.scrollIntoView({ block: 'start' });
-    }, 600);
-    window.addEventListener('resize', onResize, { passive: true });
-
-    return () => {
-      window.clearTimeout(placementTimer);
-      window.clearTimeout(hashTimer);
-      if (resizeFrame !== undefined) window.cancelAnimationFrame(resizeFrame);
-      window.removeEventListener('resize', onResize);
-    };
+    return observeSectionLinkPlacement(group, (value) => (trailing = value));
   });
 </script>
 
@@ -198,28 +153,25 @@
   <h3
     id={card.id}
     class="
-      relative flex-none w-full m-0 [word-break:break-word] wrap-break-word text-(--course-steps-ink)
+      relative flex-none w-full m-0 [word-break:break-word] wrap-break-word text-[#21201c] dark:text-[#eeeeec]
       font-medium whitespace-pre-wrap [&[id]]:scroll-mt-[100px]
-      [font-family:'Loops_Course_Steps_Inter',sans-serif] text-[18px] leading-[1.4] tracking-[-0.01em]
+      font-inter text-[18px] leading-[1.4] tracking-[-0.01em]
       text-start
     "
     class:course-copy-heading={Boolean(card.id)}
     dir="auto"
   >{card.title}{#if card.id}<CourseSectionLink id={card.id} {trailing} />{/if}</h3>
   <p class="
-    relative flex-none w-full m-0 [word-break:break-word] wrap-break-word text-(--course-steps-muted)
+    relative flex-none w-full m-0 [word-break:break-word] wrap-break-word text-[#63635e] dark:text-[#b5b3ad]
     text-[15px] leading-[1.5] tracking-[-0.02em]
   " dir="auto">{card.description}</p>
 {/snippet}
 
 <div class="
-  [--course-steps-ink:#21201c] [--course-steps-muted:#63635e] [--course-steps-surface:#fdfdfc]
-  [--course-steps-border:#dad9d6] flex flex-col items-center gap-0 w-full text-(--course-steps-ink)
-  [font-family:'Loops_Course_Steps_Inter',sans-serif] not-italic font-normal
+  flex flex-col items-center gap-0 w-full text-[#21201c] dark:text-[#eeeeec]
+  font-inter not-italic font-normal
   [font-feature-settings:'blwf'_on,'cv03'_on,'cv04'_on,'cv09'_on,'cv11'_on]
   [font-variation-settings:normal] antialiased text-left normal-case text-wrap
-  dark:[--course-steps-ink:#eeeeec] dark:[--course-steps-muted:#b5b3ad]
-  dark:[--course-steps-surface:#111110] dark:[--course-steps-border:#3b3a37]
 " bind:this={group}>
   {#each steps as step (step.id)}
     <section
@@ -229,8 +181,8 @@
           overflow-clip [@media(max-width:1199.98px)]:flex-col [@media(max-width:1199.98px)]:items-center
           [@media(max-width:1199.98px)]:gap-[40px] [@media(max-width:809.98px)]:py-[48px]
         `,
-        step.number === 1 && `
-          after:absolute after:inset-0 after:[border-top:1px_solid_var(--course-steps-border)]
+        step.topBorder && `
+          after:absolute after:inset-0 after:border-t after:border-[#dad9d6] dark:after:border-[#3b3a37]
           after:content-[''] after:pointer-events-none
         `
       ]}
@@ -243,18 +195,18 @@
           [@media(max-width:1199.98px)]:w-[92%] [@media(max-width:1199.98px)]:max-w-[700px]
           [@media(max-width:809.98px)]:w-full
         `,
-        step.number === 2 ? 'gap-[14px]' : 'gap-[20px]'
+        step.tightHeaderGap ? 'gap-[14px]' : 'gap-[20px]'
       ]}>
         <div class="relative flex flex-col items-start gap-[12px] w-full py-[14px] px-0 overflow-hidden">
           <div class="flex flex-col items-start gap-[8px] w-full">
             <h2 class="
               course-copy-heading relative flex-none w-full m-0 [word-break:break-word] wrap-break-word
-              text-(--course-steps-ink) font-medium whitespace-pre-wrap scroll-mt-[100px]
-              [font-family:'Loops_Course_Steps_Newsreader',serif] text-[1.25rem] leading-[1.25] tracking-[-0.02em]
+              text-[#21201c] dark:text-[#eeeeec] font-medium whitespace-pre-wrap scroll-mt-[100px]
+              font-heading text-[1.25rem] leading-[1.25] tracking-[-0.02em]
             " id={step.id} dir="auto">{step.number}. {step.title}<CourseSectionLink id={step.id} {trailing} /></h2>
           </div>
           <p class="
-            relative flex-none w-full m-0 [word-break:break-word] wrap-break-word text-(--course-steps-muted)
+            relative flex-none w-full m-0 [word-break:break-word] wrap-break-word text-[#63635e] dark:text-[#b5b3ad]
             text-[17px] leading-[1.6] tracking-[0]
           " dir="auto">{step.description}</p>
         </div>
@@ -266,102 +218,33 @@
           gap-[16px] w-px max-w-[864px] overflow-clip [@media(max-width:1199.98px)]:flex-none
           [@media(max-width:1199.98px)]:w-full [@media(max-width:1199.98px)]:max-w-[700px]
         `,
-        step.number === 1 ? 'grid-cols-[repeat(3,minmax(200px,1fr))]' : 'grid-cols-[repeat(2,minmax(280px,1fr))]',
-        step.number === 2 ? '[@media(max-width:809.98px)]:grid-cols-[repeat(1,minmax(280px,1fr))]' : `
+        step.columns === 3 ? 'grid-cols-[repeat(3,minmax(200px,1fr))]' : 'grid-cols-[repeat(2,minmax(280px,1fr))]',
+        step.mobileGrid ? '[@media(max-width:809.98px)]:grid-cols-[repeat(1,minmax(280px,1fr))]' : `
           [@media(max-width:809.98px)]:flex [@media(max-width:809.98px)]:flex-col
           [@media(max-width:809.98px)]:items-start
         `
       ]}>
         {#each step.cards as card (card.title)}
-          {#if card.href}
-            <a class={[
+          <svelte:element
+            this={card.href ? 'a' : 'div'}
+            href={card.href}
+            class={[
               `
                 box-border relative flex flex-none flex-col items-start place-self-start gap-[8px] w-full h-full
-                p-[20px] overflow-clip rounded-[14px] bg-(--course-steps-surface) text-(--course-steps-ink)
+                p-[20px] overflow-clip rounded-[14px] bg-[#fdfdfc] dark:bg-[#111110] text-[#21201c] dark:text-[#eeeeec]
                 no-underline
               `,
-              step.number !== 3 && `
-                after:box-border after:absolute after:inset-0 after:[border:1px_solid_var(--course-steps-border)]
+              step.borderedCards && `
+                after:box-border after:absolute after:inset-0 after:border after:border-[#dad9d6] dark:after:border-[#3b3a37]
                 after:rounded-[inherit] after:content-[''] after:pointer-events-none
               `,
-              step.number !== 2 && '[@media(max-width:809.98px)]:self-auto [@media(max-width:809.98px)]:h-min'
-            ]} href={card.href}>
-              {@render cardContent(card)}
-            </a>
-          {:else}
-            <div class={[
-              `
-                box-border relative flex flex-none flex-col items-start place-self-start gap-[8px] w-full h-full
-                p-[20px] overflow-clip rounded-[14px] bg-(--course-steps-surface) text-(--course-steps-ink)
-                no-underline
-              `,
-              step.number !== 3 && `
-                after:box-border after:absolute after:inset-0 after:[border:1px_solid_var(--course-steps-border)]
-                after:rounded-[inherit] after:content-[''] after:pointer-events-none
-              `,
-              step.number !== 2 && '[@media(max-width:809.98px)]:self-auto [@media(max-width:809.98px)]:h-min'
-            ]}>
-              {@render cardContent(card)}
-            </div>
-          {/if}
+              !step.mobileGrid && '[@media(max-width:809.98px)]:self-auto [@media(max-width:809.98px)]:h-min'
+            ]}
+          >
+            {@render cardContent(card)}
+          </svelte:element>
         {/each}
       </div>
     </section>
   {/each}
 </div>
-
-<style>
-  @font-face {
-    font-family: 'Loops Course Steps Newsreader';
-    src: url('/fonts/course/newsreader-500.woff2') format('woff2');
-    font-style: normal;
-    font-weight: 500;
-  }
-
-  @font-face {
-    font-family: 'Loops Course Steps Newsreader';
-    src: url('/fonts/course/newsreader-600.woff2') format('woff2');
-    font-style: normal;
-    font-weight: 600;
-  }
-
-  @font-face {
-    font-family: 'Loops Course Steps Inter';
-    src: url('/fonts/pricing/inter-400.woff2') format('woff2');
-    font-style: normal;
-    font-weight: 400;
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-      U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212,
-      U+2215, U+FEFF, U+FFFD;
-  }
-
-  @font-face {
-    font-family: 'Loops Course Steps Inter';
-    src: url('/fonts/pricing/inter-500.woff2') format('woff2');
-    font-style: normal;
-    font-weight: 500;
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-      U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212,
-      U+2215, U+FEFF, U+FFFD;
-  }
-
-  @font-face {
-    font-family: 'Loops Course Steps Inter';
-    src: url('/fonts/course/inter-600.woff2') format('woff2');
-    font-style: normal;
-    font-weight: 600;
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-      U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212,
-      U+2215, U+FEFF, U+FFFD;
-  }
-
-  /* The later source face takes precedence for the English card headings. */
-  @font-face {
-    font-family: 'Loops Course Steps Inter';
-    src: url('/fonts/course/inter-500-final.woff2') format('woff2');
-    font-style: normal;
-    font-weight: 500;
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-      U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-  }
-</style>
