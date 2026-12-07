@@ -62,14 +62,14 @@
 
     <ContentSection id="setup" title="Speed up sales in under 30 minutes" navLabel="Setup">
       {#snippet body()}
-        <p>Get up and running in under 30 minutes with help from Dinu's Legal Ops Managers. They'll handle the setup and bring proven best practices so your team can start moving deals faster from day one.</p>
+        <p>Get up and running in under 30 minutes with help from Dinu's Legal Ops Managers. They'll handle the setup and bring proven best practices so your team starts moving deals faster from day one.</p>
       {/snippet}
       <SetupWidget />
     </ContentSection>
 
     <ContentSection id="speed" title="The more you sell, the smarter Dinu gets" navLabel="Speed">
       {#snippet body()}
-        <p>Every deal feeds back into our system and weak patterns get caught early. Dinu then proposes ways to safely speed up your contracting.</p>
+        <p>Every deal feeds back into our system and weak patterns get caught early. Dinu's Legal Ops Managers analyze the data and propose ways to safely speed up your contracting.</p>
       {/snippet}
       <DealSpeedWidget />
     </ContentSection>
