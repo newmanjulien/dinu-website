@@ -54,7 +54,7 @@
 			</div>
 			{#if expanded}
 				<div class="mt-2 mb-1 px-1" style:opacity={progress}>
-					<p class="m-0 text-ink-muted">Finance.</p>
+					<p class="m-0 text-ink-muted">Changes need to be approved by Ben in finance.</p>
 				</div>
 			{/if}
 		</aside>
