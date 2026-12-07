@@ -38,14 +38,14 @@
       id: 'system',
       title: 'Your system',
       subtitle: 'From past negotiations',
-      note: 'we build your system',
+      note: 'automatic',
       icon: GearSixIcon
     },
     {
       id: 'reps',
       title: 'Reps',
       subtitle: 'Easily onboarded',
-      note: 'we help onboard reps',
+      note: 'intuitive & quick',
       icon: UsersIcon
     }
   ];
