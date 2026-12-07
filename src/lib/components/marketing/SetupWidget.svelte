@@ -31,7 +31,7 @@
       id: 'best-practices',
       title: 'Best practices',
       subtitle: 'From the best startups',
-      note: 'know what works',
+      note: 'proven speed',
       icon: LightbulbIcon
     },
     {

@@ -32,7 +32,7 @@
     <div class="relative">
       <ContentSection id="intro" title="Your sales stall at the finish line">
         {#snippet body()}
-          <p>Today, when a buyer sends back a redlined contract, your reps are stuck waiting on legal. Deals that should be closing get caught in a slow and expensive review back-and-forth.</p>
+          <p>Today, when a buyer sends back a redlined contract, your reps are stuck waiting on legal. Deals that should be closing get caught in a slow review back-and-forth.</p>
           <p>Give reps the guardrails to safely handle more of the contract process themselves and keep deals moving quickly toward signature.</p>
         {/snippet}
       </ContentSection>
@@ -46,30 +46,23 @@
       />
     </div>
 
-    <!-- <ContentSection id="upload" title="No law degree required">
+    <ContentSection id="accept" title="Keep your reps in the lead">
       {#snippet body()}
-        <p>Help reps understand how to negotiate your contract. Explain each clause in plain English, and guide reps through negotiations on the clauses buyers often push back on.</p>
-      {/snippet}
-      <SummaryWidget />
-    </ContentSection> -->
-
-    <ContentSection id="accept" title="Keep legal in control">
-      {#snippet body()}
-        <p>Reps apply concessions legal has already approved. Anything else goes to the right person for sign-off.</p>
+        <p>Reps apply pre-approved concessions themselves, without handing off the conversation. With one point of contact throughout, negotiations move faster and deals get signed sooner.</p>
       {/snippet}
       <AcceptChangesWidget />
     </ContentSection>
 
-    <ContentSection id="respond" title="Keep your reps in the lead">
+    <ContentSection id="respond" title="Keep legal in control">
       {#snippet body()}
-        <p>Reps get lawyer or finance approval in one click, without handing off the conversation. Your rep stays the buyer's single point of contact.</p>
+        <p>Anything outside the agreed guardrails goes to the right person for approval in just one click. Legal stays in control of exceptions while keeping negotiations moving.</p>
       {/snippet}
       <ApprovalWidget />
     </ContentSection>
 
     <ContentSection id="setup" title="Speed up sales in under 30 minutes" navLabel="Setup">
       {#snippet body()}
-        <p>Go live in minutes and boost sales velocity by up to 10% right away. Your dedicated Legal Ops Manager handles the setup and brings proven best practices from day one.</p>
+        <p>Get up and running in under 30 minutes with help from Dinu's Legal Ops Managers. They'll handle the setup and bring proven best practices so your team can start moving deals faster from day one.</p>
       {/snippet}
       <SetupWidget />
     </ContentSection>
