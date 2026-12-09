@@ -9,6 +9,8 @@
   import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
 
+  const SITE_URL = 'https://dinu.co';
+
   let { children }: LayoutProps = $props();
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
@@ -16,6 +18,9 @@
   // Only a document initially loaded at /course waits for its entrance.
   let courseEntranceReady = $state(page.route.id !== '/course');
   const isHomepage = $derived(page.url.pathname === '/');
+  const canonicalUrl = $derived(
+    `${SITE_URL}${page.url.pathname === '/' ? '/' : page.url.pathname.replace(/\/+$/, '')}`
+  );
   const bookingVisible = $derived(
     isHomepage ? frameRevealed : page.route.id !== '/course' || courseEntranceReady
   );
@@ -33,6 +38,8 @@
 
 <svelte:head>
   <link rel="preconnect" href="https://app.dinu.co" />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta property="og:url" content={canonicalUrl} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Dinu" />
   <meta property="og:image" content="https://dinu.co/og.png" />
