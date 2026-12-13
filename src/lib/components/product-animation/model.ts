@@ -17,7 +17,7 @@ export interface PreparedConcession {
 export interface PreparedPanel {
 	id: string;
 	triggerId: string;
-	summary: string;
+	summary?: string;
 	important: boolean;
 	sections: { key: string; label: string; text?: string; concessions?: PreparedConcession[] }[];
 }

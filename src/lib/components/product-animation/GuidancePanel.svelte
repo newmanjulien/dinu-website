@@ -14,7 +14,9 @@
 	group-data-[mobile=true]/animation:shadow-[0_8px_24px_rgb(32_33_36/12%)]
 " data-guidance-panel>
 	<div class="flex flex-col gap-3">
-		<div class="flex flex-col gap-3"><PlaybookText text={panel.summary} /></div>
+		{#if panel.summary?.trim()}
+			<div class="flex flex-col gap-3"><PlaybookText text={panel.summary} /></div>
+		{/if}
 		{#if panel.sections.length}
 			<div class="flex flex-col gap-2">
 				{#each panel.sections as section}

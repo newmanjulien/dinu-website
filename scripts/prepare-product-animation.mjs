@@ -57,7 +57,8 @@ const panels = panelIds.map((id) => {
 		const concessions = item.concessions.filter((c) => c.tier === tier).map(({ id, description }) => ({ id, description }));
 		if (concessions.length) sections.push({ key: tier, label: `${tier === 'preferred' ? 'Preferred' : 'Rare'} ${concessions.length === 1 ? 'concession' : 'concessions'}`, concessions });
 	}
-	return { id, triggerId: item.triggers[0].id, summary: item.instructions?.summary ?? '', important: item.importantToNegotiate, sections };
+	const summary = item.instructions?.summary?.trim();
+	return { id, triggerId: item.triggers[0].id, ...(summary ? { summary } : {}), important: item.importantToNegotiate, sections };
 });
 await writeFile(new URL('../src/lib/components/product-animation/data/contract.json', import.meta.url), JSON.stringify({ blocks: baseline, blockOrder, pageBreaks, states, panels }) + '\n');
 console.log(`Prepared ${blockOrder.length} contract blocks and ${Object.keys(states).length} animation states.`);
