@@ -69,7 +69,7 @@
 
     <ContentSection id="speed" title="The more you sell, the smarter Dinu gets" navLabel="Speed">
       {#snippet body()}
-        <p>Every deal feeds back into our system and weak patterns get caught early. Dinu's Legal Ops Managers analyze the data and propose ways to safely speed up your contracting.</p>
+        <p>Every deal feeds back into our system and weak patterns get caught early. Dinu automatically proposes ways to safely speed up your contracting.</p>
       {/snippet}
       <DealSpeedWidget />
     </ContentSection>

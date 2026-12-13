@@ -1,7 +1,11 @@
 <script lang="ts">
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import { BOOK_DEMO_URL } from '$lib/data/booking';
-  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
+  import { usePortalSession } from '$lib/components/site/portal-session';
+  import { getPrimaryPortalCta } from '$lib/utils/portal-auth';
+
+  const portalSession = usePortalSession();
+  const primaryCta = $derived(getPrimaryPortalCta(portalSession.signedIn));
 </script>
 
 <section class="brand-cta relative lg:group-[.homepage-shell]/site:ml-[var(--homepage-rail-width)] bg-brand-dark px-[18px] py-[72px] text-white sm:px-8 sm:py-[90px]">
@@ -26,11 +30,11 @@
 
     <div class="flex w-full shrink-0 flex-col gap-[12px] md:w-auto md:flex-row md:flex-wrap md:items-center md:justify-center">
       <ButtonLink
-        {...getPortalAuthLinkProps('create-account')}
+        href={primaryCta.href}
         variant="inverse"
         size="large-plus"
       >
-        Start for free
+        {primaryCta.label}
       </ButtonLink>
       <ButtonLink
         href={BOOK_DEMO_URL}

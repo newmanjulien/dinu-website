@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { page } from '$app/state';
   import { MediaQuery } from 'svelte/reactivity';
-  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
+  import { usePortalSession } from '$lib/components/site/portal-session';
+  import { getPrimaryPortalCta } from '$lib/utils/portal-auth';
   import PricingBackground from './PricingBackground.svelte';
   import PricingSlider from './PricingSlider.svelte';
   import {
@@ -14,7 +14,6 @@
     type PricingTier
   } from './pricing-model';
 
-  type CtaLinkProps = { href: string; target?: string; rel?: string };
   type PlanColumn = {
     tier: PricingTier;
     name: string;
@@ -26,17 +25,18 @@
     contracts: string;
     features: readonly string[];
     ctaLabel: string;
-    ctaLink: CtaLinkProps;
+    ctaHref: string;
   };
 
   const columnStartClasses = ['col-start-1', 'col-start-2', 'col-start-3'] as const;
   const mobile = new MediaQuery('(max-width: 767.98px)');
   const reducedMotion = new MediaQuery('(prefers-reduced-motion: reduce)');
 
+  const portalSession = usePortalSession();
+  const primaryCta = $derived(getPrimaryPortalCta(portalSession.signedIn));
   let position = $state(STOP_POSITIONS[FIRST_GROWTH_STOP]);
   let selectedStop = $derived(getNearestStop(position));
   let details = $derived(derivePricingDetails(selectedStop));
-  let authLinkProps = $derived(getPortalAuthLinkProps('create-account', page.url.pathname));
   let plans = $derived<readonly PlanColumn[]>([
     {
       tier: 'free',
@@ -49,8 +49,8 @@
         'Get set up in 30 minutes',
         `<b>Free forever</b> up to ${FREE_ALLOWANCE} contracts per month`
       ],
-      ctaLabel: 'Start for free',
-      ctaLink: authLinkProps
+      ctaLabel: primaryCta.label,
+      ctaHref: primaryCta.href
     },
     {
       tier: 'growth',
@@ -65,8 +65,8 @@
         'Only pay <b>if contracts get signed</b>',
         "Support from Dinu's Legal Ops Managers"
       ],
-      ctaLabel: 'Start for free',
-      ctaLink: authLinkProps
+      ctaLabel: primaryCta.label,
+      ctaHref: primaryCta.href
     },
     {
       tier: 'custom',
@@ -83,7 +83,7 @@
         '<b>SSO</b> for you and your buyers'
       ],
       ctaLabel: 'Contact us',
-      ctaLink: { href: 'mailto:julien@dinu.co' }
+      ctaHref: 'mailto:julien@dinu.co'
     }
   ]);
 
@@ -149,9 +149,9 @@
   <p class="mt-0.5 text-[0.8125rem] leading-[1.45] text-pretty text-ink-muted">{note}</p>
 {/snippet}
 
-{#snippet cta(label: string, selected: boolean, linkProps: CtaLinkProps, trackVisibility = true)}
+{#snippet cta(label: string, selected: boolean, href: string, trackVisibility = true)}
   <a
-    {...linkProps}
+    {href}
     data-plan-cta={trackVisibility ? '' : undefined}
     class={[
       `
@@ -263,7 +263,7 @@
             data-cell="cta"
             class="min-w-0 border-t border-line px-(--pricing-pad) pt-5 pb-4 max-md:px-5 max-md:pt-4 max-md:pb-5"
           >
-            {@render cta(plan.ctaLabel, details.activeTier === plan.tier, plan.ctaLink)}
+            {@render cta(plan.ctaLabel, details.activeTier === plan.tier, plan.ctaHref)}
           </div>
         </section>
       {/each}
@@ -279,6 +279,6 @@
     px-4 pt-3 pb-[max(12px,env(safe-area-inset-bottom))] max-md:block
     motion-safe:transition-opacity motion-safe:duration-[220ms] motion-safe:starting:opacity-0
   ">
-    {@render cta('Start for free', true, authLinkProps, false)}
+    {@render cta(primaryCta.label, true, primaryCta.href, false)}
   </div>
 {/if}

@@ -4,9 +4,12 @@
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
   import CustomerLogos from '$lib/components/marketing/CustomerLogos.svelte';
   import ProductAnimation from '$lib/components/product-animation/ProductAnimation.svelte';
-  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
+  import { usePortalSession } from '$lib/components/site/portal-session';
+  import { getPrimaryPortalCta } from '$lib/utils/portal-auth';
 
   let { id, navLabel }: { id?: string; navLabel?: string } = $props();
+  const portalSession = usePortalSession();
+  const primaryCta = $derived(getPrimaryPortalCta(portalSession.signedIn));
 </script>
 
 <section
@@ -38,13 +41,13 @@
       motion-safe:[--hero-enter-offset:10px] mt-[28px] flex flex-wrap items-center gap-[12px]
     ">
       <ButtonLink
-        {...getPortalAuthLinkProps('create-account')}
+        href={primaryCta.href}
         variant="primary"
         size="medium"
         shape="soft-pill"
         class="shadow-[0_4px_10px_rgba(32,33,36,0.18)] motion-safe:hover:-translate-y-[2px] hover:shadow-[0_5px_12px_rgba(32,33,36,0.18)]"
       >
-        Start for free
+        {primaryCta.label}
       </ButtonLink>
       <ButtonLink
         href={BOOK_DEMO_URL}

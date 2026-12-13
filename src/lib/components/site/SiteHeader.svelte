@@ -7,7 +7,8 @@
   import BrandLogo from '$lib/components/site/BrandLogo.svelte';
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
-  import { getPortalAuthLinkProps } from '$lib/utils/portal-auth';
+  import { usePortalSession } from '$lib/components/site/portal-session';
+  import { PORTAL_LOGIN_URL, getPrimaryPortalCta } from '$lib/utils/portal-auth';
 
   const navLinks = [
     { href: '/pricing', label: 'Pricing' },
@@ -19,8 +20,8 @@
 
   let open = $state(false);
   const reduceMotion = new MediaQuery('(prefers-reduced-motion: reduce)');
-  const loginLink = $derived(getPortalAuthLinkProps('login', page.url.pathname));
-  const signupLink = $derived(getPortalAuthLinkProps('create-account', page.url.pathname));
+  const portalSession = usePortalSession();
+  const primaryCta = $derived(getPrimaryPortalCta(portalSession.signedIn));
 
   afterNavigate(() => {
     open = false;
@@ -45,8 +46,10 @@
       </nav>
 
       <div class="flex items-center gap-[10px]">
-        <ButtonLink {...loginLink} variant="secondary" size="small">Log in</ButtonLink>
-        <ButtonLink {...signupLink} variant="primary" size="small">Start for free</ButtonLink>
+        {#if !portalSession.signedIn}
+          <ButtonLink href={PORTAL_LOGIN_URL} variant="secondary" size="small">Log in</ButtonLink>
+        {/if}
+        <ButtonLink href={primaryCta.href} variant="primary" size="small">{primaryCta.label}</ButtonLink>
       </div>
     </div>
   </SiteContainer>
@@ -86,9 +89,16 @@
           >{link.label}</a>
         {/each}
       </div>
-      <div class="mt-[30px] grid grid-cols-2 gap-[12px] border-t border-line px-[18px] pt-[24px] sm:px-8">
-        <ButtonLink {...loginLink} variant="soft" size="large" fullWidth>Log in</ButtonLink>
-        <ButtonLink {...signupLink} variant="primary" size="large" fullWidth>Start for free</ButtonLink>
+      <div
+        class={[
+          'mt-[30px] grid gap-[12px] border-t border-line px-[18px] pt-[24px] sm:px-8',
+          portalSession.signedIn ? 'grid-cols-1' : 'grid-cols-2'
+        ]}
+      >
+        {#if !portalSession.signedIn}
+          <ButtonLink href={PORTAL_LOGIN_URL} variant="soft" size="large" fullWidth>Log in</ButtonLink>
+        {/if}
+        <ButtonLink href={primaryCta.href} variant="primary" size="large" fullWidth>{primaryCta.label}</ButtonLink>
       </div>
     </nav>
   {/if}

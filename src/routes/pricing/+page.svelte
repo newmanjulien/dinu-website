@@ -22,10 +22,6 @@
     {
       question: 'How fast is it to get set up?',
       answer: "Usually 30 minutes. Dinu's Legal Ops Managers take care of everything so it's quick and easy for you."
-    },
-    {
-      question: 'What does the Legal Ops Manager do?',
-      answer: "Every Dinu customer, including those on the free plan, gets access to our Legal Ops Managers. They set up your contracts, then watch what's working in your negotiations and suggest ways to make your sales faster."
     }
   ] as const;
 </script>

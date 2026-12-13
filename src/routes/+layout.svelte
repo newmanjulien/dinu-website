@@ -6,12 +6,17 @@
   import SiteHeader from '$lib/components/site/SiteHeader.svelte';
   import HomepageFrame from '$lib/components/site/HomepageFrame.svelte';
   import { setBookingReveal } from '$lib/components/site/booking-reveal';
+  import { onMount } from 'svelte';
   import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
+  import { setPortalSession } from '$lib/components/site/portal-session';
+  import { hasSignedInHintCookie } from '$lib/utils/portal-auth';
 
   const SITE_URL = 'https://dinu.co';
 
-  let { children }: LayoutProps = $props();
+  let { data, children }: LayoutProps = $props();
+  let clientSignedIn = $state<boolean | null>(null);
+  const signedIn = $derived(clientSignedIn ?? data.signedIn);
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
@@ -25,10 +30,34 @@
     isHomepage ? frameRevealed : page.route.id !== '/course' || courseEntranceReady
   );
 
+  setPortalSession({
+    get signedIn() {
+      return signedIn;
+    }
+  });
+
   setBookingReveal({
     complete() {
       courseEntranceReady = true;
     }
+  });
+
+  onMount(() => {
+    const syncSignedIn = () => {
+      clientSignedIn = hasSignedInHintCookie(document.cookie);
+    };
+    const onVisibilityChange = () => {
+      if (document.visibilityState === 'visible') syncSignedIn();
+    };
+    syncSignedIn();
+    window.addEventListener('pageshow', syncSignedIn);
+    window.addEventListener('focus', syncSignedIn);
+    document.addEventListener('visibilitychange', onVisibilityChange);
+    return () => {
+      window.removeEventListener('pageshow', syncSignedIn);
+      window.removeEventListener('focus', syncSignedIn);
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+    };
   });
 
   afterNavigate(({ from }) => {
