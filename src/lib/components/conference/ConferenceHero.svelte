@@ -25,12 +25,16 @@
       <div class="flex flex-wrap items-center gap-[12px]">
         <ButtonLink
           variant="primary"
+          href="https://luma.com/mvymnqug"
+          target="_blank"
+          rel="noopener noreferrer"
           class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px] border border-transparent"
         >Apply to attend</ButtonLink>
         <ButtonLink
           variant="secondary"
+          href="mailto:julien@dinu.co"
           class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px]"
-        >Suggest speaker</ButtonLink>
+        >Propose speaker</ButtonLink>
       </div>
     </div>
 
