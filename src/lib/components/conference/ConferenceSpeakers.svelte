@@ -1,12 +1,20 @@
 <script lang="ts">
+  import type { Picture } from '@sveltejs/enhanced-img';
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
+  import speaker1 from '$lib/assets/speakers/speaker-1.webp?w=800;480&format=avif;webp&enhanced';
+  import speaker2 from '$lib/assets/speakers/speaker-2.webp?w=800;480&format=avif;webp&enhanced';
+  import speaker3 from '$lib/assets/speakers/speaker-3.webp?w=800;480&format=avif;webp&enhanced';
+  import speaker4 from '$lib/assets/speakers/speaker-4.webp?w=800;480&format=avif;webp&enhanced';
+  import speaker5 from '$lib/assets/speakers/speaker-5.webp?w=800;480&format=avif;webp&enhanced';
+  import speaker6 from '$lib/assets/speakers/speaker-6.webp?w=800;480&format=avif;webp&enhanced';
+  import speakerKeynote from '$lib/assets/speakers/speaker-keynote.webp?w=1400;800;480&format=avif;webp&enhanced';
 
   export type ConferenceSpeakerItem =
     | {
         kind?: 'speaker';
         title: string;
         speaker: string;
-        photo?: string;
+        photo?: Picture;
       }
     | {
         kind: 'keynote';
@@ -14,7 +22,7 @@
         title: string;
         speaker: string;
         description: string;
-        photo?: string;
+        photo?: Picture;
       };
 
   type Props = {
@@ -27,17 +35,17 @@
     {
       title: 'How Top Sales Teams Close Deals Without Legal Bottlenecks',
       speaker: 'Speaker Name @ Rippling',
-      photo: '/speakers/speaker-1.webp'
+      photo: speaker1
     },
     {
       title: 'Building a Commercial Playbook That Reps Actually Use',
       speaker: 'Speaker Name @ Ramp',
-      photo: '/speakers/speaker-2.webp'
+      photo: speaker2
     },
     {
       title: 'Scaling Enterprise Contracting from Series A to IPO',
       speaker: 'Speaker Name @ Replit',
-      photo: '/speakers/speaker-3.webp'
+      photo: speaker3
     },
     {
       kind: 'keynote',
@@ -46,22 +54,22 @@
       speaker: 'Chris Yeh, author of Blitzscaling',
       description:
         'How high-growth SaaS teams align legal and sales leadership to move faster on enterprise deals without taking on unnecessary risk.',
-      photo: '/speakers/speaker-keynote.webp'
+      photo: speakerKeynote
     },
     {
       title: 'Where AI Belongs in Redlines—and Where It Doesn’t',
       speaker: 'Speaker Name @ Supabase',
-      photo: '/speakers/speaker-4.webp'
+      photo: speaker4
     },
     {
       title: 'Cutting Legal Review Cycles in Half Without Adding Risk',
       speaker: 'Speaker Name @ PostHog',
-      photo: '/speakers/speaker-5.webp'
+      photo: speaker5
     },
     {
       title: 'Aligning Sales Leadership and General Counsel on Deal Velocity',
       speaker: 'Speaker Name @ Retool',
-      photo: '/speakers/speaker-6.webp'
+      photo: speaker6
     }
   ];
 
@@ -92,10 +100,11 @@
 </script>
 
 {#snippet speakerMedia(
-  photo: string | undefined,
+  photo: Picture | undefined,
   alt: string,
   palette: (typeof SHEET_PALETTES)[number],
-  featured: boolean
+  featured: boolean,
+  index: number
 )}
   {@const sheets = [
     {
@@ -130,12 +139,17 @@
       </svg>
     {/each}
 
-    <div class="relative z-1 size-full overflow-hidden rounded-base bg-canvas">
+    <div class="relative z-1 size-full overflow-hidden rounded-base bg-canvas [&>picture]:block [&>picture]:size-full">
       {#if photo}
-        <img
+        <enhanced:img
           src={photo}
           {alt}
-          loading="lazy"
+          sizes={featured
+            ? '(min-width: 1280px) 690px, (min-width: 1024px) 52vw, 90vw'
+            : '(min-width: 1024px) 394px, (min-width: 768px) 46vw, 94vw'}
+          loading={index < 3 ? 'eager' : 'lazy'}
+          fetchpriority={index === 0 ? 'high' : undefined}
+          decoding={index < 3 ? undefined : 'async'}
           class="block size-full object-cover"
         />
       {/if}
@@ -179,7 +193,7 @@
               lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:gap-12 lg:p-8
             "
           >
-            {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, true)}
+            {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, true, index)}
 
             <div class="flex flex-col gap-4 min-w-0">
               <p class="m-0 font-inter text-[12px] font-semibold leading-[1.3] tracking-[0.08em] uppercase text-brand">
@@ -198,7 +212,7 @@
           </li>
         {:else}
           <li class="group/speaker flex flex-col gap-4 min-w-0">
-            {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, false)}
+            {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, false, index)}
 
             <div class="flex flex-col gap-2 px-1">
               <h3 class="m-0 font-heading text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-balance text-ink">

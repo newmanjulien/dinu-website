@@ -9,14 +9,12 @@
   import { onMount } from 'svelte';
   import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
-  import { setPortalSession } from '$lib/components/site/portal-session';
-  import { hasSignedInHintCookie } from '$lib/utils/portal-auth';
+  import { hasSignedInHintCookie, setPortalSession } from '$lib/components/site/portal-session';
 
   const SITE_URL = 'https://dinu.co';
 
-  let { data, children }: LayoutProps = $props();
-  let clientSignedIn = $state<boolean | null>(null);
-  const signedIn = $derived(clientSignedIn ?? data.signedIn);
+  let { children }: LayoutProps = $props();
+  let signedIn = $state(false);
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
@@ -31,11 +29,7 @@
     isHomepage ? frameRevealed : !isConferenceRoute(page.route.id) || conferenceEntranceReady
   );
 
-  setPortalSession({
-    get signedIn() {
-      return signedIn;
-    }
-  });
+  setPortalSession(() => signedIn);
 
   setBookingReveal({
     complete() {
@@ -45,7 +39,7 @@
 
   onMount(() => {
     const syncSignedIn = () => {
-      clientSignedIn = hasSignedInHintCookie(document.cookie);
+      signedIn = hasSignedInHintCookie(document.cookie);
     };
     const onVisibilityChange = () => {
       if (document.visibilityState === 'visible') syncSignedIn();

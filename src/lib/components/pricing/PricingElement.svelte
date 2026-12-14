@@ -1,7 +1,6 @@
 <script lang="ts">
   import { MediaQuery } from 'svelte/reactivity';
   import { usePortalSession } from '$lib/components/site/portal-session';
-  import { getPrimaryPortalCta } from '$lib/utils/portal-auth';
   import PricingBackground from './PricingBackground.svelte';
   import PricingSlider from './PricingSlider.svelte';
   import {
@@ -32,8 +31,7 @@
   const mobile = new MediaQuery('(max-width: 767.98px)');
   const reducedMotion = new MediaQuery('(prefers-reduced-motion: reduce)');
 
-  const portalSession = usePortalSession();
-  const primaryCta = $derived(getPrimaryPortalCta(portalSession.signedIn));
+  const portal = usePortalSession();
   let position = $state(STOP_POSITIONS[FIRST_GROWTH_STOP]);
   let selectedStop = $derived(getNearestStop(position));
   let details = $derived(derivePricingDetails(selectedStop));
@@ -49,8 +47,8 @@
         'Get set up in 30 minutes',
         `<b>Free forever</b> up to ${FREE_ALLOWANCE} contracts per month`
       ],
-      ctaLabel: primaryCta.label,
-      ctaHref: primaryCta.href
+      ctaLabel: 'Start for free',
+      ctaHref: portal.signupUrl
     },
     {
       tier: 'growth',
@@ -65,8 +63,8 @@
         'Only pay <b>if contracts get signed</b>',
         "Support from Dinu's Legal Ops Managers"
       ],
-      ctaLabel: primaryCta.label,
-      ctaHref: primaryCta.href
+      ctaLabel: 'Start for free',
+      ctaHref: portal.signupUrl
     },
     {
       tier: 'custom',
@@ -279,6 +277,6 @@
     px-4 pt-3 pb-[max(12px,env(safe-area-inset-bottom))] max-md:block
     motion-safe:transition-opacity motion-safe:duration-[220ms] motion-safe:starting:opacity-0
   ">
-    {@render cta(primaryCta.label, true, primaryCta.href, false)}
+    {@render cta('Start for free', true, portal.signupUrl, false)}
   </div>
 {/if}

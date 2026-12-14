@@ -5,11 +5,9 @@
   import CustomerLogos from '$lib/components/marketing/CustomerLogos.svelte';
   import ProductAnimation from '$lib/components/product-animation/ProductAnimation.svelte';
   import { usePortalSession } from '$lib/components/site/portal-session';
-  import { getPrimaryPortalCta } from '$lib/utils/portal-auth';
 
   let { id, navLabel }: { id?: string; navLabel?: string } = $props();
-  const portalSession = usePortalSession();
-  const primaryCta = $derived(getPrimaryPortalCta(portalSession.signedIn));
+  const portal = usePortalSession();
 </script>
 
 <section
@@ -41,13 +39,13 @@
       motion-safe:[--hero-enter-offset:10px] mt-[28px] flex flex-wrap items-center gap-[12px]
     ">
       <ButtonLink
-        href={primaryCta.href}
+        href={portal.signupUrl}
         variant="primary"
         size="medium"
         shape="soft-pill"
         class="shadow-[0_4px_10px_rgba(32,33,36,0.18)] motion-safe:hover:-translate-y-[2px] hover:shadow-[0_5px_12px_rgba(32,33,36,0.18)]"
       >
-        {primaryCta.label}
+        Start for free
       </ButtonLink>
       <ButtonLink
         href={BOOK_DEMO_URL}
