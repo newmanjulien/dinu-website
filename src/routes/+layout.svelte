@@ -5,9 +5,7 @@
   import Footer from '$lib/components/site/Footer.svelte';
   import SiteHeader from '$lib/components/site/SiteHeader.svelte';
   import HomepageFrame from '$lib/components/site/HomepageFrame.svelte';
-  import { setBookingReveal } from '$lib/components/site/booking-reveal';
   import { onMount } from 'svelte';
-  import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
   import { hasSignedInHintCookie, setPortalSession } from '$lib/components/site/portal-session';
 
@@ -18,24 +16,13 @@
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
-  const isConferenceRoute = (routeId: string | null) => routeId?.startsWith('/(conference)/') ?? false;
-  // Only a document initially loaded on a conference page waits for its entrance.
-  let conferenceEntranceReady = $state(!isConferenceRoute(page.route.id));
+  const isConferenceRoute = $derived(page.route.id?.startsWith('/(conference)/') ?? false);
   const isHomepage = $derived(page.url.pathname === '/');
   const canonicalUrl = $derived(
     `${SITE_URL}${page.url.pathname === '/' ? '/' : page.url.pathname.replace(/\/+$/, '')}`
   );
-  const bookingVisible = $derived(
-    isHomepage ? frameRevealed : !isConferenceRoute(page.route.id) || conferenceEntranceReady
-  );
 
   setPortalSession(() => signedIn);
-
-  setBookingReveal({
-    complete() {
-      conferenceEntranceReady = true;
-    }
-  });
 
   onMount(() => {
     const syncSignedIn = () => {
@@ -53,10 +40,6 @@
       window.removeEventListener('focus', syncSignedIn);
       document.removeEventListener('visibilitychange', onVisibilityChange);
     };
-  });
-
-  afterNavigate(({ from }) => {
-    if (from !== null) conferenceEntranceReady = true;
   });
 </script>
 
@@ -78,10 +61,12 @@
   {/if}
   <div class={['site-body flex flex-1 flex-col', !isHomepage && 'relative']}>
     <SiteHeader />
-    <BookingWidget
-      bind:widget={bookingWidget}
-      visible={bookingVisible}
-    />
+    {#if !isConferenceRoute}
+      <BookingWidget
+        bind:widget={bookingWidget}
+        visible={!isHomepage || frameRevealed}
+      />
+    {/if}
 
     <div class="site-page relative z-[1] flex-1">
       {@render children()}

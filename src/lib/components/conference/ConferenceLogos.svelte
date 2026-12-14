@@ -1,38 +1,9 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
-  import { getBookingReveal } from '$lib/components/site/booking-reveal';
   import { CUSTOMER_BRANDS, type CustomerBrand } from '$lib/data/customers';
 
   const brands: readonly CustomerBrand[] = CUSTOMER_BRANDS;
 
-  const bookingReveal = getBookingReveal();
-
-  let wrapper: HTMLDivElement | undefined = $state();
   let strip: HTMLDivElement | undefined = $state();
-
-  onMount(() => {
-    let disposed = false;
-    const entranceAnimations = (wrapper?.getAnimations({ subtree: true }) ?? []).filter(
-      (animation) =>
-        animation instanceof CSSAnimation &&
-        (animation.animationName === 'hero-content-enter' || animation.animationName === 'logo-enter')
-    );
-
-    const complete = () => {
-      if (!disposed) bookingReveal.complete();
-    };
-
-    if (entranceAnimations.length === 0) {
-      complete();
-    } else {
-      // Finished animations resolve immediately; cancelled ones also release the wait.
-      void Promise.allSettled(entranceAnimations.map((animation) => animation.finished)).then(complete);
-    }
-
-    return () => {
-      disposed = true;
-    };
-  });
 
   function positionTooltip(button: HTMLButtonElement) {
     const tooltip = button.querySelector<HTMLElement>('.logo-tooltip');
@@ -60,7 +31,6 @@
 <svelte:window onresize={positionTooltips} />
 
 <div
-  bind:this={wrapper}
   class="
     relative [container-type:inline-size] w-full min-w-0
     motion-safe:animate-[hero-content-enter_320ms_cubic-bezier(0.22,1,0.36,1)_690ms_both]
