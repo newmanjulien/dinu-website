@@ -28,7 +28,7 @@ export function observeSectionLinkPlacement(
 
   function updateLinkPlacement() {
     const headings = Array.from(
-      root.querySelectorAll<HTMLAnchorElement>('[data-course-section-link]'),
+      root.querySelectorAll<HTMLAnchorElement>('[data-section-link]'),
       (anchor) => anchor.parentElement
     ).filter((heading): heading is HTMLElement => heading !== null);
 

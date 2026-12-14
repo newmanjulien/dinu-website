@@ -20,14 +20,15 @@
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
-  // Only a document initially loaded at /course waits for its entrance.
-  let courseEntranceReady = $state(page.route.id !== '/course');
+  const isConferenceRoute = (routeId: string | null) => routeId?.startsWith('/(conference)/') ?? false;
+  // Only a document initially loaded on a conference page waits for its entrance.
+  let conferenceEntranceReady = $state(!isConferenceRoute(page.route.id));
   const isHomepage = $derived(page.url.pathname === '/');
   const canonicalUrl = $derived(
     `${SITE_URL}${page.url.pathname === '/' ? '/' : page.url.pathname.replace(/\/+$/, '')}`
   );
   const bookingVisible = $derived(
-    isHomepage ? frameRevealed : page.route.id !== '/course' || courseEntranceReady
+    isHomepage ? frameRevealed : !isConferenceRoute(page.route.id) || conferenceEntranceReady
   );
 
   setPortalSession({
@@ -38,7 +39,7 @@
 
   setBookingReveal({
     complete() {
-      courseEntranceReady = true;
+      conferenceEntranceReady = true;
     }
   });
 
@@ -61,7 +62,7 @@
   });
 
   afterNavigate(({ from }) => {
-    if (from !== null) courseEntranceReady = true;
+    if (from !== null) conferenceEntranceReady = true;
   });
 </script>
 

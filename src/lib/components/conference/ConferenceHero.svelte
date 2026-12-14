@@ -1,0 +1,39 @@
+<script lang="ts">
+  import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
+  import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
+  import ConferenceLogos from './ConferenceLogos.svelte';
+</script>
+
+<section
+  class="bg-(--site-bg) pt-[46px] pb-[28px] text-ink font-body font-book md:pt-[24px] min-[810px]:pt-[40px] min-[810px]:pb-[36px] min-[1200px]:pt-[48px]"
+  aria-labelledby="conference-heading"
+>
+  <SiteContainer class="flex flex-col gap-[28px]">
+    <div class="flex flex-col items-start gap-[28px] w-full">
+      <div class="flex flex-col gap-[8px] w-full">
+        <h1
+          id="conference-heading"
+          class="m-0 max-w-[700px] font-heading font-text text-[47px] leading-[1.04] text-ink sm:text-[44px]"
+        >
+          One day with the most creative minds in sales
+        </h1>
+        <p class="m-0 max-w-[640px] font-light text-[21px] leading-[1.40] text-ink-muted">
+          Intimate, small-group sessions where top sales leaders share real examples of what's working today.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-[12px]">
+        <ButtonLink
+          variant="primary"
+          class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px] border border-transparent"
+        >Apply to attend</ButtonLink>
+        <ButtonLink
+          variant="secondary"
+          class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px]"
+        >Suggest speaker</ButtonLink>
+      </div>
+    </div>
+
+    <ConferenceLogos />
+  </SiteContainer>
+</section>

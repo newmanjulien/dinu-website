@@ -62,7 +62,7 @@
   class="
     relative [container-type:inline-size] w-full min-w-0
     motion-safe:animate-[hero-content-enter_320ms_cubic-bezier(0.22,1,0.36,1)_690ms_both]
-    [--logos-enter-delay:750ms] min-[1200px]:pt-[48px] [@media(width<650px)]:before:absolute
+    [--logos-enter-delay:750ms] min-[1200px]:pt-[20px] [@media(width<650px)]:before:absolute
     [@media(width<650px)]:after:absolute [@media(width<650px)]:before:z-[4]
     [@media(width<650px)]:after:z-[4] [@media(width<650px)]:before:top-0
     [@media(width<650px)]:after:top-0 [@media(width<650px)]:before:w-[24px]
@@ -101,7 +101,7 @@
           focus-visible:rounded-[3px] focus-visible:[outline:2px_solid_var(--color-ink)]
           focus-visible:outline-offset-[4px]
         "
-        aria-label={`${brand.name}, ${brand.courseReps} reps took the course`}
+        aria-label={`${brand.name}, ${brand.conferenceAttendees} ${brand.conferenceAttendees === 1 ? 'person' : 'people'} attending`}
         style:--logo-index={index}
         style:--logo-scale={brand.logoHeight / 18}
         onpointerenter={(event) => positionTooltip(event.currentTarget)}
@@ -125,7 +125,7 @@
           motion-reduce:group-focus/logo:[transform:translateX(-50%)] motion-reduce:group-focus/logo:delay-0
           motion-reduce:group-hover/logo:[transform:translateX(-50%)] motion-reduce:group-hover/logo:delay-0
         " aria-hidden="true">
-          {brand.name}<span class="font-normal"> · {brand.courseReps} reps took the course</span>
+          {brand.name}<span class="font-normal">{' · '}{brand.conferenceAttendees} {brand.conferenceAttendees === 1 ? 'person' : 'people'} attending</span>
         </span>
       </button>
     {/each}

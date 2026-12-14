@@ -23,12 +23,11 @@
         ?.writeText(window.location.origin + window.location.pathname + anchor.hash)
         .catch(() => {});
     } catch {
-      // The reference also shows feedback when clipboard access fails.
+      // Show feedback even when clipboard access fails.
     }
 
     copied = true;
     fading = false;
-    // Repeated clicks keep the current animation and schedule separate removals.
     const fadeTimer = window.setTimeout(() => {
       fading = true;
       feedbackTimers.delete(fadeTimer);
@@ -50,7 +49,7 @@
 <a
   class="
     absolute left-[-1.15em] top-0 inline-flex items-center h-[1em] pt-[0.14em] opacity-0
-    [transition:opacity_120ms_ease,color_120ms_ease] no-underline text-[#63635e] dark:text-[#b5b3ad]
+    [transition:opacity_120ms_ease,color_120ms_ease] no-underline text-ink-muted
     [font-family:inherit] text-[length:inherit] [font-style:inherit] font-semibold leading-[inherit]
     tracking-[inherit] cursor-pointer select-none before:content-['#']
     before:transition-opacity before:duration-150 before:ease-[ease] before:starting:opacity-0
@@ -60,9 +59,9 @@
     data-copied:before:[border:solid_currentColor] data-copied:before:[border-width:0_0.085em_0.085em_0]
     data-copied:before:[transform:rotate(45deg)]
     data-fading:before:opacity-0
-    [.course-copy-heading:hover>&]:opacity-100 focus-visible:opacity-100 data-copied:opacity-100
-    [&:hover:not([data-copied])]:text-[#21201c] dark:[&:hover:not([data-copied])]:text-[#eeeeec]
-    focus-visible:outline-2 focus-visible:outline-[#21201c] dark:focus-visible:outline-[#eeeeec]
+    [.section-copy-heading:hover>&]:opacity-100 focus-visible:opacity-100 data-copied:opacity-100
+    [&:hover:not([data-copied])]:text-ink
+    focus-visible:outline-2 focus-visible:outline-ink
     focus-visible:outline-offset-[2px] focus-visible:rounded-[4px] data-trailing:static
     data-trailing:inline-block data-trailing:w-0 data-trailing:h-auto data-trailing:pt-0
     data-trailing:whitespace-nowrap data-trailing:before:ml-[0.3em]
@@ -75,7 +74,7 @@
   href={`#${id}`}
   aria-label="Copy link to this section"
   title="Copy link to this section"
-  data-course-section-link
+  data-section-link
   data-copied={copied ? '' : undefined}
   data-fading={fading ? '' : undefined}
   onclick={copyLink}

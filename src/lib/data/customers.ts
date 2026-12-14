@@ -7,7 +7,7 @@ export type CustomerBrand = {
   readonly logoHeight: number;
   readonly testimonialHeight?: number;
   readonly monochrome?: boolean;
-  readonly courseReps: number;
+  readonly conferenceAttendees: number;
 };
 
 export const CUSTOMER_BRANDS = [
@@ -19,7 +19,7 @@ export const CUSTOMER_BRANDS = [
     height: 18,
     logoHeight: 14,
     testimonialHeight: 18,
-    courseReps: 48
+    conferenceAttendees: 6
   },
   {
     id: 'ramp',
@@ -28,7 +28,7 @@ export const CUSTOMER_BRANDS = [
     width: 71,
     height: 20,
     logoHeight: 20.7,
-    courseReps: 32
+    conferenceAttendees: 4
   },
   {
     id: 'replit',
@@ -38,7 +38,7 @@ export const CUSTOMER_BRANDS = [
     height: 21,
     logoHeight: 19.95,
     monochrome: true,
-    courseReps: 24
+    conferenceAttendees: 3
   },
   {
     id: 'supabase',
@@ -47,7 +47,7 @@ export const CUSTOMER_BRANDS = [
     width: 581,
     height: 113,
     logoHeight: 19.68,
-    courseReps: 18
+    conferenceAttendees: 2
   },
   {
     id: 'posthog',
@@ -56,7 +56,7 @@ export const CUSTOMER_BRANDS = [
     width: 160,
     height: 28,
     logoHeight: 16.49,
-    courseReps: 36
+    conferenceAttendees: 5
   },
   {
     id: 'retool',
@@ -65,7 +65,7 @@ export const CUSTOMER_BRANDS = [
     width: 87,
     height: 17,
     logoHeight: 15.34,
-    courseReps: 21
+    conferenceAttendees: 3
   },
   {
     id: 'revenuecat',
@@ -74,7 +74,7 @@ export const CUSTOMER_BRANDS = [
     width: 138,
     height: 40,
     logoHeight: 24,
-    courseReps: 15
+    conferenceAttendees: 2
   },
   {
     id: 'lattice',
@@ -83,7 +83,7 @@ export const CUSTOMER_BRANDS = [
     width: 112,
     height: 21,
     logoHeight: 17.46,
-    courseReps: 28
+    conferenceAttendees: 4
   },
   {
     id: 'zip',
@@ -92,7 +92,7 @@ export const CUSTOMER_BRANDS = [
     width: 54,
     height: 37,
     logoHeight: 18.95,
-    courseReps: 17
+    conferenceAttendees: 2
   },
   {
     id: 'webflow',
@@ -101,7 +101,7 @@ export const CUSTOMER_BRANDS = [
     width: 108,
     height: 19,
     logoHeight: 17.15,
-    courseReps: 42
+    conferenceAttendees: 5
   },
   {
     id: 'algolia',
@@ -110,7 +110,7 @@ export const CUSTOMER_BRANDS = [
     width: 2197,
     height: 501,
     logoHeight: 19.86,
-    courseReps: 26
+    conferenceAttendees: 3
   }
 ] as const satisfies readonly CustomerBrand[];
 
