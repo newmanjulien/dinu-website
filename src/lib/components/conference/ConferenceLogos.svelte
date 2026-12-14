@@ -1,7 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { getBookingReveal } from '$lib/components/site/booking-reveal';
-  import { CUSTOMER_BRANDS } from '$lib/data/customers';
+  import { CUSTOMER_BRANDS, type CustomerBrand } from '$lib/data/customers';
+
+  const brands: readonly CustomerBrand[] = CUSTOMER_BRANDS;
 
   const bookingReveal = getBookingReveal();
 
@@ -90,7 +92,7 @@
     role="region"
     aria-label="Customer logos"
   >
-    {#each CUSTOMER_BRANDS as brand, index (brand.id)}
+    {#each brands as brand, index (brand.id)}
       <button
         type="button"
         class="
