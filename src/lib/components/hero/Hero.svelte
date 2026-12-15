@@ -28,10 +28,10 @@
     <p
       class="
         motion-safe:animate-[hero-content-enter_320ms_cubic-bezier(0.22,1,0.36,1)_590ms_both] mt-[8px] max-w-[630px]
-        font-light text-[21px] leading-[1.40] text-ink-muted
+        font-light text-[22px] leading-[1.40] text-ink-muted
       "
     >
-    Speed up your sales cycle by helping reps safely handle contract negotiation themselves.
+    Dinu helps your sales reps safely handle contract negotiation themselves.
     </p>
 
     <div class="
