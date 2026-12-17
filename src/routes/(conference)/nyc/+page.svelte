@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-  <title>Dinu's NYC miniconference</title>
+  <title>Dinu's microconference</title>
 </svelte:head>
 
 <main class="bg-(--site-bg)">

@@ -33,42 +33,42 @@
 
   const DEFAULT_ITEMS: readonly ConferenceSpeakerItem[] = [
     {
-      title: 'How Top Sales Teams Close Deals Without Legal Bottlenecks',
-      speaker: 'Speaker Name @ Rippling',
+      title: 'How Clay gets a 10% reply rate on cold emails',
+      speaker: 'Kareem, CEO @ Clay',
       photo: speaker1
     },
     {
-      title: 'Building a Commercial Playbook That Reps Actually Use',
-      speaker: 'Speaker Name @ Ramp',
+      title: 'Why we might abolish sales commission at Ramp',
+      speaker: 'Max, SVP Sales @ Ramp',
       photo: speaker2
     },
     {
-      title: 'Scaling Enterprise Contracting from Series A to IPO',
-      speaker: 'Speaker Name @ Replit',
+      title: 'Can enterprise sales be done with PLG in 2027?',
+      speaker: 'Ghazi, CRO @ Replit',
       photo: speaker3
     },
     {
       kind: 'keynote',
       eyebrow: 'Keynote',
-      title: 'Blitzscaling sales',
+      title: 'Blitzscaling is dead?',
       speaker: 'Chris Yeh, author of Blitzscaling',
       description:
-        'How high-growth SaaS teams align legal and sales leadership to move faster on enterprise deals without taking on unnecessary risk.',
+        'Do the laws of Blitzscaling apply in the current environment? Or can startups beat even the fiercest competition right now in a capital efficient way?',
       photo: speakerKeynote
     },
     {
-      title: 'Where AI Belongs in Redlines—and Where It Doesn’t',
-      speaker: 'Speaker Name @ Supabase',
+      title: 'How we did to fire all our Customer Success Managers',
+      speaker: 'Chuck, CEO @ Gainsight',
       photo: speaker4
     },
     {
-      title: 'Cutting Legal Review Cycles in Half Without Adding Risk',
-      speaker: 'Speaker Name @ PostHog',
+      title: "Should we cut sales's budget by 1/2 next year?",
+      speaker: 'James, CEO @ PostHog',
       photo: speaker5
     },
     {
-      title: 'Aligning Sales Leadership and General Counsel on Deal Velocity',
-      speaker: 'Speaker Name @ Retool',
+      title: 'Build a custom CRM? Or stay with Salesforce?',
+      speaker: 'Matt, CRO @ Rippling',
       photo: speaker6
     }
   ];
@@ -139,7 +139,7 @@
       </svg>
     {/each}
 
-    <div class="relative z-1 size-full overflow-hidden rounded-base bg-canvas [&>picture]:block [&>picture]:size-full">
+    <div class="absolute inset-0 z-1 overflow-hidden rounded-base bg-canvas [&>picture]:block [&>picture]:size-full">
       {#if photo}
         <enhanced:img
           src={photo}
@@ -215,7 +215,7 @@
             {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, false, index)}
 
             <div class="flex flex-col gap-2 px-1">
-              <h3 class="m-0 font-heading text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-balance text-ink">
+              <h3 class="m-0 font-heading text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-ink">
                 {item.title}
               </h3>
               <p class="m-0 font-body text-[14px] font-normal leading-[1.4] text-ink-muted">

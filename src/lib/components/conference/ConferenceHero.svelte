@@ -13,12 +13,12 @@
       <div class="flex flex-col gap-[8px] w-full">
         <h1
           id="conference-heading"
-          class="m-0 max-w-[700px] font-heading font-text text-[47px] leading-[1.04] text-ink sm:text-[44px]"
+          class="m-0 max-w-[700px] font-heading font-text text-[47px] leading-[1.04] text-ink sm:text-[42px]"
         >
-          One day with the most creative minds in sales
+          Intimate sessions with the most creative minds in sales
         </h1>
         <p class="m-0 max-w-[640px] font-light text-[21px] leading-[1.40] text-ink-muted">
-          Intimate, small-group sessions where top sales leaders share real examples of what's working today.
+          Join 5-person workshops where you dig deep into real examples of what's actually working right now.
         </p>
       </div>
 

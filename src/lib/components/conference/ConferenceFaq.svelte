@@ -16,29 +16,24 @@
 
   const DEFAULT_QUESTIONS: readonly ConferenceFaqItem[] = [
     {
-      question: 'What is a marketing email?',
+      question: 'What is this event?',
       answer:
-        'A marketing email promotes a product, service, or offer. In Loops, Campaigns send to a selected audience and include an unsubscribe link and a preference center. Promotional workflows also need marketing permission and unsubscribe handling.'
+        "It's a microconference, which means there are no stages. Just intimate 5-person workshops with the actually best revenue leaders."
     },
     {
-      question: 'How are marketing and product emails different?',
+      question: 'Who can attend?',
       answer:
-        'Campaigns go to a selected audience, while product emails are triggered by events or changes in customer data. Both can contain marketing content and require unsubscribe handling. Keep essential account messages separate from promotions.'
+        "This microconference is mostly for Dinu's customers. You can apply to join if you have something unique to contribute."
     },
     {
-      question: 'Can I add marketing email without replacing my transactional provider?',
+      question: 'When and where is the microconference?',
       answer:
-        'Yes. Keep transactional sends on your current provider while you connect the same contact and event data. Loops also sends transactional email, so you can move those messages later if you want one product for all three email types.'
+       "It's on April 16 from 9am to 5pm and it's held at Andreesen Horrowitz's new NYC office."
     },
     {
-      question: 'Is marketing email free?',
+      question: 'How much does it cost?',
       answer:
-        'The free tier includes unlimited contacts and up to 4,000 combined marketing and transactional sends to your first 1,000 contacts in any rolling 30-day window. It does not expire.'
-    },
-    {
-      question: 'How do marketing and transactional email share customer data?',
-      answer:
-        'Keep your app as the source of truth and sync the contact properties and product events each email needs. Loops uses one contact record across marketing, lifecycle, and transactional email, so you do not need a second marketing database.'
+        '$600 per ticket.'
     }
   ];
 

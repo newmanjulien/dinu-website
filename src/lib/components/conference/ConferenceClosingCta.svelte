@@ -13,10 +13,10 @@
         id="conference-closing-cta-heading"
         class="m-0 w-full font-heading text-[28px] font-text tracking-[-0.02em] leading-[1.25] text-balance text-ink"
       >
-        See the future of sales
+        Join the future of sales
       </h2>
       <p class="m-0 w-full max-w-[640px] font-light text-[16px] leading-[1.65] text-pretty text-ink-muted">
-        Skip the big conference stage. Get practical ideas in candid sessions with leaders who share what's actually working
+        Skip the big conference stage. Get practical ideas in candid sessions with leaders who actually share what's working.
       </p>
     </div>
 
