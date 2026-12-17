@@ -23,12 +23,12 @@
     {
       question: 'Who can attend?',
       answer:
-        "This is mostly a way for Dinu's customers to share ideas with each other. But we'd love to welcome anyone who has something unique our customers could learn from."
+        "This is mostly a way for Dinu's customers to share ideas with each other. But we'd welcome anyone who has something unique our customers could learn from."
     },
     {
       question: 'When and where?',
       answer:
-       "It's on April 16 from 9am to 5pm and it's at Andreesen Horrowitz's new NYC office at 200 Lafayette St."
+       "April 16 from 9am to 5pm at Andreesen Horrowitz's new NYC office (200 Lafayette St)."
     },
     {
       question: 'How much does it cost?',
