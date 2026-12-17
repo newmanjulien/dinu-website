@@ -16,7 +16,7 @@
         Join the future of sales
       </h2>
       <p class="m-0 w-full max-w-[640px] font-light text-[16px] leading-[1.65] text-pretty text-ink-muted">
-        Skip the big conference stage. Get practical ideas in candid sessions with leaders who actually share what's working.
+        Spend the day with true innovators and get practical ideas in candid sessions you can apply to speed up your own sales motion.
       </p>
     </div>
 

@@ -16,24 +16,24 @@
 
   const DEFAULT_QUESTIONS: readonly ConferenceFaqItem[] = [
     {
-      question: 'What is this event?',
+      question: 'What is this?',
       answer:
-        "It's a microconference, which means there are no stages. Just intimate 5-person workshops with the actually best revenue leaders."
+        "It's a microconference. There are no stages and no crowds. Instead, you participate in a series of intimate 5-person workshops with the actually best revenue leaders."
     },
     {
       question: 'Who can attend?',
       answer:
-        "This microconference is mostly for Dinu's customers. You can apply to join if you have something unique to contribute."
+        "This is mostly a way for Dinu's customers to share ideas with each other. But we'd love to welcome anyone who has something unique our customers could learn from."
     },
     {
-      question: 'When and where is the microconference?',
+      question: 'When and where?',
       answer:
-       "It's on April 16 from 9am to 5pm and it's held at Andreesen Horrowitz's new NYC office."
+       "It's on April 16 from 9am to 5pm and it's at Andreesen Horrowitz's new NYC office at 200 Lafayette St."
     },
     {
       question: 'How much does it cost?',
       answer:
-        '$600 per ticket.'
+        '$600 per person.'
     }
   ];
 

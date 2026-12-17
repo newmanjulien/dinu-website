@@ -33,7 +33,7 @@
 
   const DEFAULT_ITEMS: readonly ConferenceSpeakerItem[] = [
     {
-      title: 'How Clay gets a 10% reply rate on cold emails',
+      title: 'How Clay gets a 10% reply rate on cold emails (without using Clay)',
       speaker: 'Kareem, CEO @ Clay',
       photo: speaker1
     },
@@ -43,7 +43,7 @@
       photo: speaker2
     },
     {
-      title: 'Can enterprise sales be done with PLG in 2027?',
+      title: 'Should enterprise sales be done with PLG now?',
       speaker: 'Ghazi, CRO @ Replit',
       photo: speaker3
     },
@@ -53,7 +53,7 @@
       title: 'Blitzscaling is dead?',
       speaker: 'Chris Yeh, author of Blitzscaling',
       description:
-        'Do the laws of Blitzscaling apply in the current environment? Or can startups beat even the fiercest competition right now in a capital efficient way?',
+        'Do the laws of Blitzscaling still apply? Or are we in a moment in time where the surest way to outpace the fiercest competition is to stay lean?',
       photo: speakerKeynote
     },
     {

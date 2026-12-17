@@ -18,7 +18,7 @@
           Intimate sessions with the most creative minds in sales
         </h1>
         <p class="m-0 max-w-[640px] font-light text-[21px] leading-[1.40] text-ink-muted">
-          Join 5-person workshops where you dig deep into real examples of what's actually working right now.
+          One full day of 5-person workshops where we dig deep into real examples of what's actually working right now.
         </p>
       </div>
 
