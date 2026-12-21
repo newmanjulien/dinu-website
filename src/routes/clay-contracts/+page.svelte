@@ -49,6 +49,6 @@
 
 <main class="bg-(--site-bg)">
   <ContractsHero testimonials={contractTestimonials} />
-  <FaqSection heading="Quick answers" questions={contractFaq} />
+  <FaqSection heading="Frequently asked questions" questions={contractFaq} />
   <ContractsHighlight />
 </main>
