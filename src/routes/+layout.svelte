@@ -16,7 +16,10 @@
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
-  const isConferenceRoute = $derived(page.route.id?.startsWith('/(conference)/') ?? false);
+  const isContractsPage = $derived(page.route.id === '/clay-contracts');
+  const hideBookingWidget = $derived(
+    (page.route.id?.startsWith('/(conference)/') ?? false) || isContractsPage
+  );
   const isHomepage = $derived(page.url.pathname === '/');
   const canonicalUrl = $derived(
     `${SITE_URL}${page.url.pathname === '/' ? '/' : page.url.pathname.replace(/\/+$/, '')}`
@@ -60,8 +63,8 @@
     <HomepageFrame root={shell} revealTarget={bookingWidget} bind:revealed={frameRevealed} />
   {/if}
   <div class={['site-body flex flex-1 flex-col', !isHomepage && 'relative']}>
-    <SiteHeader />
-    {#if !isConferenceRoute}
+    <SiteHeader minimal={isContractsPage} />
+    {#if !hideBookingWidget}
       <BookingWidget
         bind:widget={bookingWidget}
         visible={!isHomepage || frameRevealed}

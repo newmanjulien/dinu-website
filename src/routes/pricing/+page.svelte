@@ -5,25 +5,6 @@
   import { CUSTOMER_BRANDS } from '$lib/data/customers';
 
   const pricingBrands = CUSTOMER_BRANDS.filter((brand) => brand.id !== 'algolia');
-
-  const faqs = [
-    {
-      question: "Wait, what’s your price again?",
-      answer: `Use our Free plan which is free forever and gives you up to ${FREE_ALLOWANCE} signed contracts each month. Once you exceed that limit, the Growth plan charges you per contract signed and starts at $${PRICING_BANDS[0].rate} per contract.`
-    },
-    {
-      question: 'What does the free plan include?',
-      answer: `The free plan gives you up to ${FREE_ALLOWANCE} signed contracts each month. You also get support from Dinu's Legal Ops Managers and access to all the features in the Growth plan.`
-    },
-    {
-      question: 'How is a signed contract defined?',
-      answer: 'A signed contract is a contract which you send to a buyer and which gets signed by that buyer.'
-    },
-    {
-      question: 'How fast is it to get set up?',
-      answer: "Usually 30 minutes. Dinu's Legal Ops Managers take care of everything so it's quick and easy for you."
-    }
-  ] as const;
 </script>
 
 <Subpage
@@ -74,16 +55,33 @@
     </h2>
 
     <div class="max-w-[660px] space-y-[34px] sm:space-y-[40px]">
-      {#each faqs as item (item.question)}
+      {#snippet faq(question: string, answer: string)}
         <div>
           <h3 class="font-heading text-[19px] font-book leading-[1.35] text-ink sm:text-[21px]">
-            {item.question}
+            {question}
           </h3>
           <p class="mt-[10px] text-[16px] font-light leading-[1.65] text-ink-muted sm:text-[17px]">
-            {item.answer}
+            {answer}
           </p>
         </div>
-      {/each}
+      {/snippet}
+
+      {@render faq(
+        "Wait, what’s your price again?",
+        `Use our Free plan which is free forever and gives you up to ${FREE_ALLOWANCE} signed contracts each month. Once you exceed that limit, the Growth plan charges you per contract signed and starts at $${PRICING_BANDS[0].rate} per contract.`
+      )}
+      {@render faq(
+        'What does the free plan include?',
+        `The free plan gives you up to ${FREE_ALLOWANCE} signed contracts each month. You also get support from Dinu's Legal Ops Managers and access to all the features in the Growth plan.`
+      )}
+      {@render faq(
+        'How is a signed contract defined?',
+        'A signed contract is a contract which you send to a buyer and which gets signed by that buyer.'
+      )}
+      {@render faq(
+        'How fast is it to get set up?',
+        "Usually 30 minutes. Dinu's Legal Ops Managers take care of everything so it's quick and easy for you."
+      )}
     </div>
   </section>
 </Subpage>

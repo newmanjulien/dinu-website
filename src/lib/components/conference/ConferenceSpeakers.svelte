@@ -9,75 +9,6 @@
   import speaker6 from '$lib/assets/speakers/speaker-6.webp?w=800;480&format=avif;webp&enhanced';
   import speakerKeynote from '$lib/assets/speakers/speaker-keynote.webp?w=1400;800;480&format=avif;webp&enhanced';
 
-  export type ConferenceSpeakerItem =
-    | {
-        kind?: 'speaker';
-        title: string;
-        speaker: string;
-        photo?: Picture;
-      }
-    | {
-        kind: 'keynote';
-        eyebrow: string;
-        title: string;
-        speaker: string;
-        description: string;
-        photo?: Picture;
-      };
-
-  type Props = {
-    heading?: string;
-    description?: string;
-    items?: readonly ConferenceSpeakerItem[];
-  };
-
-  const DEFAULT_ITEMS: readonly ConferenceSpeakerItem[] = [
-    {
-      title: 'How Clay gets a 10% reply rate on cold emails (without using Clay)',
-      speaker: 'Kareem, CEO @ Clay',
-      photo: speaker1
-    },
-    {
-      title: 'Why we might abolish sales commission at Ramp',
-      speaker: 'Max, SVP Sales @ Ramp',
-      photo: speaker2
-    },
-    {
-      title: 'Should enterprise sales be done with PLG now?',
-      speaker: 'Ghazi, CRO @ Replit',
-      photo: speaker3
-    },
-    {
-      kind: 'keynote',
-      eyebrow: 'Keynote',
-      title: 'Blitzscaling is dead?',
-      speaker: 'Chris Yeh, author of Blitzscaling',
-      description:
-        'Do the laws of Blitzscaling still apply? Or are we in a moment in time where the surest way to outpace the fiercest competition is to stay lean?',
-      photo: speakerKeynote
-    },
-    {
-      title: 'How we did to fire all our Customer Success Managers',
-      speaker: 'Chuck, CEO @ Gainsight',
-      photo: speaker4
-    },
-    {
-      title: "Should we cut sales's budget by 1/2 next year?",
-      speaker: 'James, CEO @ PostHog',
-      photo: speaker5
-    },
-    {
-      title: 'Build a custom CRM? Or stay with Salesforce?',
-      speaker: 'Matt, CRO @ Rippling',
-      photo: speaker6
-    }
-  ];
-
-  const SHEET_PALETTES = [
-    { outer: 'var(--homepage-band-1)', inner: 'var(--homepage-band-3)' },
-    { outer: 'var(--homepage-band-2)', inner: 'var(--homepage-band-3)' }
-  ] as const;
-
   const SHEET_PATH_OUTER =
     'M0 46.9408C0 24.597 18.2965 6.58122 40.64 6.69066C60.1249 6.78609 83.1414 6.75079 101.417 6.29033C141.003 5.29295 170.871 1.00904 215.519 0.16637C260.167 -0.676303 302.175 1.86816 357.671 3.62381C391.888 4.70629 445.621 6.92237 481.797 8.46267C503.179 9.37311 520 26.9803 520 48.3825V162.463C520 183.887 503.132 201.506 481.729 202.42C464.125 203.171 443.559 204.046 427.153 204.734C390.892 206.254 351.439 210.924 302.851 209.838C254.262 208.752 194.728 199.827 140.3 198.924C111.357 198.444 73.5199 200.886 44.434 203.277C20.6945 205.229 0 186.638 0 162.818V46.9408Z';
 
@@ -91,70 +22,84 @@
     [@media(hover:hover)]:group-hover/speaker:[transform:scale(1)]
     motion-reduce:[transform:none]! motion-reduce:[transition:opacity_200ms_linear]!
   `;
-
-  let {
-    heading = 'Meet the speakers',
-    description = '',
-    items = DEFAULT_ITEMS
-  }: Props = $props();
 </script>
 
 {#snippet speakerMedia(
-  photo: Picture | undefined,
+  photo: Picture,
   alt: string,
-  palette: (typeof SHEET_PALETTES)[number],
-  featured: boolean,
-  index: number
+  outerColor: string,
+  featured = false,
+  eager = false,
+  highPriority = false
 )}
-  {@const sheets = [
-    {
-      path: SHEET_PATH_OUTER,
-      color: palette.outer,
-      bounds: featured
-        ? '-top-[10px] -left-[12px] w-[calc(100%+24px)] h-[calc(100%+20px)] lg:-top-[14px] lg:-left-[20px] lg:w-[calc(100%+40px)] lg:h-[calc(100%+28px)]'
-        : '-top-[11px] -left-[16px] w-[calc(100%+32px)] h-[calc(100%+22px)]',
-      hoverTransition:
-        '[@media(hover:hover)]:group-hover/speaker:[transition:opacity_350ms_cubic-bezier(0.16,1,0.3,1)_36ms,transform_500ms_cubic-bezier(0.34,1.56,0.64,1)_36ms]'
-    },
-    {
-      path: SHEET_PATH_INNER,
-      color: palette.inner,
-      bounds: featured
-        ? '-top-[5px] -left-[6px] w-[calc(100%+12px)] h-[calc(100%+10px)] lg:-top-[7px] lg:-left-[10px] lg:w-[calc(100%+20px)] lg:h-[calc(100%+14px)]'
-        : '-top-[5px] -left-[8px] w-[calc(100%+16px)] h-[calc(100%+10px)]',
-      hoverTransition:
-        '[@media(hover:hover)]:group-hover/speaker:[transition:opacity_350ms_cubic-bezier(0.16,1,0.3,1),transform_500ms_cubic-bezier(0.34,1.56,0.64,1)]'
-    }
-  ]}
   <div class="relative aspect-video w-full">
-    {#each sheets as sheet, i (i)}
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 520 210"
-        preserveAspectRatio="none"
-        style:color={sheet.color}
-        class={[sheetBaseClass, sheet.bounds, sheet.hoverTransition]}
-      >
-        <path d={sheet.path} fill="currentColor" />
-      </svg>
-    {/each}
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 520 210"
+      preserveAspectRatio="none"
+      style:color={outerColor}
+      class={[
+        sheetBaseClass,
+        featured
+          ? '-top-[10px] -left-[12px] w-[calc(100%+24px)] h-[calc(100%+20px)] lg:-top-[14px] lg:-left-[20px] lg:w-[calc(100%+40px)] lg:h-[calc(100%+28px)]'
+          : '-top-[11px] -left-[16px] w-[calc(100%+32px)] h-[calc(100%+22px)]',
+        '[@media(hover:hover)]:group-hover/speaker:[transition:opacity_350ms_cubic-bezier(0.16,1,0.3,1)_36ms,transform_500ms_cubic-bezier(0.34,1.56,0.64,1)_36ms]'
+      ]}
+    >
+      <path d={SHEET_PATH_OUTER} fill="currentColor" />
+    </svg>
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 520 210"
+      preserveAspectRatio="none"
+      style:color="var(--homepage-band-3)"
+      class={[
+        sheetBaseClass,
+        featured
+          ? '-top-[5px] -left-[6px] w-[calc(100%+12px)] h-[calc(100%+10px)] lg:-top-[7px] lg:-left-[10px] lg:w-[calc(100%+20px)] lg:h-[calc(100%+14px)]'
+          : '-top-[5px] -left-[8px] w-[calc(100%+16px)] h-[calc(100%+10px)]',
+        '[@media(hover:hover)]:group-hover/speaker:[transition:opacity_350ms_cubic-bezier(0.16,1,0.3,1),transform_500ms_cubic-bezier(0.34,1.56,0.64,1)]'
+      ]}
+    >
+      <path d={SHEET_PATH_INNER} fill="currentColor" />
+    </svg>
 
     <div class="absolute inset-0 z-1 overflow-hidden rounded-base bg-canvas [&>picture]:block [&>picture]:size-full">
-      {#if photo}
-        <enhanced:img
-          src={photo}
-          {alt}
-          sizes={featured
-            ? '(min-width: 1280px) 690px, (min-width: 1024px) 52vw, 90vw'
-            : '(min-width: 1024px) 394px, (min-width: 768px) 46vw, 94vw'}
-          loading={index < 3 ? 'eager' : 'lazy'}
-          fetchpriority={index === 0 ? 'high' : undefined}
-          decoding={index < 3 ? undefined : 'async'}
-          class="block size-full object-cover"
-        />
-      {/if}
+      <enhanced:img
+        src={photo}
+        {alt}
+        sizes={featured
+          ? '(min-width: 1280px) 690px, (min-width: 1024px) 52vw, 90vw'
+          : '(min-width: 1024px) 394px, (min-width: 768px) 46vw, 94vw'}
+        loading={eager ? 'eager' : 'lazy'}
+        fetchpriority={highPriority ? 'high' : undefined}
+        decoding={eager ? undefined : 'async'}
+        class="block size-full object-cover"
+      />
     </div>
   </div>
+{/snippet}
+
+{#snippet speakerCard(
+  photo: Picture,
+  title: string,
+  speaker: string,
+  outerColor: string,
+  eager = false,
+  highPriority = false
+)}
+  <li class="group/speaker flex flex-col gap-4 min-w-0">
+    {@render speakerMedia(photo, `${speaker} — ${title}`, outerColor, false, eager, highPriority)}
+
+    <div class="flex flex-col gap-2 px-1">
+      <h3 class="m-0 font-heading text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-ink">
+        {title}
+      </h3>
+      <p class="m-0 font-body text-[14px] font-normal leading-[1.4] text-ink-muted">
+        {speaker}
+      </p>
+    </div>
+  </li>
 {/snippet}
 
 <section
@@ -167,13 +112,8 @@
         id="speakers"
         class="m-0 w-full scroll-mt-[100px] font-heading text-[28px] font-text tracking-[-0.02em] leading-[1.2] wrap-break-word"
       >
-        {heading}
+        Meet the speakers
       </h2>
-      {#if description}
-        <p class="m-0 w-full text-ink-muted text-[17px] leading-[1.6]">
-          {description}
-        </p>
-      {/if}
     </div>
 
     <ul
@@ -183,48 +123,78 @@
         lg:grid-cols-3 lg:gap-x-8 lg:gap-y-14
       "
     >
-      {#each items as item, index (`${item.title}-${index}`)}
-        {@const palette = SHEET_PALETTES[index % SHEET_PALETTES.length]}
-        {#if item.kind === 'keynote'}
-          <li
-            class="
-              group/speaker col-span-full grid grid-cols-1 items-center gap-6
-              rounded-[16px] border border-line bg-canvas p-5
-              lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:gap-12 lg:p-8
-            "
-          >
-            {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, true, index)}
+      {@render speakerCard(
+        speaker1,
+        'How Clay gets a 10% reply rate on cold emails (without using Clay)',
+        'Kareem, CEO @ Clay',
+        'var(--homepage-band-1)',
+        true,
+        true
+      )}
+      {@render speakerCard(
+        speaker2,
+        'Why we might abolish sales commission at Ramp',
+        'Max, SVP Sales @ Ramp',
+        'var(--homepage-band-2)',
+        true
+      )}
+      {@render speakerCard(
+        speaker3,
+        'Should enterprise sales be done with PLG now?',
+        'Ghazi, CRO @ Replit',
+        'var(--homepage-band-1)',
+        true
+      )}
 
-            <div class="flex flex-col gap-4 min-w-0">
-              <p class="m-0 font-inter text-[12px] font-semibold leading-[1.3] tracking-[0.08em] uppercase text-brand">
-                {item.eyebrow}
-              </p>
-              <h3 class="m-0 font-heading text-[28px] lg:text-[36px] font-normal leading-[1.12] tracking-[-0.02em] text-balance text-ink">
-                {item.title}
-              </h3>
-              <p class="m-0 font-body text-[14px] font-normal leading-[1.45] text-ink-muted">
-                {item.speaker}
-              </p>
-              <p class="m-0 font-body text-[16px] font-light leading-[1.55] text-ink-muted text-pretty">
-                {item.description}
-              </p>
-            </div>
-          </li>
-        {:else}
-          <li class="group/speaker flex flex-col gap-4 min-w-0">
-            {@render speakerMedia(item.photo, `${item.speaker} — ${item.title}`, palette, false, index)}
+      <li
+        class="
+          group/speaker order-first col-span-full grid grid-cols-1 items-center gap-6
+          rounded-[16px] border border-line bg-canvas p-5
+          lg:order-none lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:gap-12 lg:p-8
+        "
+      >
+        {@render speakerMedia(
+          speakerKeynote,
+          'Chris Yeh, author of Blitzscaling — Blitzscaling is dead?',
+          'var(--homepage-band-2)',
+          true,
+          true
+        )}
 
-            <div class="flex flex-col gap-2 px-1">
-              <h3 class="m-0 font-heading text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-ink">
-                {item.title}
-              </h3>
-              <p class="m-0 font-body text-[14px] font-normal leading-[1.4] text-ink-muted">
-                {item.speaker}
-              </p>
-            </div>
-          </li>
-        {/if}
-      {/each}
+        <div class="flex flex-col gap-4 min-w-0">
+          <p class="m-0 font-inter text-[12px] font-semibold leading-[1.3] tracking-[0.08em] uppercase text-brand">
+            Keynote
+          </p>
+          <h3 class="m-0 font-heading text-[28px] lg:text-[36px] font-normal leading-[1.12] tracking-[-0.02em] text-ink">
+            Blitzscaling is dead?
+          </h3>
+          <p class="m-0 font-body text-[14px] font-normal leading-[1.45] text-ink-muted">
+            Chris Yeh, author of Blitzscaling
+          </p>
+          <p class="m-0 font-body text-[16px] font-light leading-[1.55] text-ink-muted text-pretty">
+            Do the laws of Blitzscaling still apply? Or are we in a moment in time where the surest way to outpace the fiercest competition is to stay lean?
+          </p>
+        </div>
+      </li>
+
+      {@render speakerCard(
+        speaker4,
+        'How we did to fire all our Customer Success Managers',
+        'Chuck, CEO @ Gainsight',
+        'var(--homepage-band-2)'
+      )}
+      {@render speakerCard(
+        speaker5,
+        "Should we cut sales's budget by 1/2 next year?",
+        'James, CEO @ PostHog',
+        'var(--homepage-band-1)'
+      )}
+      {@render speakerCard(
+        speaker6,
+        'Build a custom CRM? Or stay with Salesforce?',
+        'Matt, CRO @ Rippling',
+        'var(--homepage-band-2)'
+      )}
     </ul>
   </SiteContainer>
 </section>

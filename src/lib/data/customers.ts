@@ -120,8 +120,8 @@ export const CUSTOMER_BRAND_BY_ID = Object.fromEntries(
   CUSTOMER_BRANDS.map((brand) => [brand.id, brand])
 ) as Record<CustomerBrandId, CustomerBrand>;
 
-type CustomerTestimonial = {
-  brandId: (typeof CUSTOMER_BRANDS)[number]['id'];
+export type CustomerTestimonial = {
+  brandId: CustomerBrandId;
   quote: string;
   name: string;
   role: string;

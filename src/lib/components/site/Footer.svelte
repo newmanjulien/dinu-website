@@ -19,7 +19,7 @@
         : 'max-w-(--site-container-width)'
     ]}
   >
-    <p class="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 text-[15px] font-book">
+    <p class="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 text-[14px] font-book md:text-[15px]">
       <span>Dinusaur, Inc.</span>
       <span>600 California St, San Francisco</span>
     </p>

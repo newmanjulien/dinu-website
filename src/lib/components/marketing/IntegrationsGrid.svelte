@@ -15,7 +15,7 @@
   ];
 </script>
 
-<ul class="m-0 grid list-none grid-cols-1 gap-3 p-0 min-[375px]:grid-cols-2 md:grid-cols-3" aria-label="Integrations">
+<ul class="m-0 grid list-none grid-cols-1 gap-3 p-0 min-[23.4375rem]:grid-cols-2 md:grid-cols-3" aria-label="Integrations">
   {#each integrations as integration (integration.logo)}
     <li class="flex min-h-12 min-w-0 items-center gap-3 rounded-base border border-line bg-surface p-3 shadow-[0_1px_2px_rgba(32,33,36,0.04)]">
       <img

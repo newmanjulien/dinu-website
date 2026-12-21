@@ -1,11 +1,11 @@
 <script lang="ts">
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
-  import ConferenceLogos from './ConferenceLogos.svelte';
+  import CustomerLogos from '$lib/components/marketing/CustomerLogos.svelte';
 </script>
 
 <section
-  class="bg-(--site-bg) pt-[46px] pb-[28px] text-ink font-body font-book md:pt-[24px] min-[810px]:pt-[40px] min-[810px]:pb-[36px] min-[1200px]:pt-[48px]"
+  class="bg-(--site-bg) pt-[46px] pb-[28px] text-ink font-body font-book md:pt-[24px] md:pb-[36px] xl:pt-[48px]"
   aria-labelledby="conference-heading"
 >
   <SiteContainer class="flex flex-col gap-[28px]">
@@ -38,6 +38,11 @@
       </div>
     </div>
 
-    <ConferenceLogos />
+    <CustomerLogos
+      interactive
+      class="xl:pt-[20px]"
+      tooltip={(brand) =>
+        `${brand.conferenceAttendees} ${brand.conferenceAttendees === 1 ? 'person' : 'people'} attending`}
+    />
   </SiteContainer>
 </section>

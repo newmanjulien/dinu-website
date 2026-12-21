@@ -1,13 +1,15 @@
 <script lang="ts">
-  import { CUSTOMER_BRANDS as brands } from '$lib/data/customers';
+  import { CUSTOMER_BRANDS as brands, type CustomerBrand } from '$lib/data/customers';
 
   let {
     interactive = false,
     animate = true,
+    tooltip = () => 'Customer since 2026',
     class: className = ''
   }: {
     interactive?: boolean;
     animate?: boolean;
+    tooltip?: (brand: CustomerBrand) => string;
     class?: string;
   } = $props();
 </script>
@@ -66,7 +68,7 @@
               [transform:translateX(calc(-1*var(--tooltip-anchor,50%)))] group-hover/logo:opacity-100
             "
           >
-            {brand.name} <span class="font-normal">· Customer since 2026</span>
+            {brand.name} <span class="font-normal">· {tooltip(brand)}</span>
           </span>
         {/if}
       </div>

@@ -52,10 +52,10 @@
 </script>
 
 <div
-  class="@container/setup w-full rounded-base border border-line bg-canvas bg-[radial-gradient(circle,var(--color-line)_1px,transparent_1.2px)] bg-size-[16px_16px] px-5 pt-9 pb-[38px] font-body text-ink shadow-feature @max-[600px]/setup:px-4 @max-[600px]/setup:pt-7 @max-[600px]/setup:pb-[30px]"
+  class="@container/setup w-full rounded-base border border-line bg-canvas bg-[radial-gradient(circle,var(--color-line)_1px,transparent_1.2px)] bg-size-[16px_16px] font-body text-ink shadow-feature"
 >
   <div
-    class="grid w-full grid-cols-2 gap-x-[22px] gap-y-[18px] @max-[839px]/setup:grid-cols-1 @max-[839px]/setup:gap-y-[14px] @max-[600px]/setup:gap-y-3"
+    class="grid w-full grid-cols-2 gap-x-[22px] gap-y-[18px] px-5 pt-9 pb-[38px] @max-[839px]/setup:grid-cols-1 @max-[839px]/setup:gap-y-[14px] @max-[600px]/setup:gap-y-3 @max-[600px]/setup:px-4 @max-[600px]/setup:pt-7 @max-[600px]/setup:pb-[30px]"
   >
     {#each CARDS as card, idx (card.id)}
       {@const Icon = card.icon}
