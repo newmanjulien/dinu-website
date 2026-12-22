@@ -120,8 +120,6 @@ export function derivePricingDetails(selectedStop: number) {
       contracts: growth.contracts,
       price: formatPrice(growth.monthlyPrice),
     },
-    selectionLabel,
-    selectionPrice,
     ariaValueText: `${selectionLabel}, ${selectionPrice}`,
   };
 }

@@ -14,8 +14,8 @@
   {id}
   data-nav-label={id ? navLabel : undefined}
   class={[
-    'homepage-hero lg:relative lg:z-[1] pt-[calc(105px-var(--site-mobile-header-height))] lg:pt-[60px]',
-    id && 'scroll-mt-[18px] lg:scroll-mt-12'
+    'homepage-hero lg:relative lg:z-[1] pt-[64px] md:pt-[76px] lg:pt-[88px]',
+    id && 'scroll-mt-[calc(var(--site-header-height)+18px)]'
   ]}
 >
   <SiteContainer class="flex flex-col items-start text-left">

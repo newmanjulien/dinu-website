@@ -57,42 +57,65 @@
     const ctx: CanvasRenderingContext2D = context;
 
     const [red, green, blue] = INK_RGB;
+    let width = 0;
+    let height = 0;
     let pixels = ctx.createImageData(1, 1);
     let frame = 0;
     let previousTimestamp = -Infinity;
     let revealStartedAt = -1;
 
+    function stop() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+
+    function start() {
+      stop();
+      if (width <= 0 || height <= 0) return;
+      if (reduced) paint(performance.now());
+      else frame = requestAnimationFrame(draw);
+    }
+
     function resize() {
       const bounds = canvasEl.getBoundingClientRect();
-      const width = Math.max(1, Math.round(bounds.width / BACKING_SCALE));
-      const height = Math.max(1, Math.round(bounds.height / BACKING_SCALE));
+      if (bounds.width <= 0 || bounds.height <= 0) {
+        width = 0;
+        height = 0;
+        stop();
+        return;
+      }
+
+      const nextWidth = Math.max(1, Math.round(bounds.width / BACKING_SCALE));
+      const nextHeight = Math.max(1, Math.round(bounds.height / BACKING_SCALE));
       if (
-        pixels.width === width &&
-        pixels.height === height &&
-        canvasEl.width === width &&
-        canvasEl.height === height
+        width === nextWidth &&
+        height === nextHeight &&
+        canvasEl.width === nextWidth &&
+        canvasEl.height === nextHeight
       ) {
         return;
       }
 
+      width = nextWidth;
+      height = nextHeight;
       canvasEl.width = width;
       canvasEl.height = height;
       pixels = ctx.createImageData(width, height);
-      if (reduced) paint(performance.now());
+      start();
     }
 
     function paint(timestamp: number) {
       if (revealStartedAt < 0) revealStartedAt = timestamp;
       const reveal = reduced ? 1 : Math.min(1, (timestamp - revealStartedAt) / 700);
       const time = reduced ? 1.2 : timestamp / 1000;
-      const { width, height, data } = pixels;
+      const { width: pixelWidth, height: pixelHeight, data } = pixels;
 
-      for (let y = 0; y < height; y++) {
-        for (let x = 0; x < width; x++) {
+      for (let y = 0; y < pixelHeight; y++) {
+        for (let x = 0; x < pixelWidth; x++) {
           const visible =
-            reveal * renderPattern(x, y, time, width, height) >
+            reveal * renderPattern(x, y, time, pixelWidth, pixelHeight) >
             (BAYER_4X4[(y % 4) * 4 + (x % 4)] + 0.5) / 16;
-          const offset = (y * width + x) * 4;
+          const offset = (y * pixelWidth + x) * 4;
           data[offset] = red;
           data[offset + 1] = green;
           data[offset + 2] = blue;
@@ -105,6 +128,7 @@
 
     function draw(timestamp: number) {
       frame = 0;
+      if (width <= 0 || height <= 0) return;
       if (!reduced && timestamp - previousTimestamp < 33) {
         frame = requestAnimationFrame(draw);
         return;
@@ -118,11 +142,9 @@
     resize();
     const observer = new ResizeObserver(resize);
     observer.observe(element);
-    if (reduced) paint(performance.now());
-    else frame = requestAnimationFrame(draw);
 
     return () => {
-      cancelAnimationFrame(frame);
+      stop();
       observer.disconnect();
     };
   });

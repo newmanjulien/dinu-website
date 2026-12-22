@@ -17,12 +17,12 @@
   />
   <div class="mx-auto w-full max-w-(--site-footer-content-width) flex flex-col items-stretch gap-[33px] text-left md:flex-row md:items-center md:justify-between md:gap-8">
     <div>
-      <h2 class="font-heading text-[26px] leading-[1.08] sm:text-[36px] sm:leading-[1.06]">
+      <h2 class="font-heading text-[30px] leading-[1.08] sm:text-[40px] sm:leading-[1.06]">
         Speed up your revenue
       </h2>
 
-      <p class="mt-[12px] max-w-[600px] text-[18px] font-book leading-[1.6] text-white/75">
-        Let your reps close deals safely and quickly without waiting for the slow back-and-forth between lawyers.
+      <p class="mt-[12px] max-w-[600px] text-[17px] font-light leading-[1.6] text-white/75">
+        Close deals safely without waiting on lawyers.
       </p>
     </div>
 

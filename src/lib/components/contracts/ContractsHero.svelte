@@ -17,7 +17,7 @@
 </script>
 
 <section
-  class="bg-(--site-bg) pt-[46px] pb-[36px] text-ink font-body font-book md:pt-[24px] md:pb-[20px] xl:pt-[48px] xl:pb-[44px]"
+  class="bg-(--site-bg) pt-[40px] pb-[36px] text-ink font-body font-book md:pt-[36px] md:pb-[20px] xl:pt-[60px] xl:pb-[44px]"
   aria-labelledby="contracts-heading"
 >
   <SiteContainer class="flex flex-col gap-[28px]">
@@ -35,7 +35,7 @@
           We tuned up {possessive} contracts
         </h1>
         <p class="m-0 max-w-[640px] font-light text-[21px] leading-[1.40] text-ink-muted">
-          Cut redlines in half and shave 2 weeks off your sales cycle on deals over $100k ACV
+          Cut redlines in half and shave 2 weeks off your sales cycle on deals over $100k ACV.
         </p>
       </div>
 

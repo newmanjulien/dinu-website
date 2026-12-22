@@ -50,7 +50,7 @@
 </script>
 
 <div {@attach revealWhenViewed}>
-  <section {id} data-nav-label={id ? (navLabel ?? title) : undefined} class={['px-[18px] sm:px-8', id && 'scroll-mt-[calc(var(--site-mobile-header-height)+18px)] lg:scroll-mt-12']}>
+  <section {id} data-nav-label={id ? (navLabel ?? title) : undefined} class={['px-[18px] sm:px-8', id && 'scroll-mt-[calc(var(--site-header-height)+24px)]']}>
     <div class={['mx-auto w-full', className]}>
       <h2 class="font-heading text-[25px] leading-[1.8] tracking-[0.2px] text-ink">
         {title}

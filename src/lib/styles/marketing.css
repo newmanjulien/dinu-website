@@ -5,26 +5,6 @@
 
 @font-face {
   font-family: "Inter";
-  src: url("/fonts/pricing/inter-400.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122,
-    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("/fonts/pricing/inter-500.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 500;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122,
-    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: "Inter";
   src: url("/fonts/inter-600.woff2") format("woff2");
   font-style: normal;
   font-weight: 600;
@@ -89,7 +69,7 @@
     ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
   --site-font-heading: "Newsreader", "Newsreader Fallback", serif;
-  --site-mobile-header-height: 50px;
+  --site-header-height: 56px;
   --site-container-width: 1246.3px;
   --site-footer-content-width: 1100px;
   --site-footer-padding: 2rem;
@@ -101,6 +81,19 @@
   --homepage-band-2: #ff8177;
   --homepage-band-3: var(--color-brand);
   --homepage-band-4: var(--color-brand-dark);
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --site-header-height: 60px;
+  }
+}
+
+/* Dark root canvas makes Chrome/macOS pick the white native overlay scrollbar over the dark homepage ribbon. */
+html:has(.homepage-shell),
+html:has(.homepage-shell) body {
+  background-color: var(--color-brand-dark);
+  overscroll-behavior-y: none;
 }
 
 @keyframes hero-content-enter {

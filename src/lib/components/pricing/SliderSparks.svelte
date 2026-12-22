@@ -5,10 +5,10 @@
   let { power }: { power: number } = $props();
   let canvas = $state<HTMLCanvasElement>();
   const reducedMotion = new MediaQuery('(prefers-reduced-motion: reduce)');
-  let repaint = $state<(currentPower: number) => void>();
+  let syncPower = $state<(nextPower: number) => void>();
 
   $effect(() => {
-    repaint?.(power);
+    syncPower?.(power);
   });
 
   $effect(() => {
@@ -24,6 +24,7 @@
     let dpr = 0;
     let width = 0;
     let height = 0;
+    let currentPower = untrack(() => power);
     const particles = Array.from({ length: 36 }, () => ({
       x: Math.random(),
       y: 0.2 + Math.random() * 0.6,
@@ -34,13 +35,13 @@
     let frame = 0;
     let previousTimestamp = performance.now();
 
-    function paint(timestamp: number, delta: number, currentPower: number) {
-      const head = 12 + (width - 24) * currentPower;
+    function paint(timestamp: number, delta: number, powerValue: number) {
+      const head = 12 + (width - 24) * powerValue;
 
       ctx.clearRect(0, 0, width, height);
       ctx.fillStyle = '#fff';
       particles.forEach((particle) => {
-        if (!reduced) particle.x += particle.speed * (0.4 + currentPower) * delta;
+        if (!reduced) particle.x += particle.speed * (0.4 + powerValue) * delta;
         if (particle.x > 1) {
           particle.x--;
           particle.y = 0.2 + Math.random() * 0.6;
@@ -60,8 +61,12 @@
       cancelAnimationFrame(frame);
       frame = 0;
       if (width <= 0 || height <= 0) return;
+      if (currentPower <= 0) {
+        ctx.clearRect(0, 0, width, height);
+        return;
+      }
       previousTimestamp = performance.now();
-      if (reduced) paint(previousTimestamp, 0, untrack(() => power));
+      if (reduced) paint(previousTimestamp, 0, currentPower);
       else frame = requestAnimationFrame(draw);
     }
 
@@ -81,15 +86,27 @@
 
     function draw(timestamp: number) {
       frame = 0;
-      if (width <= 0 || height <= 0) return;
+      if (width <= 0 || height <= 0 || currentPower <= 0) return;
       const delta = Math.min(0.05, (timestamp - previousTimestamp) / 1000);
       previousTimestamp = timestamp;
-      paint(timestamp, delta, power);
+      paint(timestamp, delta, currentPower);
       if (!reduced) frame = requestAnimationFrame(draw);
     }
 
-    repaint = (currentPower) => {
-      if (reduced && width > 0 && height > 0) paint(previousTimestamp, 0, currentPower);
+    syncPower = (nextPower) => {
+      const wasActive = currentPower > 0;
+      currentPower = nextPower;
+      if (width <= 0 || height <= 0) return;
+      if (currentPower <= 0) {
+        cancelAnimationFrame(frame);
+        frame = 0;
+        ctx.clearRect(0, 0, width, height);
+      } else if (reduced) {
+        paint(previousTimestamp, 0, currentPower);
+      } else if (!wasActive && !frame) {
+        previousTimestamp = performance.now();
+        frame = requestAnimationFrame(draw);
+      }
     };
     resize();
     const observer = new ResizeObserver(resize);
@@ -100,7 +117,7 @@
       cancelAnimationFrame(frame);
       observer.disconnect();
       window.removeEventListener('resize', resize);
-      repaint = undefined;
+      syncPower = undefined;
     };
   });
 </script>

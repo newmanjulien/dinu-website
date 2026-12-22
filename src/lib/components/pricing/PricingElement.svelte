@@ -20,7 +20,6 @@
     monthly: boolean;
     note: string;
     featured?: boolean;
-    hasMobileSlider?: boolean;
     contracts: string;
     features: readonly string[];
     ctaLabel: string;
@@ -28,6 +27,7 @@
   };
 
   const columnStartClasses = ['col-start-1', 'col-start-2', 'col-start-3'] as const;
+  const desktopRuleRows = ['row-start-3', 'row-start-5', 'row-start-6', 'row-start-7'] as const;
   const mobile = new MediaQuery('(max-width: 767.98px)');
   const reducedMotion = new MediaQuery('(prefers-reduced-motion: reduce)');
 
@@ -57,7 +57,6 @@
       monthly: true,
       note: 'Only pay for signed contracts',
       featured: true,
-      hasMobileSlider: true,
       contracts: `Up to <b>${details.growth.contracts}</b> signed contracts`,
       features: [
         'Only pay <b>if contracts get signed</b>',
@@ -167,7 +166,7 @@
   </a>
 {/snippet}
 
-<div class="relative mx-auto w-full min-w-0 max-w-[1248px] font-body text-ink antialiased" bind:this={root}>
+<div class="relative w-full min-w-0 font-body text-ink antialiased" bind:this={root}>
   <div class="rounded-3xl border border-line bg-canvas p-[clamp(12px,2%,20px)] max-md:rounded-none max-md:border-0 max-md:bg-transparent max-md:p-0">
     <div class="mb-4 hidden grid-cols-3 overflow-hidden rounded-2xl border border-line max-md:grid">
       {#each plans as plan (plan.tier)}
@@ -175,11 +174,11 @@
           type="button"
           class={[
             `
-              flex min-h-[76px] min-w-0 cursor-pointer flex-col gap-1.5 border-l border-line bg-transparent
+              flex min-h-[76px] min-w-0 cursor-pointer flex-col gap-1.5 border-l border-line
               px-3 pt-3 pb-3.5 text-left text-ink [-webkit-tap-highlight-color:transparent] first:border-l-0
               focus-visible:rounded-[15px] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ink
             `,
-            plan.featured && 'bg-canvas'
+            plan.featured ? 'bg-canvas' : 'bg-transparent'
           ]}
           onclick={() => scrollToPlan(plan.tier)}
         >
@@ -216,19 +215,22 @@
       {/each}
 
       {#each plans as plan, index (plan.tier)}
+        {@const active = mobile.current ? Boolean(plan.featured) : details.activeTier === plan.tier}
         <section
           class={[
             `
               relative z-1 row-span-full grid min-w-0 grid-rows-subgrid text-sm leading-[1.5] text-pretty text-ink-muted
-              [overflow-wrap:break-word] data-[active=true]:text-ink max-md:block max-md:scroll-mt-[88px]
-              max-md:rounded-[20px] max-md:border max-md:border-line [&_b]:font-medium [&_b]:text-ink
-              [&>div]:transition-opacity [&>div]:duration-[240ms] motion-reduce:[&>div]:transition-none
-              md:data-[active=false]:[&>div:not([data-cell=cta])]:opacity-75
+              [overflow-wrap:break-word] data-[active=true]:text-ink max-md:block
+              max-md:scroll-mt-[calc(var(--site-header-height)+16px)] max-md:rounded-[20px] max-md:border
+              [&_b]:font-medium [&_b]:text-ink [&>div]:transition-opacity [&>div]:duration-[240ms]
+              motion-reduce:[&>div]:transition-none md:data-[active=false]:[&>div:not([data-cell=cta])]:opacity-75
             `,
             columnStartClasses[index],
-            plan.featured && 'max-md:-order-1 max-md:border-line-mid max-md:bg-canvas'
+            plan.featured
+              ? 'max-md:-order-1 max-md:border-line-mid max-md:bg-canvas'
+              : 'max-md:border-line'
           ]}
-          data-active={details.activeTier === plan.tier}
+          data-active={active}
           data-plan={plan.tier}
           aria-label={`${plan.name} plan`}
         >
@@ -238,32 +240,39 @@
           <div class="flex min-w-0 flex-col gap-2.5 px-(--pricing-pad) pt-2 pb-5 max-md:px-5 max-md:pb-4">
             {@render price(plan.price, plan.note, plan.monthly)}
           </div>
-          <div class="min-w-0 border-t border-line px-(--pricing-pad) pt-3.5 pb-0 max-md:px-5 max-md:py-3">
+          <div class="min-w-0 px-(--pricing-pad) pt-3.5 pb-0 max-md:border-t max-md:border-line max-md:px-5 max-md:py-3">
             {@html plan.contracts}
           </div>
           <div
             class={[
               'min-w-0 max-md:px-5 max-md:pt-4 max-md:pb-6',
-              !plan.hasMobileSlider && 'max-md:hidden'
+              !plan.featured && 'max-md:hidden'
             ]}
-            aria-hidden={!plan.hasMobileSlider ? true : undefined}
+            aria-hidden={!plan.featured ? true : undefined}
           >
-            {#if plan.hasMobileSlider}
+            {#if plan.featured}
               <PricingSlider {position} mode="mobile" onPositionChange={(next) => (position = next)} />
             {/if}
           </div>
           {#each plan.features as feature}
-            <div class="min-w-0 border-t border-line px-(--pricing-pad) py-3.5 max-md:px-5 max-md:py-3">
+            <div class="min-w-0 px-(--pricing-pad) py-3.5 max-md:border-t max-md:border-line max-md:px-5 max-md:py-3">
               {@html feature}
             </div>
           {/each}
           <div
             data-cell="cta"
-            class="min-w-0 border-t border-line px-(--pricing-pad) pt-5 pb-4 max-md:px-5 max-md:pt-4 max-md:pb-5"
+            class="min-w-0 px-(--pricing-pad) pt-5 pb-4 max-md:border-t max-md:border-line max-md:px-5 max-md:pt-4 max-md:pb-5"
           >
-            {@render cta(plan.ctaLabel, details.activeTier === plan.tier, plan.ctaHref)}
+            {@render cta(plan.ctaLabel, active, plan.ctaHref)}
           </div>
         </section>
+      {/each}
+
+      {#each desktopRuleRows as rowClass (rowClass)}
+        <div
+          class={['pointer-events-none z-1 col-span-full h-0 self-start border-t border-line max-md:hidden', rowClass]}
+          aria-hidden="true"
+        ></div>
       {/each}
 
       <PricingSlider {position} onPositionChange={(next) => (position = next)} />

@@ -5,7 +5,7 @@
 </script>
 
 <section
-  class="bg-(--site-bg) pt-[46px] pb-[28px] text-ink font-body font-book md:pt-[24px] md:pb-[36px] xl:pt-[48px]"
+  class="bg-(--site-bg) pt-[40px] pb-[28px] text-ink font-body font-book md:pt-[36px] md:pb-[36px] xl:pt-[60px]"
   aria-labelledby="conference-heading"
 >
   <SiteContainer class="flex flex-col gap-[28px]">

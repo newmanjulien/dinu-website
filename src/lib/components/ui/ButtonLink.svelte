@@ -27,12 +27,13 @@
   const baseClasses =
     'inline-flex cursor-pointer items-center justify-center font-book leading-none ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2';
   const sizeClasses = {
-    small: 'h-[40px] px-[12px] text-[14px]',
+    small: 'h-[36px] px-[12px] text-[14px]',
     medium: 'h-[44px] px-[17px] text-[16px]',
     large: 'h-[48px] px-[17px] text-[16px]',
     'large-plus': 'h-[52px] px-[18px] text-[16px]'
   };
   const variantClasses = {
+    // Intentionally no hover style by default; callers add motion/elevation only where wanted.
     primary: 'bg-ink text-white focus-visible:outline-black',
     secondary:
       'border border-line bg-surface text-ink hover:border-line-mid hover:bg-canvas hover:shadow-[0_2px_6px_rgba(32,33,36,0.08)] focus-visible:outline-black',

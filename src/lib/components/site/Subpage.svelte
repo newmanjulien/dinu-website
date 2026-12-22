@@ -8,7 +8,6 @@
     description,
     descriptionClass = '',
     centered = false,
-    wideContent,
     children
   }: {
     title: string;
@@ -16,7 +15,6 @@
     description?: string;
     descriptionClass?: string;
     centered?: boolean;
-    wideContent?: Snippet;
     children: Snippet;
   } = $props();
 </script>
@@ -44,9 +42,6 @@
   </SiteContainer>
 
   <div class={description ? 'mt-[40px] sm:mt-[48px]' : 'mt-[20px]'}>
-    {#if wideContent}
-      {@render wideContent()}
-    {/if}
     <SiteContainer>
       {@render children()}
     </SiteContainer>
