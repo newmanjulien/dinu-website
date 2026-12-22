@@ -69,7 +69,7 @@
             </span>
           </span>
           <span class="inline-flex items-center gap-[8px] flex-none text-ink-muted">
-            <span class="text-[11px] font-text uppercase tracking-[0.04em]">.docx</span>
+            <span class="text-[11px] font-text uppercase tracking-[0.04em]">Word Document</span>
             <svg
               class="transition-colors duration-150 motion-reduce:transition-none"
               width="16"

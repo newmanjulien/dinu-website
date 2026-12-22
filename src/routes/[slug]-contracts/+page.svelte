@@ -53,6 +53,6 @@
 
 <main class="bg-(--site-bg)">
   <ContractsHero possessive={data.possessive} docs={data.docs} testimonials={contractTestimonials} />
-  <FaqSection heading="Frequently asked questions" questions={contractFaq} />
+  <FaqSection heading="What are these contracts?" questions={contractFaq} />
   <ContractsHighlight company={data.company} />
 </main>
