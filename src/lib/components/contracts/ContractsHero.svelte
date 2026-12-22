@@ -3,9 +3,17 @@
   import CustomerTestimonials from '$lib/components/marketing/CustomerTestimonials.svelte';
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
   import type { CustomerTestimonial } from '$lib/data/customers';
-  import ContractDownloads from './ContractDownloads.svelte';
+  import ContractDownloads, { type ContractDownload } from './ContractDownloads.svelte';
 
-  let { testimonials }: { testimonials: readonly CustomerTestimonial[] } = $props();
+  let {
+    possessive,
+    docs,
+    testimonials
+  }: {
+    possessive: string;
+    docs: readonly ContractDownload[];
+    testimonials: readonly CustomerTestimonial[];
+  } = $props();
 </script>
 
 <section
@@ -24,14 +32,14 @@
           id="contracts-heading"
           class="m-0 max-w-[700px] font-heading font-text text-[47px] leading-[1.04] text-ink sm:text-[44px]"
         >
-          We tuned up Clay's contracts
+          We tuned up {possessive} contracts
         </h1>
         <p class="m-0 max-w-[640px] font-light text-[21px] leading-[1.40] text-ink-muted">
           Cut redlines in half and shave 2 weeks off your sales cycle on deals over $100k ACV
         </p>
       </div>
 
-      <ContractDownloads class="mt-[6px] md:mt-0 xl:col-start-2 xl:row-start-1 xl:row-span-2 xl:self-start xl:mt-[12px]" />
+      <ContractDownloads {docs} class="mt-[6px] md:mt-0 xl:col-start-2 xl:row-start-1 xl:row-span-2 xl:self-start xl:mt-[12px]" />
 
       <CustomerTestimonials {testimonials} compact class="xl:col-start-1 xl:row-start-2" />
     </div>

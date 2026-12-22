@@ -3,6 +3,9 @@
   import ContractsHighlight from '$lib/components/contracts/ContractsHighlight.svelte';
   import FaqSection, { type FaqItem } from '$lib/components/ui/FaqSection.svelte';
   import type { CustomerTestimonial } from '$lib/data/customers';
+  import type { PageProps } from './$types';
+
+  let { data }: PageProps = $props();
 
   const contractTestimonials: readonly CustomerTestimonial[] = [
     {
@@ -44,11 +47,12 @@
 </script>
 
 <svelte:head>
-  <title>Clay's new contracts</title>
+  <title>{data.possessive} new contracts</title>
+  <meta name="robots" content="noindex, nofollow" />
 </svelte:head>
 
 <main class="bg-(--site-bg)">
-  <ContractsHero testimonials={contractTestimonials} />
+  <ContractsHero possessive={data.possessive} docs={data.docs} testimonials={contractTestimonials} />
   <FaqSection heading="Frequently asked questions" questions={contractFaq} />
-  <ContractsHighlight />
+  <ContractsHighlight company={data.company} />
 </main>

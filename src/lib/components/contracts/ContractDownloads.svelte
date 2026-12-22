@@ -1,45 +1,20 @@
+<script module lang="ts">
+  export interface ContractDownload {
+    title: string;
+    description: string;
+    href: string;
+    filename: string;
+  }
+</script>
+
 <script lang="ts">
-  let { class: className = '' }: { class?: string } = $props();
-
-  const DUMMY_DOC_HREF = '/contracts/contracting-cheat-sheet.docx';
-
-  const docs = [
-    {
-      id: 'msa',
-      title: 'Master Services Agreement (MSA)',
-      description: 'Your MSA, now with helpful margin notes',
-      href: DUMMY_DOC_HREF,
-      filename: 'Clay-MSA.docx'
-    },
-    {
-      id: 'order-form',
-      title: 'Commercial Order Form',
-      description: 'Same order form, way less back and forth',
-      href: DUMMY_DOC_HREF,
-      filename: 'Clay-Order-Form.docx'
-    },
-    {
-      id: 'dpa',
-      title: 'Data Processing Addendum (DPA)',
-      description: 'Answers privacy questions before legal even asks',
-      href: DUMMY_DOC_HREF,
-      filename: 'Clay-DPA.docx'
-    },
-    {
-      id: 'nda',
-      title: 'Mutual NDA',
-      description: 'Gets signed in a day instead of a week',
-      href: DUMMY_DOC_HREF,
-      filename: 'Clay-Mutual-NDA.docx'
-    },
-    {
-      id: 'cheat-sheet',
-      title: 'PSA Contracting Cheat Sheet',
-      description: 'A quick guide for your sales team',
-      href: DUMMY_DOC_HREF,
-      filename: 'Clay-Contracting-Cheat-Sheet.docx'
-    }
-  ];
+  let {
+    docs,
+    class: className = ''
+  }: {
+    docs: readonly ContractDownload[];
+    class?: string;
+  } = $props();
 
   let atBottom = $state(false);
 
@@ -74,7 +49,7 @@
       class="divide-y divide-line [--row-h:64px] [@container(max-width:359px)]:[--row-h:46px] max-h-[calc(var(--row-h)*3.65)] overflow-y-auto overscroll-contain scroll-pb-6 [scrollbar-width:thin]"
       onscroll={handleScroll}
     >
-      {#each docs as doc (doc.id)}
+      {#each docs as doc, index (`${doc.filename}-${index}`)}
         <a
           href={doc.href}
           download={doc.filename}
@@ -117,12 +92,14 @@
       {/each}
     </div>
 
-    <div
-      class={[
-        'pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-linear-to-t from-surface to-transparent transition-opacity duration-150 motion-reduce:transition-none',
-        atBottom ? 'opacity-0' : 'opacity-100'
-      ]}
-      aria-hidden="true"
-    ></div>
+    {#if docs.length > 3}
+      <div
+        class={[
+          'pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-linear-to-t from-surface to-transparent transition-opacity duration-150 motion-reduce:transition-none',
+          atBottom ? 'opacity-0' : 'opacity-100'
+        ]}
+        aria-hidden="true"
+      ></div>
+    {/if}
   </section>
 </div>

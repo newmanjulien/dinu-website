@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "clay",
+    "company": "Clay",
+    "docs": [
+      {
+        "title": "Master Services Agreement (MSA)",
+        "description": "Your MSA, now with helpful margin notes",
+        "file": "contracting-cheat-sheet.docx",
+        "downloadName": "Clay-MSA.docx"
+      },
+      {
+        "title": "Commercial Order Form",
+        "description": "Same order form, way less back and forth",
+        "file": "contracting-cheat-sheet.docx",
+        "downloadName": "Clay-Order-Form.docx"
+      },
+      {
+        "title": "Data Processing Addendum (DPA)",
+        "description": "Answers privacy questions before legal even asks",
+        "file": "contracting-cheat-sheet.docx",
+        "downloadName": "Clay-DPA.docx"
+      },
+      {
+        "title": "Mutual NDA",
+        "description": "Gets signed in a day instead of a week",
+        "file": "contracting-cheat-sheet.docx",
+        "downloadName": "Clay-Mutual-NDA.docx"
+      },
+      {
+        "title": "PSA Contracting Cheat Sheet",
+        "description": "A quick guide for your sales team",
+        "file": "contracting-cheat-sheet.docx",
+        "downloadName": "Clay-Contracting-Cheat-Sheet.docx"
+      }
+    ]
+  }
+]

@@ -16,7 +16,7 @@
   let shell = $state<HTMLDivElement>();
   let bookingWidget = $state<HTMLDivElement>();
   let frameRevealed = $state(false);
-  const isContractsPage = $derived(page.route.id === '/clay-contracts');
+  const isContractsPage = $derived(page.route.id === '/[slug]-contracts');
   const hideBookingWidget = $derived(
     (page.route.id?.startsWith('/(conference)/') ?? false) || isContractsPage
   );

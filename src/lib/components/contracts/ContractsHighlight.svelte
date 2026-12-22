@@ -2,6 +2,8 @@
   import ButtonLink from '$lib/components/ui/ButtonLink.svelte';
   import SiteContainer from '$lib/components/ui/SiteContainer.svelte';
   import { BOOK_DEMO_URL } from '$lib/data/booking';
+
+  let { company }: { company: string } = $props();
 </script>
 
 <section class="w-full pt-0 pb-12 text-ink font-body xl:pt-12" aria-labelledby="contracts-highlight-heading">
@@ -20,7 +22,7 @@
           Want to walk through these together?
         </h2>
         <p class="m-0 max-w-[540px] font-light text-[16px] leading-[1.65] text-ink-muted">
-          Happy to hop on a quick call to show how other teams use these and help get them live at Clay.
+          Happy to hop on a quick call to show how other teams use these and help get them live at {company}.
         </p>
         <ButtonLink
           variant="primary"
@@ -28,7 +30,7 @@
           target="_blank"
           rel="noopener noreferrer"
           class="w-full md:w-fit min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px]"
-        >Grab 10 mins</ButtonLink>
+        >Grab 15 mins</ButtonLink>
       </div>
 
       <dl class="m-0 hidden xl:grid grid-cols-2 gap-x-8 gap-y-7 p-0">

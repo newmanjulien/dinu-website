@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "npm run check && vite build",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && npm run validate:feature-tours",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && npm run validate:feature-tours && node scripts/contracts.ts validate",
+    "contracts": "node scripts/contracts.ts",
     "validate:feature-tours": "node scripts/validate-feature-tours.ts && node --test scripts/test-feature-playback.mjs",
     "prepare:animations": "node scripts/prepare-product-animation.mjs"
   },
