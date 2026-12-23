@@ -56,7 +56,7 @@
 >
   <SiteContainer class="flex items-center justify-between">
     <div class="flex items-center gap-[28px]">
-      <a href="/" class="block h-[34.18px] w-fit shrink-0 max-md:translate-y-[2px]" aria-label="Dinu home">
+      <a href="/" class="block h-[32px] w-fit shrink-0 max-md:translate-y-[2px]" aria-label="Dinu home">
         <BrandLogo />
       </a>
 
