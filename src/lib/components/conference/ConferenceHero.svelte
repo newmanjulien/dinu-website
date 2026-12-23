@@ -29,7 +29,7 @@
           target="_blank"
           rel="noopener noreferrer"
           class="min-h-[52px] px-[18px] py-[14px] text-[15px] leading-[20px] border border-transparent"
-        >Apply to attend</ButtonLink>
+        >Ask to attend</ButtonLink>
         <ButtonLink
           variant="secondary"
           href="mailto:julien@dinu.co"
