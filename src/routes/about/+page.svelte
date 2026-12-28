@@ -14,7 +14,7 @@
       Empowering reps is the ethos behind Dinu, and it's what excites us most. Giving them stronger skills, better support, and real ownership is one of the most powerful levers for accelerating revenue.
     </p>
     <p>
-      We love working with experienced software engineers who care deeply about customers and have built for sales teams. If that sounds like you, reach out at julien@dinu.co.
+      Dinu is backed by some of Silicon Valley's leading investors, including Village Global, the venture capital firm chaired by Reid Hoffman, co-founder of LinkedIn.
     </p>
   </div>
 </Subpage>
