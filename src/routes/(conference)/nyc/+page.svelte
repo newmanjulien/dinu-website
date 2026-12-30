@@ -19,7 +19,7 @@
     {
       question: 'When and where?',
       answer:
-        "April 16 from 9am to 5pm at Andreesen Horrowitz's new NYC office (200 Lafayette St)."
+        "May 14 from 9am to 5pm at Andreesen Horrowitz's new NYC office (200 Lafayette St)."
     },
     {
       question: 'How much does it cost?',
